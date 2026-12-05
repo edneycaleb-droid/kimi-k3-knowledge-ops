@@ -1,0 +1,155 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://",
+    "https://caddyserver.com",
+    "https://docs.astral.sh/uv/",
+    "https://github.com/aderaaij/loopback-training-app",
+    "https://github.com/aderaaij/loopback-training-app#thanks",
+    "https://github.com/aderaaij/loopback-training-server",
+    "https://github.com/aderaaij/loopback-training-server.git",
+    "https://github.com/aderaaij/loopback-training-server/actions/workflows/ci.yml",
+    "https://github.com/aderaaij/loopback-training-server/actions/workflows/ci.yml/badge.svg",
+    "https://github.com/aderaaij/loopback-training-server/actions/workflows/docker-publish.yml",
+    "https://github.com/aderaaij/loopback-training-server/actions/workflows/docker-publish.yml/badge.svg",
+    "https://github.com/aderaaij/loopback-training-server/issues",
+    "https://github.com/aderaaij/loopback-training-server/pull/28",
+    "https://github.com/aderaaij/loopback-training-server/pull/29",
+    "https://github.com/aderaaij/loopback-training-server/pull/30",
+    "https://github.com/aderaaij/loopback-training-server/pull/34",
+    "https://github.com/aderaaij/loopback-training-server/pull/8",
+    "https://github.com/aderaaij/loopback-training-server/pull/9",
+    "https://github.com/geelen/mcp-remote",
+    "https://github.com/johnzanussi",
+    "https://leafletjs.com/reference.html#tilelayer",
+    "https://loopback",
+    "https://loopback.ardenlab.dev/",
+    "https://loopback.ardenlab.dev/connect/#server=",
+    "https://loopback.example.com",
+    "https://loopback.io",
+    "https://modelcontextprotocol.io",
+    "https://nodejs.org",
+    "https://registry.modelcontextprotocol.io",
+    "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "https://tailscale.com",
+    "https://tailscale.com/kb/1085/auth-keys",
+    "https://tailscale.com/kb/1153/enabling-https",
+    "https://tailscale.com/kb/1223/funnel",
+    "https://testflight.apple.com/join/fV73tucs"
+  ],
+  "environment_variable_names": [
+    "API_KEY",
+    "API_PORT",
+    "BACKUP_HOST_DIR",
+    "CARTO_API_KEY",
+    "DATABASE_URL",
+    "MAP_TILE_URL",
+    "MCP_HOST",
+    "MCP_PORT",
+    "MCP_TRANSPORT",
+    "OAUTH_AUTHORIZATION_PORT",
+    "PUBLIC_URL",
+    "TRAINING_API_KEY",
+    "TRAINING_API_URL",
+    "TS_AUTHKEY",
+    "TS_HOSTNAME",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Self-hosted running coach: reads Apple Health history, writes plans, sends workouts to Apple Watch.",
+      "name": "io.github.aderaaij/loopback-training-server",
+      "packages": [
+        {
+          "identifier": "ghcr.io/aderaaij/loopback-training-server:0.1.35",
+          "registryType": "oci",
+          "transport": {
+            "headers": [
+              {
+                "description": "A coach token from the dashboard (Settings, AI coach, Connect). Leave it out to sign in with OAuth instead, as Claude and ChatGPT do.",
+                "isSecret": true,
+                "name": "Authorization",
+                "value": "Bearer {token}",
+                "variables": {
+                  "token": {
+                    "description": "Coach token from your Loopback dashboard, starting with tapi_",
+                    "isSecret": true
+                  }
+                }
+              }
+            ],
+            "type": "streamable-http",
+            "url": "http://localhost:8001/mcp"
+          }
+        }
+      ],
+      "remotes": [
+        {
+          "headers": [
+            {
+              "description": "A coach token from the dashboard (Settings, AI coach, Connect). Leave it out to sign in with OAuth instead, as Claude and ChatGPT do.",
+              "isSecret": true,
+              "name": "Authorization",
+              "value": "Bearer {token}",
+              "variables": {
+                "token": {
+                  "description": "Coach token from your Loopback dashboard, starting with tapi_",
+                  "isSecret": true
+                }
+              }
+            }
+          ],
+          "type": "streamable-http",
+          "url": "https://{host}/mcp",
+          "variables": {
+            "host": {
+              "description": "The address of your own Loopback Server, without https://, such as loopback.example.com. There is no hosted Loopback: install the server first (see the repository).",
+              "isRequired": true,
+              "placeholder": "loopback.example.com"
+            }
+          }
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/aderaaij/loopback-training-server"
+      },
+      "title": "Loopback Running Coach",
+      "version": "0.1.35",
+      "websiteUrl": "https://loopback.ardenlab.dev/"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/aderaaij-loopback-training-server.json",
+  "schema_version": 1,
+  "source_repository": "aderaaij/loopback-training-server",
+  "source_url": "https://github.com/aderaaij/loopback-training-server",
+  "status": "disabled_pending_review"
+}

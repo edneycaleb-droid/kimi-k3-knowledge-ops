@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://aiagentslisting.com/mcp/osmo-ai-plugins",
+    "https://aiagentslisting.com/osmo-ai-plugins/badge.svg?claim=2bc13b0547d015ab02a54ca36da2271b",
+    "https://api.getosmo.app",
+    "https://api.getosmo.app/.well-known/oauth-protected-resource/mcp",
+    "https://api.getosmo.app/mcp",
+    "https://api.getosmo.app/mcp/oauth/authorize",
+    "https://api.getosmo.app/mcp/oauth/connect",
+    "https://apps.apple.com/us/app/osmo-ai-phone-assistant/id6761623744",
+    "https://chatgpt.com/plugins/plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9",
+    "https://clawhub.ai/getosmo/osmo-ai-receptionist",
+    "https://clawhub.ai/getosmo/osmo-book-by-phone",
+    "https://clawhub.ai/getosmo/osmo-call-screening",
+    "https://clawhub.ai/getosmo/osmo-customer-service-calls",
+    "https://clawhub.ai/getosmo/osmo-phone-calls",
+    "https://cursor.com/en/install-mcp?name=osmo&config=eyJ1cmwiOiJodHRwczovL2FwaS5nZXRvc21vLmFwcC9tY3AifQ==",
+    "https://cursor.directory/plugins/osmo-ai-phone-calls-ai-receptionist",
+    "https://custom-icon-badges.demolab.com/badge/Install_in_Cursor-000000?style=for-the-badge&logo=cursor-ai-white",
+    "https://getosmo.app/ai-calls/chatgpt-phone-calls-setup",
+    "https://getosmo.app/ai-calls/claude-phone-calls-setup",
+    "https://getosmo.app/ai-calls/codex-phone-calls-setup",
+    "https://getosmo.app/ai-calls/copilot-phone-calls-setup",
+    "https://getosmo.app/ai-calls/cursor-phone-calls-setup",
+    "https://getosmo.app/ai-calls/gemini-phone-calls-setup",
+    "https://getosmo.app/ai-calls/grok-build-phone-calls-setup",
+    "https://getosmo.app/ai-calls/grok-phone-calls-setup",
+    "https://getosmo.app/ai-calls/perplexity-phone-calls-setup",
+    "https://getosmo.app/app",
+    "https://getosmo.app/for-my-ai",
+    "https://getosmo.app/images/apple-touch-icon-180.png",
+    "https://getosmo.app/login",
+    "https://getosmo.app/privacy",
+    "https://getosmo.app/support.html",
+    "https://getosmo.app/terms",
+    "https://github.com/getosmo/osmo-ai-plugins",
+    "https://github.com/getosmo/osmo-ai-plugins/issues",
+    "https://glama.ai/mcp/connectors/app.getosmo/phone-calls",
+    "https://glama.ai/mcp/connectors/app.getosmo/phone-calls/badges/score.svg",
+    "https://img.shields.io/badge/Add_to-ChatGPT-10a37f?style=for-the-badge",
+    "https://img.shields.io/badge/ChatGPT-plugin_directory-10a37f",
+    "https://img.shields.io/badge/ClawHub-osmo--ai--receptionist-orange"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "mcp.json": {
+      "mcpServers": {
+        "osmo": {
+          "url": "https://api.getosmo.app/mcp"
+        }
+      }
+    },
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Call a listed business without an account, or sign in to call any number. US/CA/UK/AU/IN.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "https://getosmo.app/images/apple-touch-icon-180.png"
+        }
+      ],
+      "name": "app.getosmo/phone-calls",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://api.getosmo.app/mcp"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/getosmo/osmo-ai-plugins"
+      },
+      "title": "OsmO Phone Calls",
+      "version": "1.6.0",
+      "websiteUrl": "https://getosmo.app/for-my-ai"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/getosmo-osmo-ai-plugins.json",
+  "schema_version": 1,
+  "source_repository": "getosmo/osmo-ai-plugins",
+  "source_url": "https://github.com/getosmo/osmo-ai-plugins",
+  "status": "disabled_pending_review"
+}

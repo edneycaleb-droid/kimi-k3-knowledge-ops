@@ -1,0 +1,78 @@
+{
+  "categories": [
+    "agent",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://189-sketch.github.io/dsh-plugins-top/",
+    "https://189-sketch.github.io/dsh-plugins-top/catalog/manifest.json",
+    "https://189-sketch.github.io/dsh-plugins-top/catalog/v1/plugins",
+    "https://discord.gg/6mQYYfFMAn",
+    "https://dsh-plugins-top.charlie901030.workers.dev/catalog/manifest.json",
+    "https://dsh-plugins-top.charlie901030.workers.dev/catalog/v1/plugins",
+    "https://github.com/DDDMUC/dsh-free-search",
+    "https://github.com/Devin-AXIS/deepseek-design",
+    "https://github.com/Ebony-Vinyl/EAC-design-world",
+    "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "https://github.com/Jesseovo/last30days-skill-cn",
+    "https://github.com/MemTensor/MemOS",
+    "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
+    "https://github.com/NanmiCoder/dsh-agent-teams",
+    "https://github.com/PC2005-cloud/dsh-pet",
+    "https://github.com/QingYunA/answer-me-with-html",
+    "https://github.com/Small-tailqwq/dsh-deep-whale",
+    "https://github.com/T-Auto/dsh-ops",
+    "https://github.com/Tencent/BrowserSkill",
+    "https://github.com/agentscope-ai/ReMe",
+    "https://github.com/alchaincyf/huashu-design",
+    "https://github.com/alchaincyf/nuwa-skill",
+    "https://github.com/anywhere-labs/deepseek-harness-desktop/blob/master/dsh-community-market/docs/catalog-provider-contract.md",
+    "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+    "https://github.com/bowenliang123/dsh-context",
+    "https://github.com/ccch1mneyyy/dsh-TUI",
+    "https://github.com/dataelement/dsh-desktop",
+    "https://github.com/dingminhua/dsh-connect-workbuddy",
+    "https://github.com/dsh-market/dsh-market",
+    "https://github.com/elysia395/dsh-wallpaper-engine",
+    "https://github.com/flizzywine/dsh-tavern",
+    "https://github.com/helloHub1212/dsh-windows-mcp",
+    "https://github.com/kenryu42/cc-safety-net",
+    "https://github.com/kingcharleslzy-ai/dsh-purge",
+    "https://github.com/lennney/stop-that-shit",
+    "https://github.com/liguobao/ds-harness-remote",
+    "https://github.com/liustack/modlens",
+    "https://github.com/mmparko/dsh-purge",
+    "https://github.com/omdsh-dev/DSH-better-sidebar",
+    "https://github.com/oneclickvirt/ecs"
+  ],
+  "environment_variable_names": [
+    "CATALOG_BASE_URL",
+    "GITHUB_TOKEN",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/189-sketch-dsh-plugins-top.json",
+  "schema_version": 1,
+  "source_repository": "189-sketch/dsh-plugins-top",
+  "source_url": "https://github.com/189-sketch/dsh-plugins-top",
+  "status": "disabled_pending_review"
+}

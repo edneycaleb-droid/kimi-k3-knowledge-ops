@@ -1,0 +1,79 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://agent-plugins.org",
+    "https://agentskills.io",
+    "https://api.securityscorecards.dev/projects/github.com/lufox-digital/claude-code-marketplace/badge",
+    "https://claude.com/docs/plugins/org-rollout",
+    "https://code.claude.com/docs/en/plugins/loading#versions-and-updates",
+    "https://github.com/lufox-digital/",
+    "https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md",
+    "https://github.com/lufox-digital/.github/blob/main/ROADMAP.md",
+    "https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings",
+    "https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management",
+    "https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md",
+    "https://github.com/lufox-digital/agent-harness-skill",
+    "https://github.com/lufox-digital/agent-rules-skill",
+    "https://github.com/lufox-digital/automated-assessment-skill",
+    "https://github.com/lufox-digital/claude-code-marketplace",
+    "https://github.com/lufox-digital/coding_agent_cli_toolset",
+    "https://github.com/lufox-digital/composer-agent-skill-plugin",
+    "https://github.com/lufox-digital/concourse-ci-skill",
+    "https://github.com/lufox-digital/context7-skill",
+    "https://github.com/lufox-digital/data-tools-skill",
+    "https://github.com/lufox-digital/docker-development-skill",
+    "https://github.com/lufox-digital/enterprise-readiness-skill",
+    "https://github.com/lufox-digital/file-search-skill",
+    "https://github.com/lufox-digital/formal-model-checking-skill",
+    "https://github.com/lufox-digital/german-technical-writing-skill",
+    "https://github.com/lufox-digital/git-workflow-skill",
+    "https://github.com/lufox-digital/github-project-skill",
+    "https://github.com/lufox-digital/github-release-skill",
+    "https://github.com/lufox-digital/go-development-skill",
+    "https://github.com/lufox-digital/jira-skill",
+    "https://github.com/lufox-digital/jujutsu-workflow-skill",
+    "https://github.com/lufox-digital/markdown-to-pdf-skill",
+    "https://github.com/lufox-digital/matrix-skill",
+    "https://github.com/lufox-digital/node-agent-skill-coordinator",
+    "https://github.com/lufox-digital/orocommerce-skill",
+    "https://github.com/lufox-digital/peer-qa-review-skill",
+    "https://github.com/lufox-digital/php-ast-edit-skill",
+    "https://github.com/lufox-digital/php-modernization-skill",
+    "https://github.com/lufox-digital/retro-skill",
+    "https://github.com/lufox-digital/security-audit-skill"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/lufox-digital-claude-code-marketplace.json",
+  "schema_version": 1,
+  "source_repository": "lufox-digital/claude-code-marketplace",
+  "source_url": "https://github.com/lufox-digital/claude-code-marketplace",
+  "status": "disabled_pending_review"
+}

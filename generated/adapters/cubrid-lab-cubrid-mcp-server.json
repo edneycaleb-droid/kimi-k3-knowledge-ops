@@ -1,0 +1,78 @@
+{
+  "categories": [
+    "mcp_server",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://codecov.io/gh/cubrid-lab/cubrid-mcp-server",
+    "https://codecov.io/gh/cubrid-lab/cubrid-mcp-server/branch/main/graph/badge.svg",
+    "https://cubrid-lab.github.io/cubrid-mcp-server/",
+    "https://docs.astral.sh/uv/",
+    "https://docs.astral.sh/uv/guides/tools/",
+    "https://github.com/cubrid-lab",
+    "https://github.com/cubrid-lab/brand",
+    "https://github.com/cubrid-lab/cubrid-cookbook-python",
+    "https://github.com/cubrid-lab/cubrid-mcp-server",
+    "https://github.com/cubrid-lab/cubrid-mcp-server.git",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/CHANGELOG.md",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/CONTRIBUTING.md",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/LICENSE",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/SECURITY.md",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/docs/MULTI_CONNECTION.md",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/docs/SECURITY_MODEL.md",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/docs/quickstart.md",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/docs/quickstart.md#step-1-start-a-disposable-cubrid-lab",
+    "https://github.com/cubrid-lab/cubrid-mcp-server/issues",
+    "https://github.com/cubrid-lab/pycubrid",
+    "https://github.com/cubrid-lab/sqlalchemy-cubrid",
+    "https://img.shields.io/pypi/v/cubrid-mcp-server.svg",
+    "https://modelcontextprotocol.io",
+    "https://modelcontextprotocol.io/docs/concepts/resources",
+    "https://pipx.pypa.io/stable/",
+    "https://pypi.org/project/cubrid-mcp-server/",
+    "https://pypi.org/project/pycubrid/",
+    "https://raw.githubusercontent.com/cubrid-lab/brand/e55990a6a0b2c3b0d133985951d41e42b62a8588/dist/icons/cubrid-mcp-server.svg",
+    "https://raw.githubusercontent.com/cubrid-lab/cubrid-mcp-server/main/docs/demo.gif",
+    "https://www.cubrid.org/"
+  ],
+  "environment_variable_names": [
+    "CODECOV_TOKEN",
+    "CUBRID_ANALYTICS_HOST",
+    "CUBRID_DB_HOST",
+    "CUBRID_HOST",
+    "CUBRID_PORT",
+    "CUBRID_REPORTING_DATABASE",
+    "CUBRID_REPORTING_HOST",
+    "CUBRID_REPORTING_MCP_MAX_ROWS",
+    "CUBRID_REPORTING_PASSWORD",
+    "CUBRID_REPORTING_USER",
+    "CUBRID_TEST_PORT"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/cubrid-lab-cubrid-mcp-server.json",
+  "schema_version": 1,
+  "source_repository": "cubrid-lab/cubrid-mcp-server",
+  "source_url": "https://github.com/cubrid-lab/cubrid-mcp-server",
+  "status": "disabled_pending_review"
+}

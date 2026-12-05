@@ -1,0 +1,132 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1333888&theme=dark",
+    "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1333888&theme=light",
+    "https://app.asobeast.com/api/backend/mcp",
+    "https://app.asobeast.com/register?utm_source=github&utm_medium=readme&utm_campaign=compare",
+    "https://app.asobeast.com/register?utm_source=github&utm_medium=readme&utm_campaign=hero",
+    "https://app.asobeast.com/register?utm_source=github&utm_medium=readme&utm_campaign=quick-start",
+    "https://aso.example.com",
+    "https://asobeast.com/?utm_source=github&utm_medium=readme&utm_campaign=asobeast-readme",
+    "https://asobeast.com/mcp",
+    "https://contrib.rocks/image?repo=AsoBeast/asobeast",
+    "https://docs.asobeast.com",
+    "https://docs.asobeast.com/api-reference/introduction",
+    "https://docs.asobeast.com/concepts/architecture",
+    "https://docs.asobeast.com/concepts/countries",
+    "https://docs.asobeast.com/concepts/positions",
+    "https://docs.asobeast.com/concepts/scoring",
+    "https://docs.asobeast.com/concepts/stores",
+    "https://docs.asobeast.com/configuration/reference",
+    "https://docs.asobeast.com/guides/action-center",
+    "https://docs.asobeast.com/guides/alerts",
+    "https://docs.asobeast.com/guides/aso-audit",
+    "https://docs.asobeast.com/guides/competitors",
+    "https://docs.asobeast.com/guides/keyword-discovery",
+    "https://docs.asobeast.com/guides/keyword-inspections",
+    "https://docs.asobeast.com/guides/listing-changes",
+    "https://docs.asobeast.com/guides/metadata-workbench",
+    "https://docs.asobeast.com/guides/metadata-workbench#draft-a-listing",
+    "https://docs.asobeast.com/guides/portfolio",
+    "https://docs.asobeast.com/guides/read-rankings",
+    "https://docs.asobeast.com/guides/reviews",
+    "https://docs.asobeast.com/guides/store-funnel",
+    "https://docs.asobeast.com/guides/top-charts",
+    "https://docs.asobeast.com/guides/track-keywords",
+    "https://docs.asobeast.com/guides/track-keywords#files-from-other-tools",
+    "https://docs.asobeast.com/install/docker-compose",
+    "https://docs.asobeast.com/install/local-development",
+    "https://docs.asobeast.com/install/published-images",
+    "https://docs.asobeast.com/install/railway",
+    "https://docs.asobeast.com/install/upgrade",
+    "https://docs.asobeast.com/legal/data-collection"
+  ],
+  "environment_variable_names": [
+    "API_INTERNAL_URL",
+    "ASOBEAST_API_TOKEN",
+    "ASOBEAST_MCP_URL",
+    "ASOBEAST_PORT",
+    "AUTH_SECRET",
+    "DATABASE_URL",
+    "HOSTNAME",
+    "PORT",
+    "RCLONE_CONFIG_OFFSITE_ACCESS_KEY_ID",
+    "RCLONE_CONFIG_OFFSITE_SECRET_ACCESS_KEY",
+    "REDIS_HOST",
+    "REDIS_PORT",
+    "STATUS_PAGE_URL",
+    "STORE_CONNECT_ENCRYPTION_KEY",
+    "TUNNEL_TOKEN",
+    "URL",
+    "WEB_PUBLIC_URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "App Store and Google Play ASO: keyword rankings, competitors, reviews, audits and an action queue.",
+      "name": "com.asobeast/asobeast",
+      "remotes": [
+        {
+          "headers": [
+            {
+              "description": "Bearer authentication with an AsoBeast API token",
+              "isRequired": true,
+              "isSecret": true,
+              "name": "Authorization",
+              "value": "Bearer {token}",
+              "variables": {
+                "token": {
+                  "description": "AsoBeast API token (asob_...) from Integrations, MCP server. A read-only token lists the read tools, and a token with the write scope also lists the opt-in tools that change things",
+                  "isRequired": true,
+                  "isSecret": true
+                }
+              }
+            }
+          ],
+          "type": "streamable-http",
+          "url": "https://app.asobeast.com/api/backend/mcp"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/AsoBeast/asobeast"
+      },
+      "title": "AsoBeast",
+      "version": "2.1.0",
+      "websiteUrl": "https://asobeast.com/mcp"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/asobeast-asobeast.json",
+  "schema_version": 1,
+  "source_repository": "AsoBeast/asobeast",
+  "source_url": "https://github.com/AsoBeast/asobeast",
+  "status": "disabled_pending_review"
+}

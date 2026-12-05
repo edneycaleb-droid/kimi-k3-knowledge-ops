@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/tedix-hq/tedix",
+  "canonical_repository": "tedix-hq/tedix",
+  "canonical_url": "https://github.com/tedix-hq/tedix",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:35:32.490104Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "cebd4efa882bc62871e012ff2bb5b6d21c4b2132d08eb3982e5a5b09be5e2ba6",
+  "sampled_file_digests": {
+    "LICENSE": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+    "README.md": "adbb76ff575bb4d1e69307132b45f3d8daf0bd79816acbdf9d25ed41c90787e3",
+    "package.json": "192a9c7131b3951939ddfcd90e2c2d5707c723d2f8d1832e34997e48a79c2790",
+    "server.json": "84f6d564a7c229ed95bf2d76cb0a2f723237484a0b499ee5345e6ba98b7fb098"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

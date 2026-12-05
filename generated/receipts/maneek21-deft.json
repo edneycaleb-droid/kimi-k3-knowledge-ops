@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/Maneek21/Deft",
+  "canonical_repository": "Maneek21/Deft",
+  "canonical_url": "https://github.com/Maneek21/Deft",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:35:47.963677Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "77ef35d5616c6965ba77b50ca7fb8d5056c51a4b2d7297b148778b1bca0fab6f",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "1b73e6b30f677060014d3139149ad90b669d1c69a579e9c63bc15eabc9041043",
+    "Dockerfile": "f436a5205b4486f0cd11ee456354049cfdd2de0af5553131b62a87ebc06c1b29",
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "README.md": "fd0777ad2c4c912635077a755334015238fd77d405b42ed04ac221b4c1cd51d4",
+    "docker-compose.yml": "a4e3efaf5d00f2b1f7930c321a1d77717f54894350f77d3f63b725cc57828141",
+    "package.json": "0195ceb84b1c71d39a0a700821112eed1b38bd75a1cf82a98183ae7d269e3a54"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/jinchenma94/jinchenma-ai-video-editing",
+  "canonical_repository": "jinchenma94/jinchenma-ai-video-editing",
+  "canonical_url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:36:26.577571Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "73c1baa5b80f76ceeedd4b605d5747944be2ac53d91e1493a92a67f34b4717bb",
+  "sampled_file_digests": {
+    "LICENSE": "7c7e0b8b54978b2a0e8fda0322bef3d1828057b58c80d9b2d0b26d323f56db5b",
+    "README.md": "3e65ba9d3457eb89d64015856fb9ffb3e71e9d7fa66a59747488fb21c971abf1"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

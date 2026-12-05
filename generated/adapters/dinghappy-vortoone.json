@@ -1,0 +1,63 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node",
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://agentclientprotocol.com/",
+    "https://docs.anthropic.com/en/docs/claude-code",
+    "https://github.com/DingHappy/VortoOne.git",
+    "https://github.com/DingHappy/VortoOne/releases",
+    "https://github.com/DingHappy/VortoOne/releases/latest",
+    "https://img.shields.io/badge/PRs-welcome-38d591",
+    "https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white",
+    "https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white",
+    "https://img.shields.io/badge/license-Apache%202.0-38d591",
+    "https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Ubuntu-desktop-111111",
+    "https://img.shields.io/github/v/release/DingHappy/VortoOne?label=release&color=1084fe",
+    "https://img.shields.io/github/v/release/DingHappy/VortoOne?style=for-the-badge&label=%E2%AC%87%EF%B8%8F%20%20%E4%B8%8B%E8%BD%BD%20VortoOne%20%E6%A1%8C%E9%9D%A2%E7%89%88&labelColor=070707&color=1084fe",
+    "https://modelcontextprotocol.io/",
+    "https://pypi.org/simple",
+    "https://tauri.app/",
+    "https://vortoone.com",
+    "https://vortoone.com/changelog/",
+    "https://vortoone.com/docs/",
+    "https://vortoone.com/download/",
+    "https://vortoone.com/en/"
+  ],
+  "environment_variable_names": [
+    "OPENAI_API_KEY",
+    "PIP_INDEX_URL",
+    "VORTOONE_API_TOKEN"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/dinghappy-vortoone.json",
+  "schema_version": 1,
+  "source_repository": "DingHappy/VortoOne",
+  "source_url": "https://github.com/DingHappy/VortoOne",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,77 @@
+{
+  "categories": [
+    "api",
+    "mcp_server",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://avilamix.shop",
+    "https://github.com/jeanavila997-ux",
+    "https://github.com/jeanavila997-ux/Mestre-do-PC-V10",
+    "https://github.com/jeanavila997-ux/Mestre-do-PC-V10#readme",
+    "https://github.com/jeanavila997-ux/Mestre-do-PC-V10.git",
+    "https://github.com/jeanavila997-ux/Mestre-do-PC-V10/issues",
+    "https://github.com/jeanavila997-ux/Mestre-do-PC-V10/pulls",
+    "https://img.shields.io/badge/Git-Clone%20HTTPS-1081C2?style=for-the-badge&logo=git",
+    "https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github",
+    "https://img.shields.io/badge/Hostinger-vitrinedeapps.cloud-FFD700?style=for-the-badge&logo=cloudflarepages",
+    "https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge",
+    "https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows",
+    "https://img.shields.io/badge/Website-Live%20Demo-00d4ff?style=for-the-badge&logo=googlechrome",
+    "https://img.shields.io/github/issues/jeanavila997-ux/Mestre-do-PC-V10?style=for-the-badge",
+    "https://jeanavila997-ux.github.io/Mestre-do-PC-V10/index.html",
+    "https://opencode.ai/inference/go/openai/v1",
+    "https://opencode.ai/v2/docs/console/go/",
+    "https://vitrinedeapps.cloud"
+  ],
+  "environment_variable_names": [
+    "JARVIS_URL",
+    "OBSIDIAN_OLLAMA_URL",
+    "OPENCODE_GO_API_KEY",
+    "OPENCODE_GO_BASE_URL",
+    "URL",
+    "VTCLI_APIKEY"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    ".mcp.json": {
+      "mcpServers": {
+        "postgresql": {
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-postgres"
+          ],
+          "command": "npx",
+          "env": {
+            "POSTGRES_CONNECTION_STRING": "postgresql://user:password@localhost:5432/dbname"
+          }
+        }
+      }
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/jeanavila997-ux-mestre-do-pc.json",
+  "schema_version": 1,
+  "source_repository": "jeanavila997-ux/Mestre-do-PC",
+  "source_url": "https://github.com/jeanavila997-ux/Mestre-do-PC",
+  "status": "disabled_pending_review"
+}

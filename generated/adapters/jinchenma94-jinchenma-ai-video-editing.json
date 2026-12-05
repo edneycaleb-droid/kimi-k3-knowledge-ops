@@ -1,0 +1,36 @@
+{
+  "categories": [
+    "agent",
+    "skill",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://github.com/jinchenma94/jinchenma-ai-video-editing"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/jinchenma94-jinchenma-ai-video-editing.json",
+  "schema_version": 1,
+  "source_repository": "jinchenma94/jinchenma-ai-video-editing",
+  "source_url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+  "status": "disabled_pending_review"
+}

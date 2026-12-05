@@ -1,0 +1,55 @@
+{
+  "categories": [
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://github.com/AnayDhawan/openvidstudio.git",
+    "https://github.com/AnayDhawan/openvidstudio/actions/workflows/ci.yml",
+    "https://github.com/AnayDhawan/openvidstudio/actions/workflows/ci.yml/badge.svg",
+    "https://github.com/AnayDhawan/openvidstudio/labels/good%20first%20issue",
+    "https://github.com/AnayDhawan/openvidstudio/stargazers",
+    "https://img.shields.io/badge/License-Apache%202.0-blue.svg",
+    "https://img.shields.io/badge/stack-Remotion%20%2B%20Playwright%20%2B%20MCP-38bdf8",
+    "https://img.shields.io/github/last-commit/AnayDhawan/openvidstudio",
+    "https://img.shields.io/github/stars/AnayDhawan/openvidstudio?style=social",
+    "https://modelcontextprotocol.io",
+    "https://openvidstudio.vercel.app/primitives",
+    "https://playwright.dev",
+    "https://www.remotion.dev",
+    "https://www.remotion.pro/license"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/anaydhawan-openvidstudio.json",
+  "schema_version": 1,
+  "source_repository": "AnayDhawan/openvidstudio",
+  "source_url": "https://github.com/AnayDhawan/openvidstudio",
+  "status": "disabled_pending_review"
+}

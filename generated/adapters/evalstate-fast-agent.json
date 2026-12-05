@@ -1,0 +1,79 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://discord.gg/xg5cJ7ndN6",
+    "https://docs.astral.sh/uv/",
+    "https://fast-agent.ai",
+    "https://fast-agent.ai/acp/",
+    "https://fast-agent.ai/agents/",
+    "https://fast-agent.ai/agents/plugins/",
+    "https://fast-agent.ai/benchmarks/",
+    "https://fast-agent.ai/getting_started/installation/",
+    "https://fast-agent.ai/guides/cache_warming/",
+    "https://fast-agent.ai/guides/compaction/",
+    "https://fast-agent.ai/guides/herdr/",
+    "https://fast-agent.ai/guides/skills/",
+    "https://fast-agent.ai/mcp/",
+    "https://fast-agent.ai/mcp/events/",
+    "https://fast-agent.ai/mcp/mcp-inspect-transport/",
+    "https://fast-agent.ai/mcp/skills-over-mcp/",
+    "https://fast-agent.ai/models/llm_providers/",
+    "https://fast-agent.ai/ref/config_file/",
+    "https://fast-agent.ai/ref/go_command/",
+    "https://github.com/evalstate/fast-agent/actions/workflows/main-checks.yml",
+    "https://github.com/evalstate/fast-agent/actions/workflows/main-checks.yml/badge.svg",
+    "https://github.com/evalstate/fast-agent/issues",
+    "https://github.com/herdrdev/herdr-core",
+    "https://github.com/openai/codex",
+    "https://github.com/pydantic/monty",
+    "https://herdr.dev",
+    "https://huggingface.co/mcp",
+    "https://img.shields.io/badge/docs-fast--agent.ai-f59e0b",
+    "https://img.shields.io/discord/1358470293990936787",
+    "https://img.shields.io/pepy/dt/fast-agent-mcp?label=downloads",
+    "https://img.shields.io/pypi/l/fast-agent-mcp",
+    "https://img.shields.io/pypi/v/fast-agent-mcp?color=%2334D058&label=pypi",
+    "https://mcp-events.fast-agent.ai",
+    "https://mcp-events.fast-agent.ai/mcp",
+    "https://mcp-tasks.fast-agent.ai",
+    "https://mcp-tasks.fast-agent.ai/mcp",
+    "https://pepy.tech/projects/fast-agent-mcp",
+    "https://pypi.org/project/fast-agent-mcp/",
+    "https://raw.githubusercontent.com/evalstate/fast-agent/main/docs/docs/assets/readme/hero-banner.png",
+    "https://raw.githubusercontent.com/evalstate/fast-agent/main/docs/docs/assets/readme/image-gen-terminal.png"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/evalstate-fast-agent.json",
+  "schema_version": 1,
+  "source_repository": "evalstate/fast-agent",
+  "source_url": "https://github.com/evalstate/fast-agent",
+  "status": "disabled_pending_review"
+}
