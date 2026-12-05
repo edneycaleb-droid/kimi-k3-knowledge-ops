@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/jeanavila997-ux/Mestre-do-PC",
+  "canonical_repository": "jeanavila997-ux/Mestre-do-PC",
+  "canonical_url": "https://github.com/jeanavila997-ux/Mestre-do-PC",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:34:13.323310Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "5d7c469b105d3928f59676168ec63bd782ad7b31a098a83a1affb90185f29d27",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "a726be54f9eccb873ec949cb4d9cc0d09ccdf1ccc332a196367d16e182f7d62f",
+    ".mcp.json": "46078615e087d744b2620609e0b69684b2309861cbaf35c0663ace75d317ed1b",
+    "LICENSE": "78cc090ae58b24dc7a2dc1005bbc9a3eceed55129c9e5d593b042a862a1dd725",
+    "README.md": "561fc5fca0614c8fb75cf715dfb9845363d56f8e8bc5b68cc5e4781721c31a22",
+    "package.json": "af1fe5d9c6641737270a99663ddd8019d5f961b94a3b4a286aa132aa9063c353"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

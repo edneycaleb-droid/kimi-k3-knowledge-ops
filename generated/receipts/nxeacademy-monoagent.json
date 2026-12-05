@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/nxeacademy/monoagent",
+  "canonical_repository": "nxeacademy/monoagent",
+  "canonical_url": "https://github.com/nxeacademy/monoagent",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:33:09.463817Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "6ea88ac2459b04412669f4354fc404d27b2de6c7d9a23e84629a5e24a00c833e",
+  "sampled_file_digests": {
+    "README.md": "cb1db1cba88c48e72ebb42887d7bfa71fcf0b0f34787263a202f5514f6d2f9fa",
+    "package.json": "0d63974f8f516a86928d7e578f7376c4b37613f0182dd65fff69c7ad0812f0dc"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/evalstate/fast-agent",
+  "canonical_repository": "evalstate/fast-agent",
+  "canonical_url": "https://github.com/evalstate/fast-agent",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:35:08.760768Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "5fc575c9b11a899b95ff5ccb9e707e4535ae0bd901bff2e7afccae8e9174430d",
+  "sampled_file_digests": {
+    "LICENSE": "9bec6ee76c4366d899ac2052fe606fdcf24b4144f9ddaf9bb7d70dffca1b1cd9",
+    "README.md": "4541ae0dc6011ec74cdfb24bb98b2aca7e85516b37c54c1c84844fd75e464815",
+    "pyproject.toml": "d3d6112783cfb084ba1ea1060e2e82535dd7695af0822a23a53a7e4d9bee2149"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

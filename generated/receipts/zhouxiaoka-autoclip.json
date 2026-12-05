@@ -1,0 +1,23 @@
+{
+  "api_url": "https://api.github.com/repos/zhouxiaoka/autoclip",
+  "canonical_repository": "zhouxiaoka/autoclip",
+  "canonical_url": "https://github.com/zhouxiaoka/autoclip",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:35:24.010418Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "4930556a19aa03f70b8596b136bceba8cd7d9e587a94be9465db1d251d9fddd1",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "94482283e4d637fda39257b25af31f156146c03b48d30e6e10d7e49e068a6011",
+    ".mcp.json": "d0b6e40440dff3301071bad92c4d79ad2b17a0afcfb56e39dada47ce9eb0c382",
+    "Dockerfile": "e5bed1ae6cb39a594e495dc78cbe19b875f6b63ee38ddfd5c173db4b96905142",
+    "LICENSE": "dac7c1396ebc3de77b3d2d9dafe396f6b6d03752ea9b74a270cb81ceea911ade",
+    "README.md": "d3d4890081010a25bfd45000f3a411218df53c3536e62aeda983860a7ffd4711",
+    "docker-compose.yml": "90f6b8f4c4371be946162694c94f957c600fb05084872e5cb709354643eb7054",
+    "pyproject.toml": "a73f6c80b239f3847dfb1f4d4f55f20c135ce7ba96b6ac6626eb93de126f7256",
+    "requirements.txt": "499f89c2ff50aed2dfe3b7da3a0d8cab588e68e76eade15bcf30e6739fa16bb1",
+    "server.json": "ce77436e992d278a90b34acc51ba4d918a6a2f6f04e50606fd8ed2d223bf0776"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

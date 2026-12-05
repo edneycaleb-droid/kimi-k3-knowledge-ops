@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/AnayDhawan/openvidstudio",
+  "canonical_repository": "AnayDhawan/openvidstudio",
+  "canonical_url": "https://github.com/AnayDhawan/openvidstudio",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:36:03.264164Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "dc5696fd4b85075081b9a79b7fc48bef2db7a5789148587b266b5e7a30ca2bdd",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "e36bd7d48d62669805de49c933908b601016a65f0387bd51229fd2e7e41079b9",
+    "LICENSE": "e425b59d5be3606b7c37a5b788c576c403ccf0d7f97d2ec124a289502a5e59b2",
+    "README.md": "a275aaf3783182a1e5bb9bdde29a19ac054dad18f89fdf0caad014ed393f16e5",
+    "package.json": "4633c49fbacc0e01e93cc25a8d813e201ab138dc084c84d1703d359ac8a3b493"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/cheaper-inference/OmniRoute",
+  "canonical_repository": "cheaper-inference/OmniRoute",
+  "canonical_url": "https://github.com/cheaper-inference/OmniRoute",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "release/v3.8.55",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:33:25.365921Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "31716bd7a04e52542da61dc5ffc8ec8a06942e6eabf6e9ff9d3917156d9c2995",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "9461042dcf1a4bc157615f94522e9c3fbac1482b37633af1dd6c8a4d1fc1923e",
+    "Dockerfile": "38c7af31d27cb11bd9f0f6b8c645ca94cbf9747bec18c3c59e931757038d550c",
+    "LICENSE": "2ab9085b357418a8827735e1f2e8eab8d01f731c3ec12a9c9a14ff92b1db446b",
+    "docker-compose.yml": "6e82eb0431a04504ef0e8d5e2d3a64e3ef5cd58699aed41d5eda209b2fd3cb58",
+    "package.json": "119be3dbca9468b35148b93dc62ff12e741b17af982cc0fe4bed1cbc54d700c0"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/aderaaij/loopback-training-server",
+  "canonical_repository": "aderaaij/loopback-training-server",
+  "canonical_url": "https://github.com/aderaaij/loopback-training-server",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:34:53.232191Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "8a1fa22a577889cd2027bf84eba44e59b65b804638157bb2f9e0bbbaa4e0a5aa",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "3da7a70dcffacff33cb6974fd750014ba826b9ee243c8666247ee197e78a4126",
+    "LICENSE": "d4af0608db0b78223bb88928e8b4b0008df1d2e9c3a79d8778e0cee4a6792c2a",
+    "README.md": "ae3a41f58f8711ec7c0642fe8fc3793a3ace4be15c030dab08525c6f63c4e071",
+    "docker-compose.yml": "dff2b70b27931b9007bb56ceaf656d878af04739a7af9d978fb7d2daac739813",
+    "server.json": "8f462fee80be550aad019aa60069a5df7104331885398a02e0f097c0bad887c2"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

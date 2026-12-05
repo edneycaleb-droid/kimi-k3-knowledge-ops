@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/lufox-digital/github-project-skill",
+  "canonical_repository": "lufox-digital/github-project-skill",
+  "canonical_url": "https://github.com/lufox-digital/github-project-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:36:11.585215Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "5f082ce07130139b8103897629eefe2712cbff792892444f03a6892f9392c163",
+  "sampled_file_digests": {
+    "README.md": "24520f9653d358f3ac6169139d3810b06f10bb0e10554a7e520241cbc6be0a4b",
+    "package.json": "48d121ed49cfd27559c04218fff8f3a4eb3859a6323e14fc643730f48d188ba9"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

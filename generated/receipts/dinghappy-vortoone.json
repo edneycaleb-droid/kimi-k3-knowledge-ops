@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/DingHappy/VortoOne",
+  "canonical_repository": "DingHappy/VortoOne",
+  "canonical_url": "https://github.com/DingHappy/VortoOne",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:34:29.042263Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "2027244596a961be20283058c49dea1049970efae5d1cd52817ea7cd4433e193",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "743eca31930ce63d21e03cd4943d96b5597b4c16619c9f1a298e3c226e492c60",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "1f0b273d906d67393f1bd11bb4050e6c4c3669076ff3aba3df223089438a8b9b",
+    "pyproject.toml": "e0696eed5d50b3c78050e113d12500827f3b1c4fa5150d66713fbfc3bcdadf1d"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

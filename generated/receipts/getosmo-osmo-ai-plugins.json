@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/getosmo/osmo-ai-plugins",
+  "canonical_repository": "getosmo/osmo-ai-plugins",
+  "canonical_url": "https://github.com/getosmo/osmo-ai-plugins",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:36:34.215187Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "9004cbe2083a52c1642694713cae0dc8aecdf316b8a25d23425f75e8116cddcc",
+  "sampled_file_digests": {
+    "LICENSE": "ec916c0e842033df3032052ec554cc884af7e9e9a46f272cc076d15b7852c92f",
+    "README.md": "537d817b108d24fa5d6c562007fec45ada2567c04aea1ef7ed70428cf0d1fd0a",
+    "mcp.json": "5a2408a85f7a7435a7f9534d4d6acd78be10a773f9b83e7bea4f08173042840e",
+    "server.json": "b2815efe4c5691c25b37ff3afd371691ddc628b27ef6743cc2ecd5e55364b22b"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

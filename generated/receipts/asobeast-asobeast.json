@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/AsoBeast/asobeast",
+  "canonical_repository": "AsoBeast/asobeast",
+  "canonical_url": "https://github.com/AsoBeast/asobeast",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:35:55.808182Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "e073036df1c32e11d802046ce7123e820dd182a7df5f724ed528214db5b3b63c",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "9a49e48905517ddd8738c6a8009563f93d4d9ce362d458ebe6b7a92574c0d17b",
+    "LICENSE": "865dabf9ace1e9ff6da583931457bda7761dd7de15f2fc8ecc6fdc866acc0313",
+    "README.md": "bd293c9518216916d403d60f2b1d3e5b628af40c6bf7f2c330c28057f34cb294",
+    "docker-compose.yml": "efc876fbb1bdca7b7233d30b1072ff56bc0adae96acee45a7aba399055836c34",
+    "package.json": "f3a57d59afa198d3b84ba71692efb87512e333f1e3860fed40dba98fb42263f7",
+    "server.json": "6f93569939e73a0b73cb1baf4618c3980aa516e8779ecdae626a19349d0f7c76"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

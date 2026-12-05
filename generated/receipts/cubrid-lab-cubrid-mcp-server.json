@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/cubrid-lab/cubrid-mcp-server",
+  "canonical_repository": "cubrid-lab/cubrid-mcp-server",
+  "canonical_url": "https://github.com/cubrid-lab/cubrid-mcp-server",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:35:01.042783Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "80f6de2369499f798d9355b3bc0b84fd1c239305011f19d71103c4e62dde3fb6",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "8b3f55f855e701201640377228ec523a06109aeedac8f04c4929ec085ccd5c61",
+    "LICENSE": "329d9b295df8fa43f39b7ad2aa2de579f95a2ef5ab0e45fc5e25b04290aaa8f5",
+    "README.md": "3fc6357753893275df12e29a68109ee9688b9e1943a811346b4a3c0721aa2655",
+    "docker-compose.yml": "84552e9c46170f9fa150d5db8ded8a191b5e3c6af854315404ac5e1f7a2461ae",
+    "pyproject.toml": "008172dd0abfb1df5e9f74c5cf6028edde1b3be3c485bf79af5cf4f74a738ee8"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

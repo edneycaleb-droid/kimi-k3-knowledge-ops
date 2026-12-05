@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/lufox-digital/claude-code-marketplace",
+  "canonical_repository": "lufox-digital/claude-code-marketplace",
+  "canonical_url": "https://github.com/lufox-digital/claude-code-marketplace",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:36:19.057942Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b6dff9d400bd190e6a292ada88a18f5d07af47f0e21085f5908b1d83a5608639",
+  "sampled_file_digests": {
+    "LICENSE": "9cfd1ffc5f2c8a404e0a5cb6d4ac1ecc7170ed43e7220fa4e94a3e6f60e8d183",
+    "README.md": "b063572fb8caeee9b0bc3f18e793e8dbed556749adfc96d0f72a6d290073c24e"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

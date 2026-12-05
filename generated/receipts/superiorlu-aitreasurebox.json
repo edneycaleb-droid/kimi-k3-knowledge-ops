@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/superiorlu/AITreasureBox",
+  "canonical_repository": "superiorlu/AITreasureBox",
+  "canonical_url": "https://github.com/superiorlu/AITreasureBox",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:34:36.834854Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "9b2e43a8d3f5db764a82b7a4e59ec9f27eeb8f55e62e0381ae4a758c6d3c08ad",
+  "sampled_file_digests": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

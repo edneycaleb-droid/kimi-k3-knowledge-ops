@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/infernitytech/sharplight",
+  "canonical_repository": "infernitytech/sharplight",
+  "canonical_url": "https://github.com/infernitytech/sharplight",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:32:54.090805Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "316526f75736775351bca9dfe2d5437a2e011edcdb37423bdaacd53540eb9df6",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "5b2d35c32f36bf71e6f16cb4097c380e92dbdf03a01cd77905c36d4128a02f29",
+    "LICENSE": "e481c050891df7d9641da18ca57dcfd33343aeef57ef05cd46803d46762dbd88",
+    "README.md": "55707e428cf954fcb670545b70b8bafdcdd0a08cfca7d33e53d9e8e205b785ff"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

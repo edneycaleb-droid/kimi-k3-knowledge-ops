@@ -1,0 +1,44 @@
+{
+  "categories": [
+    "agent",
+    "memory",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "kimi-k3",
+      "openai-compatible",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://build.nvidia.com",
+    "https://img.shields.io/badge/AI%20Engine-NVIDIA%20only-76b900",
+    "https://img.shields.io/badge/Core-Electron%20%2B%20React%2019%20%2B%20TypeScript-purple",
+    "https://img.shields.io/badge/License-MIT-green",
+    "https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-blue",
+    "https://integrate.api.nvidia.com/v1"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/nxeacademy-monoagent.json",
+  "schema_version": 1,
+  "source_repository": "nxeacademy/monoagent",
+  "source_url": "https://github.com/nxeacademy/monoagent",
+  "status": "disabled_pending_review"
+}

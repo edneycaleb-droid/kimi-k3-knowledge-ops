@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/189-sketch/dsh-plugins-top",
+  "canonical_repository": "189-sketch/dsh-plugins-top",
+  "canonical_url": "https://github.com/189-sketch/dsh-plugins-top",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T10:33:17.097937Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "236362b97761a201c657df549343fef8837cfede3517c4087631144be5b60cd2",
+  "sampled_file_digests": {
+    "LICENSE": "e12e692511c0b9bd2d3415b81f269dd3100e0de6c088007a656e6a5d441d35f6",
+    "README.md": "513bd65f6121677d5bdb8204bf23b6bc9daf2251fb93537c521ee5fcb2c7c970",
+    "package.json": "06497a3b72f95c578aeec1f9764a20905d27baa9143d9ee05a9ade0e45bb2c84"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}
