@@ -1,0 +1,158 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://agi.apify.com",
+    "https://agi.apify.com/AGENTS.md",
+    "https://api.apify.com/v2/",
+    "https://apify.com/apidojo/tweet-scraper",
+    "https://apify.com/apify/google-search-scraper",
+    "https://apify.com/apify/instagram-scraper",
+    "https://apify.com/apify/rag-web-browser",
+    "https://apify.com/apify/web-fetch",
+    "https://apify.com/apify/web-search",
+    "https://apify.com/apify/website-content-crawler",
+    "https://apify.com/clockworks/tiktok-scraper",
+    "https://apify.com/compass/Google-Maps-Reviews-Scraper",
+    "https://apify.com/compass/crawler-google-places",
+    "https://apify.com/harvestapi/linkedin-company-posts",
+    "https://apify.com/harvestapi/linkedin-profile-scraper",
+    "https://apify.com/junglee/amazon-crawler",
+    "https://apify.com/pricing",
+    "https://apify.com/store",
+    "https://blog.apify.com/how-to-use-mcp/",
+    "https://blog.apify.com/mcp-for-beginners/",
+    "https://chatgpt.com/plugins",
+    "https://claude.ai/new?modal=add-custom-connector&connectorName=Apify&connectorUrl=https%3A%2F%2Fmcp.apify.com%2F%3Fclient%3Dclaude#customize/connectors",
+    "https://console.apify.com/settings/integrations",
+    "https://cursor.com/install-mcp?name=apify&config=eyJ0eXBlIjoiaHR0cCIsInVybCI6Imh0dHBzOi8vbWNwLmFwaWZ5LmNvbS8%2FY2xpZW50PWN1cnNvciJ9",
+    "https://discord.apify.com",
+    "https://docs.apify.com/actors",
+    "https://docs.apify.com/actors/running/permissions#full-permission-actors",
+    "https://docs.apify.com/actors/running/tasks",
+    "https://docs.apify.com/agents",
+    "https://docs.apify.com/agents/payments",
+    "https://docs.apify.com/agents/plugins",
+    "https://docs.apify.com/agents/skills",
+    "https://docs.apify.com/cli",
+    "https://docs.apify.com/integrations/api#api-token",
+    "https://docs.apify.com/integrations/claude-desktop",
+    "https://docs.apify.com/legal",
+    "https://docs.apify.com/mcp",
+    "https://docs.apify.com/mcp#available-tools",
+    "https://docs.apify.com/platform/storage/dataset-schema",
+    "https://docs.apify.com/platform/storage/dataset-schema/multiple-datasets"
+  ],
+  "environment_variable_names": [
+    "APIFY_TOKEN",
+    "URL",
+    "YOUR_APIFY_TOKEN"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    ".mcp.json": {
+      "mcpServers": {
+        "dev": {
+          "headers": {
+            "Authorization": "Bearer ${APIFY_TOKEN}"
+          },
+          "type": "http",
+          "url": "http://localhost:3001"
+        },
+        "stdio": {
+          "args": [
+            "dist/stdio.js"
+          ],
+          "command": "node",
+          "env": {
+            "APIFY_TOKEN": "${APIFY_TOKEN}",
+            "NODE_EXTRA_CA_CERTS": "${NODE_EXTRA_CA_CERTS}"
+          }
+        },
+        "stdio-full": {
+          "args": [
+            "dist/stdio.js",
+            "--tools=actors,docs,runs,storage,tasks,schedules,apify/rag-web-browser"
+          ],
+          "command": "node",
+          "env": {
+            "APIFY_TOKEN": "${APIFY_TOKEN}",
+            "NODE_EXTRA_CA_CERTS": "${NODE_EXTRA_CA_CERTS}"
+          }
+        }
+      }
+    },
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store \u26a1",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "sizes": [
+            "512x512"
+          ],
+          "src": "https://mcp.apify.com/images/apify-icon.png"
+        },
+        {
+          "mimeType": "image/svg+xml",
+          "sizes": [
+            "any"
+          ],
+          "src": "https://mcp.apify.com/images/apify-icon.svg"
+        }
+      ],
+      "name": "com.apify/apify-mcp-server",
+      "remotes": [
+        {
+          "headers": [
+            {
+              "description": "Apify API token, for example 'Bearer <apify-api-token>'. An account with a subscription is the recommended way to authenticate. Agents without an account can instead buy a prepaid, spend-capped token with agentic payments (x402, MPP, or Skyfire) at https://agi.apify.com.",
+              "isRequired": true,
+              "isSecret": true,
+              "name": "Authorization"
+            }
+          ],
+          "type": "streamable-http",
+          "url": "https://mcp.apify.com/"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/apify/apify-mcp-server"
+      },
+      "title": "Apify",
+      "version": "0.24.1",
+      "websiteUrl": "https://mcp.apify.com"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/apify-apify-mcp-server.json",
+  "schema_version": 1,
+  "source_repository": "apify/apify-mcp-server",
+  "source_url": "https://github.com/apify/apify-mcp-server",
+  "status": "disabled_pending_review"
+}

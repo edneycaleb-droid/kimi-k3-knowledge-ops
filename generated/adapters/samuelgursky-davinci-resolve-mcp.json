@@ -1,0 +1,63 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node",
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://code.claude.com/docs/en/plugins/marketplace-reference",
+    "https://github.com/samuelgursky",
+    "https://github.com/samuelgursky/davinci-resolve-mcp#readme",
+    "https://github.com/samuelgursky/davinci-resolve-mcp.git",
+    "https://github.com/samuelgursky/davinci-resolve-mcp/issues",
+    "https://github.com/samuelgursky/davinci-resolve-mcp/issues/new/choose",
+    "https://github.com/samuelgursky/davinci-resolve-mcp/releases",
+    "https://img.shields.io/badge/API%20Coverage-100%25-brightgreen.svg",
+    "https://img.shields.io/badge/Advanced%20",
+    "https://img.shields.io/badge/DaVinci%20Resolve-18.5+-darkred.svg",
+    "https://img.shields.io/badge/Live%20Tested-96.7%25-green.svg",
+    "https://img.shields.io/badge/MCP%20Tools-37%20",
+    "https://img.shields.io/badge/license-MIT-blue.svg",
+    "https://img.shields.io/badge/python-3.10+-green.svg",
+    "https://img.shields.io/badge/version-5.14.45-blue.svg",
+    "https://img.shields.io/npm/v/davinci-resolve-mcp.svg?label=npm&color=CB3837",
+    "https://opensource.org/licenses/MIT",
+    "https://raw.githubusercontent.com/samuelgursky/davinci-resolve-mcp/main/docs/images/control-panel/01-overview.png",
+    "https://www.blackmagicdesign.com/products/davinciresolve",
+    "https://www.bradfordoperations.com/software/post-assistant",
+    "https://www.npmjs.com/package/davinci-resolve-mcp",
+    "https://www.python.org/downloads/"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/samuelgursky-davinci-resolve-mcp.json",
+  "schema_version": 1,
+  "source_repository": "samuelgursky/davinci-resolve-mcp",
+  "source_url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "status": "disabled_pending_review"
+}

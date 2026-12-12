@@ -1,0 +1,84 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "openai-compatible",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.star-history.com/svg?repos=study8677/repobrain&type=Date",
+    "https://deepwiki.com/study8677/repobrain",
+    "https://github.com/BBear0115",
+    "https://github.com/BBear0115.png",
+    "https://github.com/Lling0000",
+    "https://github.com/Lling0000.png",
+    "https://github.com/Subham-KRLX",
+    "https://github.com/Subham-KRLX.png",
+    "https://github.com/SunkenCost",
+    "https://github.com/SunkenCost.png",
+    "https://github.com/abhigyanpatwari",
+    "https://github.com/abhigyanpatwari.png",
+    "https://github.com/aravindhbalaji04",
+    "https://github.com/aravindhbalaji04.png",
+    "https://github.com/chenyi",
+    "https://github.com/chenyi.png",
+    "https://github.com/devalexanderdaza",
+    "https://github.com/devalexanderdaza.png",
+    "https://github.com/flyw1015",
+    "https://github.com/flyw1015.png",
+    "https://github.com/goodmorning10",
+    "https://github.com/goodmorning10.png",
+    "https://github.com/h13181278389",
+    "https://github.com/h13181278389.png",
+    "https://github.com/shuofengzhang",
+    "https://github.com/shuofengzhang.png",
+    "https://github.com/study8677/repobrain/actions",
+    "https://github.com/study8677/repobrain/blob/main/AI_INSTALL.md",
+    "https://github.com/study8677/repobrain/issues",
+    "https://github.com/study8677/repobrain/stargazers",
+    "https://github.com/xiaolai",
+    "https://github.com/xiaolai.png",
+    "https://github.com/xiaolai/nlpm-for-claude",
+    "https://github.com/xixiaoyao/openrouter-api-key",
+    "https://img.shields.io/badge/DeepWiki-Docs-3B82F6?style=flat-square&logo=gitbook&logoColor=white",
+    "https://img.shields.io/badge/License-MIT-22C55E?style=flat-square",
+    "https://img.shields.io/badge/NLPM-audited-7C3AED?style=flat-square",
+    "https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white",
+    "https://img.shields.io/github/actions/workflow/status/study8677/repobrain/test.yml?style=flat-square&label=CI",
+    "https://img.shields.io/github/stars/study8677/repobrain?style=flat-square&color=F59E0B"
+  ],
+  "environment_variable_names": [
+    "GOOGLE_API_KEY",
+    "OPENAI_API_KEY",
+    "OPENAI_BASE_URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/study8677-repobrain.json",
+  "schema_version": 1,
+  "source_repository": "study8677/repobrain",
+  "source_url": "https://github.com/study8677/repobrain",
+  "status": "disabled_pending_review"
+}

@@ -38,9 +38,9 @@
   },
   "decisions": {
     "blocked": 6,
-    "candidate": 6,
-    "rejected": 4,
-    "review": 13
+    "candidate": 9,
+    "rejected": 2,
+    "review": 12
   },
   "safety": {
     "auto_merged": false,

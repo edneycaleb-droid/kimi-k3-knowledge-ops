@@ -1,0 +1,88 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://*",
+    "https://api.example.com",
+    "https://codex-gateway.example.com:8443",
+    "https://codex-gateway.example.com:8443/",
+    "https://containerd.io/docs/2.4/cri/config/",
+    "https://docs.kernel.org/admin-guide/cgroup-v2.html#core-interface-files",
+    "https://docs.kernel.org/bpf/prog_lsm.html",
+    "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/device-nodes-and-capabilities.html",
+    "https://docs.ollama.com/capabilities/structured-outputs",
+    "https://docs.sigstore.dev/cosign/signing/signing_with_blobs/",
+    "https://feeds.example.com/denies.json",
+    "https://github.com/opencontainers/runtime-spec/blob/main/config.md#posix-platform-hooks",
+    "https://github.com/ranganatha76/AI-eBPF-security/releases",
+    "https://github.com/sigstore/cosign/releases/tag/v3.1.6",
+    "https://grafana.example.com/d/guardrail-incidents?from=",
+    "https://kubernetes.example.internal:6443",
+    "https://kubernetes.io/docs/concepts/containers/runtime-class/",
+    "https://kubernetes.io/docs/concepts/overview/working-with-objects/owners-dependents/",
+    "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "https://kubernetes.io/docs/concepts/security/service-accounts/",
+    "https://kyverno.io/policies/psp-migration/add-runtimeclassname/add-runtimeclassname/",
+    "https://localhost:4318",
+    "https://openreports.io/docs/api/"
+  ],
+  "environment_variable_names": [
+    "DATABASE_URL",
+    "GUARDRAIL_APPROVER_TOKEN",
+    "GUARDRAIL_BUNDLED_GRAFANA_URL",
+    "GUARDRAIL_CONSOLE_PORT",
+    "GUARDRAIL_INCIDENT_CONSOLE_URL",
+    "GUARDRAIL_KUBE_TOKEN_FILE",
+    "GUARDRAIL_LOCAL_API_PORT",
+    "GUARDRAIL_METRICS_TOKEN",
+    "GUARDRAIL_OCSF_SIGNING_KEY_FILE",
+    "GUARDRAIL_OPENREPORTS_COLLECTORS",
+    "GUARDRAIL_OPENREPORTS_ENDPOINT",
+    "GUARDRAIL_OPENREPORTS_EVENTS",
+    "GUARDRAIL_OPENREPORTS_NAMESPACES",
+    "GUARDRAIL_OPENREPORTS_TOKEN_FILE",
+    "GUARDRAIL_OPERATOR_TOKEN",
+    "GUARDRAIL_POLICY_CI_TOKEN",
+    "GUARDRAIL_READER_TOKEN",
+    "GUARDRAIL_TRUSTED_KEYS_PATH",
+    "GUARDRAIL_TRUSTED_KEY_DIR",
+    "GUARDRAIL_URL",
+    "INTERNAL_TOKEN_HEADER",
+    "OTEL_EXPORTER_OTLP_CERTIFICATE",
+    "OTEL_EXPORTER_OTLP_ENDPOINT",
+    "OTEL_EXPORTER_OTLP_PROTOCOL",
+    "SECRET",
+    "SUPPORT",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/ranganatha76-ai-ebpf-security-public.json",
+  "schema_version": 1,
+  "source_repository": "ranganatha76/AI-eBPF-security-public",
+  "source_url": "https://github.com/ranganatha76/AI-eBPF-security-public",
+  "status": "disabled_pending_review"
+}

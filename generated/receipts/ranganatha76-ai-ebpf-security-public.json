@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/ranganatha76/AI-eBPF-security-public",
+  "canonical_repository": "ranganatha76/AI-eBPF-security-public",
+  "canonical_url": "https://github.com/ranganatha76/AI-eBPF-security-public",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:59.465736Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "c37b54571f51ca40f5df7faefaad3b9ea8ae72e1995dcb09c7e19b710795bc6d",
+  "sampled_file_digests": {
+    "README.md": "f6246dfc9f3c3ec5b203f71744382aefa746052f1389e612632f3b6c90a422c1"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

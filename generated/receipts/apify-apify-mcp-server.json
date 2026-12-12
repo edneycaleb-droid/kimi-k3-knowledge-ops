@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/apify/apify-mcp-server",
+  "canonical_repository": "apify/apify-mcp-server",
+  "canonical_url": "https://github.com/apify/apify-mcp-server",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:27:53.105262Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "04cd6a2f75a357d7b32239d8db72783a0610d8e80bfc31b36219b30dc0bd1392",
+  "sampled_file_digests": {
+    ".mcp.json": "97626875cce0284c239059648b8582ca2b3252857f15b509acb6ccdefb3f99ad",
+    "Dockerfile": "ea4ccd9beb25ff39cbeb6c896303bd81400cc37ff26a6c53405be89116c03b13",
+    "LICENSE.md": "c48af2a6ca733572f123a4c70dab68c2ae754acf4a4a3d4c85c389b4d1af231b",
+    "README.md": "929be373a950d42f8612e1629ae1fe8b9511097d6578c1ea92b6645854c90953",
+    "package.json": "fc87487e1bc2e0592c65dad074132622705f6f517608968ef36bdbe5f7b7a8e3",
+    "server.json": "2b29b6298c09e6eaeb314a945d3155b8ef2907d72fd665b03c38b9e2bf4e768f"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

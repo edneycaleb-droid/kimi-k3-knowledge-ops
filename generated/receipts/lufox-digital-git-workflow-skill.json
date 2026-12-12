@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/lufox-digital/git-workflow-skill",
+  "canonical_repository": "lufox-digital/git-workflow-skill",
+  "canonical_url": "https://github.com/lufox-digital/git-workflow-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:28:08.312496Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "6f991051a00468f95a560fdd169ebd865f08a980055fc42d58161c8b4c280c33",
+  "sampled_file_digests": {
+    "README.md": "5b8c7e52f8ed17fb037396c7dd9beec9e1ae8c64dddc98a4cc460fe1ab0499dc",
+    "package.json": "d46228d0702b434d7ae31ccc09dc30ed757a4480de2ce1b50d3cadb76c865a51"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

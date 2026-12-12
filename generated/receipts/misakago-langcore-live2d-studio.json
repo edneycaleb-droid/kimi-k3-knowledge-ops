@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/Misakago/langcore-live2d-studio",
+  "canonical_repository": "Misakago/langcore-live2d-studio",
+  "canonical_url": "https://github.com/Misakago/langcore-live2d-studio",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:28:01.157524Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "d57d66703baac0acc979ce1a1721ee9c9bba83d6c4354b95ffbd1016d6f4b2ea",
+  "sampled_file_digests": {
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "README.md": "16d6a87b8ac1700b6466d0a1b01c05f7e18b55ca0f50e35ab2cd86a8abc868ed",
+    "package.json": "32245a718241a645598cbfe2662db70a3ecf8740315af9438d41789c81d2f565"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

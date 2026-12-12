@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/vpress000/oss-radar",
+  "canonical_repository": "vpress000/oss-radar",
+  "canonical_url": "https://github.com/vpress000/oss-radar",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:13.792069Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "77a7dd539da4d1d4c399cef31352138542855cf9af733950f6de0c65de2b132a",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "95db519a13b48363c0a0b1512a31510467287b89bf64a91309e98ff2d6db7c06",
+    "LICENSE": "727425f648b6af741894a14afd3bf8fabc08bad28962bc88bd5a08e786f54c3a",
+    "README.md": "e656bc6838a7e114193fd620c753b0d0dcc65588143550ee06b3a3460b94b709",
+    "pyproject.toml": "42fe74093847c48578d996ca196998c5c27b4b00d4adeac3a86b735f1becf07b"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

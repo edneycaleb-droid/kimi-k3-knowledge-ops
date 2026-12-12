@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/WeftCut/WeftCut",
+  "canonical_repository": "WeftCut/WeftCut",
+  "canonical_url": "https://github.com/WeftCut/WeftCut",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:27:45.725592Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "cf9a765028f87fc0c9a2c2fddc36523da63a7d317efd4a52f54e97b0a9ef26de",
+  "sampled_file_digests": {
+    "LICENSE": "a7f49bedf362d84e9fb5b3523bae049c0a871af5f84f2b6e61748c6f704b667f",
+    "README.md": "6864a86822e96db3317c6716cf5e84f7d8ee0ebe1f00e73200aefecea52f99df",
+    "package.json": "271f53c24ec720ce640195b8b4c4470ce8bb38d1efbced3c29f6d1c9e33388ac"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

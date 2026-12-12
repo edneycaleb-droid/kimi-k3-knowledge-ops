@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/ai-boost/awesome-harness-engineering",
+  "canonical_repository": "ai-boost/awesome-harness-engineering",
+  "canonical_url": "https://github.com/ai-boost/awesome-harness-engineering",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:21.164636Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "e4c3749d44e823aa1b53ac073523b013d7dceb8ea6724b972084feb577ca9a4b",
+  "sampled_file_digests": {
+    "LICENSE": "99bddd278cd07d4a45df5665ae18e33449dbc2693c231dbcd8a7c71537c43eea"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

@@ -1,0 +1,58 @@
+{
+  "categories": [
+    "plugin",
+    "skill"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://app.hermespet.cc",
+    "https://app.hermespet.cc/api/v1/releases/Mosen-0.10.5-universal.dmg",
+    "https://app.hermespet.cc/api/v1/releases/Mosen-0.10.5.AppImage",
+    "https://app.hermespet.cc/api/v1/releases/Mosen-Setup-0.10.5.exe",
+    "https://app.hermespet.cc/api/v1/releases/mosen-phone.apk",
+    "https://app.hermespet.cc/api/v1/releases/mosen.apk",
+    "https://apps.apple.com/us/app/mosen/id6795076829",
+    "https://basion.wang/",
+    "https://basion.wang/mosen/",
+    "https://basion.wang/mosen/download/",
+    "https://github.com/basionwang-bot/mosen.git",
+    "https://github.com/basionwang-bot/mosen/issues",
+    "https://github.com/basionwang-bot/mosen/releases",
+    "https://github.com/basionwang-bot/mosen/releases/latest",
+    "https://github.com/basionwang-bot/mosen/stargazers",
+    "https://img.shields.io/badge/Open--Core%20Frameworks-Apache--2.0-22C55E?style=flat-square",
+    "https://img.shields.io/badge/iOS-",
+    "https://img.shields.io/github/downloads/basionwang-bot/mosen/total?label=Downloads&color=0AA8D8&style=flat-square",
+    "https://img.shields.io/github/stars/basionwang-bot/mosen?label=Stars&color=F59E0B&style=flat-square",
+    "https://img.shields.io/github/v/release/basionwang-bot/mosen?label=Latest%20Release&color=0F62FE&style=flat-square&logo=github",
+    "https://x.com/Basionwang"
+  ],
+  "environment_variable_names": [
+    "MOSEN_DEVICE_TOKEN"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/basionwang-bot-mosen.json",
+  "schema_version": 1,
+  "source_repository": "basionwang-bot/mosen",
+  "source_url": "https://github.com/basionwang-bot/mosen",
+  "status": "disabled_pending_review"
+}
