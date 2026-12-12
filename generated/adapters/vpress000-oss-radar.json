@@ -1,0 +1,82 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://clianything.cc/",
+    "https://discord.gg/reatools",
+    "https://github.com/0kzh/glisse",
+    "https://github.com/AFK-surf/xnulinux",
+    "https://github.com/Alishahryar1/free-claude-code",
+    "https://github.com/BaaRai/ARTEX",
+    "https://github.com/Developing-Gamer/agent-sim",
+    "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "https://github.com/HKUDS/CLI-Anything",
+    "https://github.com/INK-Q/agy-fast",
+    "https://github.com/Koimsurai/Arke",
+    "https://github.com/MZULALI/xj-scanner",
+    "https://github.com/NebuSec/ArtexPot",
+    "https://github.com/Nwflower/Reims-Go",
+    "https://github.com/WhiteBr1ck/agy-powertools",
+    "https://github.com/affaan-m/ECC",
+    "https://github.com/alesha-pro/llm.asm",
+    "https://github.com/baidu/Unlimited-SVG",
+    "https://github.com/beautifulrem/tdl-next",
+    "https://github.com/blader/humanizer",
+    "https://github.com/cloudflare/oxlint-config",
+    "https://github.com/cloudflare/security-audit-skill",
+    "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+    "https://github.com/elementalsouls/Claude-BugHunter",
+    "https://github.com/erkamyaman/unslop-anything",
+    "https://github.com/finiteloop/truss",
+    "https://github.com/firecrawl/yoji",
+    "https://github.com/gary23w/f-ck_data_brokers",
+    "https://github.com/gelenmedya/rustyfiles",
+    "https://github.com/google-gemini/demolab",
+    "https://github.com/jushengzhang/robot-weight-debugging",
+    "https://github.com/keklick1337/silent-hill-pc",
+    "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+    "https://github.com/mattpocock/skills",
+    "https://github.com/microsoft/FreeHand",
+    "https://github.com/morluto/rea",
+    "https://github.com/mxhm11cr/WSM",
+    "https://github.com/nexu-io/opengame",
+    "https://github.com/os6/nospeaker",
+    "https://github.com/petergyang/video-explainer"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/vpress000-oss-radar.json",
+  "schema_version": 1,
+  "source_repository": "vpress000/oss-radar",
+  "source_url": "https://github.com/vpress000/oss-radar",
+  "status": "disabled_pending_review"
+}

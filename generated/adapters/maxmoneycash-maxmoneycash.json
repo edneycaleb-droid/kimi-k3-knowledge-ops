@@ -1,0 +1,53 @@
+{
+  "categories": [
+    "uncategorized"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=code-lands&theme=dark&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=code-lands&theme=light&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=pro-classic&theme=dark&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=pro-classic&theme=light&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=rank&theme=dark&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=rank&theme=light&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=repos-born&theme=dark&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=repos-born&theme=light&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=written-in&theme=dark&v=48957517086",
+    "https://commits.sh/api/badge?handle=maxmoneycash&style=written-in&theme=light&v=48957517086",
+    "https://commits.sh/badges?starter=1",
+    "https://commits.sh/download/mac",
+    "https://commits.sh/maxmoneycash",
+    "https://github.com/maxmoneycash/maxmoneycash",
+    "https://github.com/maxmoneycash?tab=overview&from=2022-01-01&to=2022-12-31",
+    "https://github.com/maxmoneycash?tab=overview&from=2023-01-01&to=2023-12-31",
+    "https://github.com/maxmoneycash?tab=overview&from=2024-01-01&to=2024-12-31",
+    "https://github.com/maxmoneycash?tab=overview&from=2025-01-01&to=2025-12-31",
+    "https://github.com/maxmoneycash?tab=overview&from=2026-01-01&to=2026-12-31",
+    "https://github.com/seammoney",
+    "https://raw.githubusercontent.com/maxmoneycash/maxmoneycash/main/assets/tokens-stack.svg?v=48957517086",
+    "https://raw.githubusercontent.com/maxmoneycash/maxmoneycash/main/assets/wrapped.png?v=48957517086"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/maxmoneycash-maxmoneycash.json",
+  "schema_version": 1,
+  "source_repository": "maxmoneycash/maxmoneycash",
+  "source_url": "https://github.com/maxmoneycash/maxmoneycash",
+  "status": "disabled_pending_review"
+}

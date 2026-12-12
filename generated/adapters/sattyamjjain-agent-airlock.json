@@ -1,0 +1,76 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio",
+      "websocket"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://gist.github.com/sattyamjjain/c07c79e7c3e55588012f616275cbedbe",
+    "https://github.com/awslabs/mcp/security/advisories/GHSA-4prq-p2x5-w9fh",
+    "https://github.com/sattyamjjain/agent-airlock",
+    "https://github.com/sattyamjjain/agent-airlock/actions/workflows/ci.yml",
+    "https://github.com/sattyamjjain/agent-airlock/blob/main/BENCHMARK.md",
+    "https://github.com/sattyamjjain/agent-airlock/blob/main/CHANGELOG.md",
+    "https://github.com/sattyamjjain/agent-airlock/discussions",
+    "https://github.com/sattyamjjain/agent-airlock/issues",
+    "https://img.shields.io/badge/License-Apache_2.0-green",
+    "https://img.shields.io/badge/python-3.11+-3776AB?logo=python&logoColor=white",
+    "https://img.shields.io/github/actions/workflow/status/sattyamjjain/agent-airlock/ci.yml?logo=github&label=CI&color=success",
+    "https://img.shields.io/pypi/dm/agent-airlock?logo=python&logoColor=white&color=success",
+    "https://img.shields.io/pypi/v/agent-airlock?logo=pypi&logoColor=white&color=3775A9",
+    "https://mcp.example.test",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-119050",
+    "https://opensource.org/licenses/Apache-2.0",
+    "https://pypi.org/project/agent-airlock/",
+    "https://pypi.org/project/claude-agent-sdk/",
+    "https://pypi.org/project/google-cloud-modelarmor/",
+    "https://pypi.org/project/textual/",
+    "https://pypistats.org/packages/agent-airlock",
+    "https://sattyamjjain.github.io/agent-airlock/",
+    "https://sattyamjjain.github.io/agent-airlock/benchmarks/",
+    "https://sattyamjjain.github.io/agent-airlock/cves/",
+    "https://www.bestpractices.dev/projects/17732",
+    "https://www.bestpractices.dev/projects/17732/badge",
+    "https://www.python.org/downloads/",
+    "https://www.sattyamjjain.in"
+  ],
+  "environment_variable_names": [
+    "ANTHROPIC_API_KEY",
+    "CODECOV_TOKEN",
+    "GITHUB_TOKEN",
+    "SUPPORTED_GOOGLE_ADK_VERSIONS",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/sattyamjjain-agent-airlock.json",
+  "schema_version": 1,
+  "source_repository": "sattyamjjain/agent-airlock",
+  "source_url": "https://github.com/sattyamjjain/agent-airlock",
+  "status": "disabled_pending_review"
+}

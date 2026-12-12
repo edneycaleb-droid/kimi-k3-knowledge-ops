@@ -1,0 +1,79 @@
+{
+  "categories": [
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://discord.gg/8xuhXXWG8",
+    "https://fsf.org/",
+    "https://github.com/2217173240",
+    "https://github.com/5tarry67",
+    "https://github.com/78percent",
+    "https://github.com/BEIzzI-awa",
+    "https://github.com/HankGrimm",
+    "https://github.com/Misakago/langcore-live2d-package-template",
+    "https://github.com/Misakago/langcore-live2d-studio/discussions",
+    "https://github.com/Misakago/langcore-live2d-studio/discussions/49",
+    "https://github.com/Misakago/langcore-live2d-studio/issues",
+    "https://github.com/Misakago/langcore-live2d-studio/issues/new?template=04-character-remake.yml",
+    "https://github.com/Misakago/langcore-live2d-studio/issues/new?template=05-capsule-slot.yml",
+    "https://github.com/Molinzzj",
+    "https://github.com/Molinzzj/langcore-live2d-studio",
+    "https://github.com/cyxc1124/xiaocaomiao-live2d",
+    "https://github.com/liuzi226308-ai/langcore-live2d-workshop-pack",
+    "https://github.com/livliv-dev/player",
+    "https://github.com/lobehub/lobehub-live2d-studio",
+    "https://github.com/lobehub/lobehub-live2d-studio/issues/1",
+    "https://github.com/monologue1555",
+    "https://github.com/r-earth-or",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?card=1",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=dafeiyu",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=idunn",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=kuroha",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=lana",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=langcore",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=langcore&amp;mode=demo",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=lunahsin",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=nukoruku",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=sori",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=sori&amp;mode=demo",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=xiongmaoren",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=yukishi",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Misakago/langcore-live2d-package-template",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/api/star-history?theme=dark",
+    "https://langcore-live2d-studio.togetherconsider.workers.dev/api/star-history?theme=light"
+  ],
+  "environment_variable_names": [
+    "CLOUDFLARE_API_TOKEN",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/misakago-langcore-live2d-studio.json",
+  "schema_version": 1,
+  "source_repository": "Misakago/langcore-live2d-studio",
+  "source_url": "https://github.com/Misakago/langcore-live2d-studio",
+  "status": "disabled_pending_review"
+}

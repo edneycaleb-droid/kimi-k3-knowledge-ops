@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://huggingface.co/56guaiguai/Qwen4-35B-A3B-Tarkh-Mobile-GGUF",
+    "https://huggingface.co/AMIR9080/dqn-SpaceInvadersNoFrameskip-v4",
+    "https://huggingface.co/Adiutant/colsmol-256m-handwriting-ru",
+    "https://huggingface.co/Akatukisatuki/Qwen2.5-1.5B-abliterated-q4f16_1-MLC",
+    "https://huggingface.co/Ayush4114/bert-finetuned-squad",
+    "https://huggingface.co/Bamboyid/UltronForge-Qwen4-35B-A3B",
+    "https://huggingface.co/Chinna00/Detail_aboutisro",
+    "https://huggingface.co/Ddjdjjziakzndjdjz/Fidjd",
+    "https://huggingface.co/Ghongha007/plane-spotter-rtdetr",
+    "https://huggingface.co/GinDuck/microduck-roller-sprint-2m-roller-2-zf",
+    "https://huggingface.co/GinDuck/microduck-sock-heist-6m-continue-1-p",
+    "https://huggingface.co/GinDuck/microduck-sock-heist-6m-run-1031-1310-f",
+    "https://huggingface.co/GinDuck/microduck-tug-norris-t12",
+    "https://huggingface.co/GlucoseDao/face-age-dinov3",
+    "https://huggingface.co/Halinq/Generatoe",
+    "https://huggingface.co/Jaljalissimo/rybidze-0.6b",
+    "https://huggingface.co/KOTAYE/MamayLM-4B-uk-math5-pot-lora",
+    "https://huggingface.co/KVC899/DoodleOS-source",
+    "https://huggingface.co/Knorrr/gigaam-v4-litert-npu",
+    "https://huggingface.co/Minecrafters/verihire-scam-detector",
+    "https://huggingface.co/Mirahror/wasp2-deepfake-detector",
+    "https://huggingface.co/Nbunberry/1daye",
+    "https://huggingface.co/NidhiiiK/tiny-mistral-tinystories",
+    "https://huggingface.co/Nondual-Observer/Whisper-Large-v3-DOT-Cuckoo",
+    "https://huggingface.co/PARADOXAIlabs/atlas-earth-10m-a",
+    "https://huggingface.co/Pavank-AI-Solutions/raitha-scheme-navigator-kn",
+    "https://huggingface.co/Raghavendra1105/detail_about_ISRO",
+    "https://huggingface.co/Rumiii/Qwen4-35B-A3B-CyberDefence",
+    "https://huggingface.co/RunningHubAI/rh-krea2-006-2500-lora",
+    "https://huggingface.co/RunningHubAI/rh-xing-lora",
+    "https://huggingface.co/Scrappy-Doo/Kimi-K3.1-Pro",
+    "https://huggingface.co/Shakata/7sve7a_lora",
+    "https://huggingface.co/Smaran295/medgemma-2-e4b-it-condition-classifier",
+    "https://huggingface.co/Swight5/Moonburst-Vanguard-3.0",
+    "https://huggingface.co/TheStinger/Ilaria_VC",
+    "https://huggingface.co/Tomoali/pplx-decider-flash-v1.2-ryzen-ai-npu",
+    "https://huggingface.co/Tonic/halo-kernel-w-sft-band-early",
+    "https://huggingface.co/Tonic/halo-kernel-w-sft-band-late",
+    "https://huggingface.co/Tonic/halo-kernel-w-sft-band-mid",
+    "https://huggingface.co/Tonic/halo-kernel-w-sft-gemma4e2b"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/ghlists-new-huggingface-models.json",
+  "schema_version": 1,
+  "source_repository": "GHLists/new-huggingface-models",
+  "source_url": "https://github.com/GHLists/new-huggingface-models",
+  "status": "disabled_pending_review"
+}

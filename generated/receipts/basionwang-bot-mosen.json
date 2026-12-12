@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/basionwang-bot/mosen",
+  "canonical_repository": "basionwang-bot/mosen",
+  "canonical_url": "https://github.com/basionwang-bot/mosen",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:26:14.212884Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "6bf0b28d049324d3ee3c86af9d3fa3922de42989ca7c1141dd2072f2f08c7457",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "1a75866394ee4cd925287e67c40e766e1f45f96e701170fdede7bd0ca83a4af8",
+    "LICENSE": "b9738182c46747cb7cd36cad62d55c8922ca8d0029df280d3d73bb3c95d34935",
+    "README.md": "72183f265d3765f4a4f3b3aa6f9e9013b429f457da6a81fd4aec3359ab8ba1b0",
+    "package.json": "cd1dc73e83bf87ce19c383627529fbca259c9a07b8221c37bea2c2b26622f353"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/vaibhavarora14/job-application-agent",
+  "canonical_repository": "vaibhavarora14/job-application-agent",
+  "canonical_url": "https://github.com/vaibhavarora14/job-application-agent",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:28:22.658278Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "621fd4afae62e7e450923c63cfbe96f4c0c8cdf4d8fb98fdbbf2a30764250a28",
+  "sampled_file_digests": {
+    "LICENSE": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+    "README.md": "4c5b50230eb18e0005cd4167f83e4ec90c4a34be6dfe09355362600183bb12e3",
+    "package.json": "3334c5814145f89789e3f5f0d992ebd9fac7227e1cdaf980abe1e5ccb2c103d3",
+    "server.json": "a9a7cc15de86883480e4cec8d4348e789146ddef5182f51f54ee9cdb9b4ef588"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

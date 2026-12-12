@@ -1,0 +1,21 @@
+{
+  "api_url": "https://api.github.com/repos/lifan-builds/poe2brain",
+  "canonical_repository": "lifan-builds/poe2brain",
+  "canonical_url": "https://github.com/lifan-builds/poe2brain",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:26:45.847382Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "c9fffddb9126fb3a0d655128f742ab5baaee596e6f77f7dfac128e6e48e82186",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "ecda7669e9255a5b36e5a29ac61878323cdbc4cccdceb0cf1bc0224533588b1a",
+    ".mcp.json": "6b87dca410b3b7495d6a56823189114fb105777382925cb895f46e946aa34391",
+    "Dockerfile": "2861a5551b8f5f1d5c54aabeac162ab978209c8c2db6717ad824d6ab39d5878d",
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "README.md": "18bcd3f2479deac2739a4397f9a87117ca49fe5de629caa634137a09fec6d804",
+    "pyproject.toml": "39e9a6bbf92f4f864ab42ed9a5339b570628290214c464c4e18d1aa0be5b1414",
+    "server.json": "35aa8047d095b72a04905f1e1ec6660ba658451625071848611aa17790118c1a"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

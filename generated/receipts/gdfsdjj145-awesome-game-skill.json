@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/gdfsdjj145/awesome-game-skill",
+  "canonical_repository": "gdfsdjj145/awesome-game-skill",
+  "canonical_url": "https://github.com/gdfsdjj145/awesome-game-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:06.440819Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "f77b2579f122d2eb10f09354a9b211dcf9cbf0e0c6ec6eeab9494cb60e12d1b9",
+  "sampled_file_digests": {
+    "LICENSE": "83d0afeaa3d6f8e233fc939ee2d44acb24a3d7c35bfe8748c086c310a4c739af",
+    "README.md": "fd6a559131b8f19a7c2bc86d75cac0bf03dee17da7100ad7c36061d449799a04"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

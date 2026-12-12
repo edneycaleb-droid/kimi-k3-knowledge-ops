@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/sattyamjjain/agent-airlock",
+  "canonical_repository": "sattyamjjain/agent-airlock",
+  "canonical_url": "https://github.com/sattyamjjain/agent-airlock",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:26:53.260983Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "2515a6f1f654d3264161a4773e660cd7029f4cd1474efff36eeac2147c0a042a",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "d6a0a51e11ceb377ea003811e54268444b30d11854a415cfba9d0cbdfac1765f",
+    "Dockerfile": "00bcfeffe92476721075ced1aaf21491b9f9111eab9e79147e22883f38d8fffc",
+    "LICENSE": "d102e62d1a9e4c6b5030334eb87c41e54ca35533e4bcbe5c6833e06cd29b33cb",
+    "README.md": "125ff4dc17fb6084155d1c49ae2cd1f87214f930fb99578a9e0a427dc4de4630",
+    "pyproject.toml": "9a3b1d826efbc0413f2306701c6dca36e46ea5f7d1bb55b725b70c6cfb0b16cd"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

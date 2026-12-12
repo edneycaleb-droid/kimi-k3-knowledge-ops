@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/the911fund/skill-of-skills",
+  "canonical_repository": "the911fund/skill-of-skills",
+  "canonical_url": "https://github.com/the911fund/skill-of-skills",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:52.047836Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "f9c002568b2592d9383d793897f72931be37d7f1924b4b130216d520157b1692",
+  "sampled_file_digests": {
+    "LICENSE": "463fb5859156165aa8447a1ad7868601bce2ca869edf9bb54a90ada9f36ba922"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

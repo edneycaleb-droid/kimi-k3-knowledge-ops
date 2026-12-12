@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/maxmoneycash/maxmoneycash",
+  "canonical_repository": "maxmoneycash/maxmoneycash",
+  "canonical_url": "https://github.com/maxmoneycash/maxmoneycash",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:44.268172Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "e2025af8d6d26a0d8e14b80f85cd0364f4962df402148452989bacefd74f578d",
+  "sampled_file_digests": {
+    "README.md": "f48d5ab576bba7b058785231c82aefe010245b9f198c0daeb92db842507ae1f7"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

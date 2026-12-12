@@ -1,8 +1,8 @@
 {
   "categories": [
     "mcp_server",
-    "plugin",
     "skill",
+    "tool",
     "workflow"
   ],
   "compatibility": {
@@ -12,7 +12,8 @@
       "sse"
     ],
     "targets_matched": [
-      "mcp"
+      "mcp",
+      "python"
     ]
   },
   "documented_https_endpoints": [
@@ -23,13 +24,16 @@
     "https://github.com/Tairitsua/Monica/blob/main/LICENSE.txt",
     "https://github.com/Tairitsua/Monica/discussions",
     "https://github.com/Tairitsua/Monica/issues",
+    "https://github.com/Tairitsua/Tairitsua.Monica.Dapr",
     "https://github.com/abpframework/abp",
-    "https://github.com/user-attachments/assets/250e1e5f-0a78-4b8b-b832-756d682a01bd",
     "https://img.shields.io/badge/docs-monica.dpdns.org-6d5ce7.svg",
     "https://img.shields.io/github/license/Tairitsua/Monica",
     "https://img.shields.io/nuget/v/Monica.Core.svg",
     "https://learn.microsoft.com/api/mcp",
     "https://monica.dpdns.org/",
+    "https://monica.dpdns.org/#example",
+    "https://monica.dpdns.org/demo/media/tour.html?film=readme&lang=en",
+    "https://raw.githubusercontent.com/Tairitsua/Monica/dda9bd982a0aa48e862eb37b39abc1316d6cb39a/.github/media/tour-poster.webp",
     "https://www.nuget.org/packages?q=Monica"
   ],
   "environment_variable_names": [],

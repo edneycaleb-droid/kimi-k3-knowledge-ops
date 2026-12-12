@@ -1,0 +1,21 @@
+{
+  "api_url": "https://api.github.com/repos/ClickHouse/loom",
+  "canonical_repository": "ClickHouse/loom",
+  "canonical_url": "https://github.com/ClickHouse/loom",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:27:00.989088Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "4b369dfcc958bbb1cf2cb19754ed15e610aa966445c69f459b237883657a8896",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "9abc16c78fdebec625cfe2575904a4f3785deb0e6457c9aeaecd0566e2693210",
+    "Dockerfile": "4e7fb4ece0c243061500885c60ac73253700a93af19eecf685e275f74463019d",
+    "LICENSE": "753dc638d90ef5dadba69e56b031039ffbbd9dc2735b95579e9d3f5591577fcf",
+    "README.md": "dca63edd631ad2b195b7b4a088aa82192919fb483d2359e8037172e0f793e9c4",
+    "mcp.json": "0be7f40a3c00e594feac1c1948cb3430640019ba681bcfb9e442297cc8f58b42",
+    "pyproject.toml": "cbae27ce45effc474fb293fd9a5cc7cdfdd8748a812e61841c7e34fdd1af3152",
+    "server.json": "06f74962ede09ce780fd2f6a65a1cbba793312cabd64b76a33d69c953fae3d43"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

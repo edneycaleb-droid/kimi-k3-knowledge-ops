@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/GHLists/new-huggingface-models",
+  "canonical_repository": "GHLists/new-huggingface-models",
+  "canonical_url": "https://github.com/GHLists/new-huggingface-models",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:36.278918Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "24ad9ecc1adbc33499dc3d73cd0ceb797dd6d24a1a420cd037c3c4fd17e6c6f4",
+  "sampled_file_digests": {
+    "README.md": "8a699498971093cb790c53f57388175e3d9bf00947fc4f08a5de0fe304649a48"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}
