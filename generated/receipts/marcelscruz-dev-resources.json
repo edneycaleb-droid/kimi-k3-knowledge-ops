@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/marcelscruz/dev-resources",
+  "canonical_repository": "marcelscruz/dev-resources",
+  "canonical_url": "https://github.com/marcelscruz/dev-resources",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:52.806736Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "1723abc446e1c4594195583c3994b93ce2275d853d67ccfb1185e5dbe6c1c023",
+  "sampled_file_digests": {
+    "LICENSE": "e2dbdacd313153a3ab5117315c56f645f87d1dcde46328e5403f8b3c3b39fc1b",
+    "package.json": "939a4b3f5420814931a7b66a50cdd55ba4fd0444998395ae6031fff24e0914c4"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

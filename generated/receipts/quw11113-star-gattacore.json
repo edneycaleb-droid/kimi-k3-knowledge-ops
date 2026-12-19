@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/quw11113-star/GattaCore",
+  "canonical_repository": "quw11113-star/GattaCore",
+  "canonical_url": "https://github.com/quw11113-star/GattaCore",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:34.101044Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "05bb69db5547b25852262ae345a78294baf8811a06409eaf43bf5ad2c28e454c",
+  "sampled_file_digests": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "README.md": "87b00477eeb07105bec77d35f8eb59d23adb247177fba3274b60f367a3e3b61f"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

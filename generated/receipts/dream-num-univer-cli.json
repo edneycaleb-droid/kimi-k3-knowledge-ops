@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/dream-num/univer-cli",
+  "canonical_repository": "dream-num/univer-cli",
+  "canonical_url": "https://github.com/dream-num/univer-cli",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:42:35.082530Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "5477779c4caf2447c7d6ddd142f003e3084cef622adc8cba26a0114ed1d66df9",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "900105e47081ab568fd353b13b70639b918e4af3b5896852838f83dcaf4de63a",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "870ac73be20ad9d9ac58a24e134e1b8dc0af29de34312320bd191e87d55a5d7e",
+    "package.json": "6124bd944498d69c2bcd40b3edb41152379bffd37ab342bc1f23b76449436fa5"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

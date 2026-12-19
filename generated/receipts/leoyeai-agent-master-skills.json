@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/LeoYeAI/agent-master-skills",
+  "canonical_repository": "LeoYeAI/agent-master-skills",
+  "canonical_url": "https://github.com/LeoYeAI/agent-master-skills",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:42:11.731062Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "ece80d6d9e3f6474cc9704c443c13472ae30ab634d6220c1493dd55c7030af93",
+  "sampled_file_digests": {
+    "LICENSE": "c52dbddb7d688967098e13593e96a823edb98fcfb149219a075a201cc71b4745",
+    "README.md": "2c5b45b9b3864383b7f06beb3c07a4c9add839611ae51a247a2da8bc08ce58c5"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

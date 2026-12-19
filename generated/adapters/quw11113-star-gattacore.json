@@ -1,0 +1,62 @@
+{
+  "categories": [
+    "agent",
+    "memory",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "kimi-code",
+      "mcp",
+      "openai-compatible",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.star-history.com/svg?repos=quw11113-star/GattaCore&amp;type=Date",
+    "https://api.star-history.com/svg?repos=quw11113-star/GattaCore&amp;type=Date&amp;theme=dark",
+    "https://fsf.org/",
+    "https://github.com/MoonshotAI/kimi-code",
+    "https://github.com/compose-miuix-ui/miuix",
+    "https://github.com/earendil-works/pi",
+    "https://github.com/libxposed/api",
+    "https://github.com/omnimind-ai/OmniBot",
+    "https://github.com/quw11113-star/GattaCore",
+    "https://github.com/quw11113-star/GattaCore/issues",
+    "https://github.com/quw11113-star/GattaCore/releases",
+    "https://github.com/quw11113-star/GattaCore/stargazers",
+    "https://img.shields.io/badge/Assistant%20Integrations-ColorOS%20%26%20HyperOS-1677FF",
+    "https://img.shields.io/badge/minSdk-33-3DDC84?logo=android&amp;logoColor=white",
+    "https://img.shields.io/github/downloads/quw11113-star/GattaCore/total?logo=github&amp;label=Downloads&amp;color=1677FF",
+    "https://img.shields.io/github/stars/quw11113-star/GattaCore?logo=github&amp;label=Stars&amp;color=1677FF",
+    "https://linux.do",
+    "https://models.dev/",
+    "https://o.doubao.com/",
+    "https://openai.com/codex/",
+    "https://trendshift.io/api/badge/trendshift/repositories/116433/daily?language=Kotlin",
+    "https://www.gnu.org/licenses/",
+    "https://www.gnu.org/licenses/why-not-lgpl.html",
+    "https://www.star-history.com/#quw11113-star/GattaCore&amp;Date"
+  ],
+  "environment_variable_names": [
+    "ROOTLESS_SUPPORT"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/quw11113-star-gattacore.json",
+  "schema_version": 1,
+  "source_repository": "quw11113-star/GattaCore",
+  "source_url": "https://github.com/quw11113-star/GattaCore",
+  "status": "disabled_pending_review"
+}

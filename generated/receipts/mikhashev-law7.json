@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/mikhashev/law7",
+  "canonical_repository": "mikhashev/law7",
+  "canonical_url": "https://github.com/mikhashev/law7",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:41:17.041347Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "cfd7261d03058130accb82f439b6cb9feae387082f481a03ae5e3c9518885210",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "8a5858b245c2c30db823ed13cd67c3511bd3a48c861deeb753a90dbc1ba96df4",
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "README.md": "200c4433379826c465c7106012a7a32c45274c0ef4741c2aa4fe8788d2b970c3",
+    "package.json": "ca6612366dbc7624538e278cc65d9d4e4b5c1414f46d5ca29a017ff831869453",
+    "pyproject.toml": "d21a9d1a0503e5fd6dafc6f74428c3894dbeccdafe99c46231ce65b7bce51227"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

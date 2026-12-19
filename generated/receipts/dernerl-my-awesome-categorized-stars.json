@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/dernerl/my-awesome-categorized-stars",
+  "canonical_repository": "dernerl/my-awesome-categorized-stars",
+  "canonical_url": "https://github.com/dernerl/my-awesome-categorized-stars",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:46.806643Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b9d3ae7d2db4afaffdfd44666d4112fcd71e8e464727583cf33cdf926a7e8b43",
+  "sampled_file_digests": {
+    "LICENSE": "c71e35eb2fac88b8a68ebb782de7636994fad6f662b52d1d2c28af3c9957fdcf",
+    "README.md": "9a7d61b099070647d895cd1ee983833b185e9e957c4c7aa5ea19c2dcad8410e8",
+    "requirements.txt": "f595b9ed6fe0beb73644b7c4727c59026f6faf41c8e9166b63b51d785cf8d429"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

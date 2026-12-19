@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/chocochu/kask",
+  "canonical_repository": "chocochu/kask",
+  "canonical_url": "https://github.com/chocochu/kask",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:41:04.565168Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "15827254dc11471373c624b3a5f221dc8e5c80b25f917dbe1b75966b0c521c33",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "6c82c056f4dba2c6a08365dcf0307007fbade18f242c42b8d90dca79f8d4b6e0",
+    "LICENSE": "09e65777d9879e202cdd75057e18fee52a0c166b790a69f662c60bda49136d53",
+    "README.md": "db057bee9691ff32f6741a810953304ed5fc82eddf3e32ac0ddddcdde190180f",
+    "package.json": "0680bd1702adf9ab44a30bfeaf03173b94066f85e06a5ad9a1407f7c807fc159"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

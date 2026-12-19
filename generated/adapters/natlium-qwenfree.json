@@ -1,0 +1,57 @@
+{
+  "categories": [
+    "memory",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://api.groq.com/openai/v1",
+    "https://api.orcarouter.ai/v1",
+    "https://github.com/Natlium/qwenfree/releases",
+    "https://integrate.api.nvidia.com/v1",
+    "https://qwenfree-relay.natlium0000.workers.dev",
+    "https://qwenfree-relay.natlium0000.workers.dev/v1",
+    "https://room-chat.natlium0000.workers.dev",
+    "https://room-chat.natlium0000.workers.dev/",
+    "https://room-chat.natlium0000.workers.dev/?room=XXXXXXXX",
+    "https://tokenharbor.ai/v1",
+    "https://your-host.example.com"
+  ],
+  "environment_variable_names": [
+    "ANDROID_KEYSTORE_BASE64",
+    "ANDROID_KEYSTORE_PASS",
+    "CLOUDFLARE_API_TOKEN",
+    "DEFAULT_API_KEY",
+    "FEEDBACK_ADMIN_TOKEN",
+    "GEMINI_API_KEY",
+    "GROQ_API_KEY",
+    "HOME_URL",
+    "KEYS",
+    "KEYSTORE",
+    "KEYSTORE_PASS",
+    "NVIDIA_API_KEY",
+    "ORCAROUTER_API_KEY",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/natlium-qwenfree.json",
+  "schema_version": 1,
+  "source_repository": "Natlium/qwenfree",
+  "source_url": "https://github.com/Natlium/qwenfree",
+  "status": "disabled_pending_review"
+}

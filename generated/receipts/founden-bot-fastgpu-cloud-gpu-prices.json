@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/founden-bot/fastgpu-cloud-gpu-prices",
+  "canonical_repository": "founden-bot/fastgpu-cloud-gpu-prices",
+  "canonical_url": "https://github.com/founden-bot/fastgpu-cloud-gpu-prices",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:45.366875Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "502d5188dc6ac60f6eaa7037167371be62c3e8c845c272c080b48f342285bb4c",
+  "sampled_file_digests": {
+    "README.md": "25d5fdafd32e1dc570e5d30f50cd7c1a7f5452ff0c36ae544b47bc54578352a4",
+    "mcp.json": "9acf9fbd09d6f1557452af7e547a0986e00e7e29ab1d6204e1dceb4a5218fe0c",
+    "server.json": "7960f22ffd3d7e732dedf260fefa39f9517d415b04a10ec1d629e0816b221c85"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

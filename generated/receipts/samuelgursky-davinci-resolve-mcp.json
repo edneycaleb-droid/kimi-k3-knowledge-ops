@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/samuelgursky/davinci-resolve-mcp",
+  "canonical_repository": "samuelgursky/davinci-resolve-mcp",
+  "canonical_url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:41:22.871922Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "0c42d859eb87baddd862a0cc26625f937ce83274d2eb313ce67c0b28def05e18",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "d9be8acd13b940607425e54552de87c9b1e313797facb3a9c81e7c77e2283878",
+    "LICENSE": "ab45769f0fc180bec9877e050c5467283f4c023e8571a44780195dc16d764d97",
+    "README.md": "f84a917f0613541ca6b86714dc94addc6900905501cc6330b2b8b5d449695b2c",
+    "package.json": "e4f850dce577b11c5107a5168ff1a8396c7a0005db3ad95fbc2b05b6d65ed30d",
+    "requirements.txt": "8c5a69a398447a6ecd719256c3abe351b125cd1d6f6e86a09112e186e073fc57"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

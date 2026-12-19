@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/Natlium/qwenfree",
+  "canonical_repository": "Natlium/qwenfree",
+  "canonical_url": "https://github.com/Natlium/qwenfree",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:03.229726Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "0daebdc3b15e6f5b7a659669ba66fe59e13b099c4666ebb743473ebf64262d87",
+  "sampled_file_digests": {
+    "README.md": "18ba31daeb165074a9d4f614a18aa166f67b721cda2f20a2cedaf27d8e78537a"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

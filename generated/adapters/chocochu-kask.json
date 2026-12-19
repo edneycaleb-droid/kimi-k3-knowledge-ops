@@ -1,0 +1,56 @@
+{
+  "categories": [
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://",
+    "https://agentskills.io",
+    "https://agentskills.io/specification",
+    "https://bun.sh",
+    "https://craftwork.design/skills/swiftui-pro",
+    "https://crustjs.com",
+    "https://fumadocs.dev",
+    "https://github.com/cloudflare/agent-skills-discovery-rfc",
+    "https://github.com/getsentry/dotagents",
+    "https://github.com/lobehub/lobe-icons",
+    "https://github.com/vercel-labs/skills",
+    "https://kask.chocology.dev",
+    "https://modelcontextprotocol.io",
+    "https://nodejs.org",
+    "https://press.fumadocs.dev",
+    "https://simpleicons.org",
+    "https://tegami.fuma-nama.dev"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/chocochu-kask.json",
+  "schema_version": 1,
+  "source_repository": "chocochu/kask",
+  "source_url": "https://github.com/chocochu/kask",
+  "status": "disabled_pending_review"
+}

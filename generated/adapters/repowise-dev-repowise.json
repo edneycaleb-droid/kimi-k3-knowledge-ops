@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node",
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.repowise.dev/ci/coverage",
+    "https://api.repowise.dev/mcp",
+    "https://discord.gg/cQVpuDB6rh",
+    "https://docs.repowise.dev",
+    "https://docs.repowise.dev/setup.md",
+    "https://fsf.org/",
+    "https://github.com/apps/repowise-bot",
+    "https://github.com/repowise-dev/repowise",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/start/USER_GUIDE.md",
+    "https://github.com/repowise-dev/repowise/issues",
+    "https://github.com/repowise-dev/repowise/pull/7292",
+    "https://img.shields.io/badge/Apex-00A1E0?style=flat-square&logo=salesforce&logoColor=white",
+    "https://img.shields.io/badge/ArkTS-0A59F7?style=flat-square&logoColor=white",
+    "https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white",
+    "https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white",
+    "https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white",
+    "https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black",
+    "https://img.shields.io/badge/COBOL-005CA5?style=flat-square",
+    "https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white",
+    "https://img.shields.io/badge/Codex_CLI-000000?style=flat-square&logo=openai&logoColor=white",
+    "https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white",
+    "https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white",
+    "https://img.shields.io/badge/Delphi-EE1F35?style=flat-square&logo=delphi&logoColor=white",
+    "https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white",
+    "https://img.shields.io/badge/F%23-378BBA?style=flat-square&logo=fsharp&logoColor=white",
+    "https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white",
+    "https://img.shields.io/badge/GitHub_Copilot_CLI-000000?style=flat-square&logo=githubcopilot&logoColor=white",
+    "https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white",
+    "https://img.shields.io/badge/Hermes-000000?style=flat-square&logoColor=white",
+    "https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white",
+    "https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black",
+    "https://img.shields.io/badge/Kiro-790ECB?style=flat-square&logoColor=white",
+    "https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white",
+    "https://img.shields.io/badge/LIVE_DEMO-repowise.dev-0A0A0A?style=for-the-badge&labelColor=B9A3E3",
+    "https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=lua&logoColor=white",
+    "https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white",
+    "https://img.shields.io/badge/OpenCode-000000?style=flat-square&logo=opencode&logoColor=white",
+    "https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white",
+    "https://img.shields.io/badge/PR_BOT-repowise.dev%2Fbot-0A0A0A?style=for-the-badge&labelColor=B9A3E3",
+    "https://img.shields.io/badge/Perl-39457E?style=flat-square&logo=perl&logoColor=white"
+  ],
+  "environment_variable_names": [
+    "ACTIONS_ID_TOKEN_REQUEST_TOKEN",
+    "ACTIONS_ID_TOKEN_REQUEST_URL",
+    "CACHE_KEY",
+    "GH_TOKEN",
+    "LANGUAGE_SUPPORT",
+    "REPORTS",
+    "RUN_URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "This repo's dependency graph, git history and decisions, so your agent answers from evidence.",
+      "name": "dev.repowise/repowise",
+      "packages": [
+        {
+          "identifier": "repowise",
+          "packageArguments": [
+            {
+              "description": "The repowise CLI subcommand that starts the MCP server",
+              "type": "positional",
+              "value": "mcp"
+            },
+            {
+              "description": "Path to the repository to serve, indexed first with `repowise init`. Optional: if omitted, the server serves the nearest indexed repository at or above the working directory, falling back to the working directory itself when there is none.",
+              "format": "filepath",
+              "isRequired": false,
+              "type": "positional",
+              "valueHint": "repo_path"
+            },
+            {
+              "description": "Transport protocol",
+              "name": "--transport",
+              "type": "named",
+              "value": "stdio"
+            }
+          ],
+          "registryType": "pypi",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.64.1"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://api.repowise.dev/mcp"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/repowise-dev/repowise"
+      },
+      "title": "Repowise",
+      "version": "0.64.1",
+      "websiteUrl": "https://www.repowise.dev"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/repowise-dev-repowise.json",
+  "schema_version": 1,
+  "source_repository": "repowise-dev/repowise",
+  "source_url": "https://github.com/repowise-dev/repowise",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,151 @@
+{
+  "categories": [
+    "mcp_server",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "kimi-k3",
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=FastGPU&connectorUrl=https%3A%2F%2Ffastgpu.co%2Fapi%2Fmcp",
+    "https://claude.ai/directory/fastgpu",
+    "https://doi.org/10.5281/zenodo.22842387",
+    "https://doi.org/10.5281/zenodo.24989503",
+    "https://fastgpu.co/api/for-providers/sample?format=csv&download=1",
+    "https://fastgpu.co/api/for-providers/sample?format=json&download=1",
+    "https://fastgpu.co/api/mcp",
+    "https://fastgpu.co/blog/b200-vs-h200-vs-h100-cloud-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/blog/cheapest-a100-80gb-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/blog/cheapest-b200-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/blog/cheapest-h100-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/blog/cheapest-rtx-5090-cloud-gpu-prices-2027?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/brand/icon-512.png",
+    "https://fastgpu.co/calculator",
+    "https://fastgpu.co/dataset",
+    "https://fastgpu.co/docs",
+    "https://fastgpu.co/for-providers",
+    "https://fastgpu.co/gpu-deals",
+    "https://fastgpu.co/gpu-pricing",
+    "https://fastgpu.co/gpu-pricing/best-rtx-5090-rtx-4090-cloud-rental-2027",
+    "https://fastgpu.co/gpu-pricing/cheapest-nvidia-b200-h200-cloud-gpus-2027",
+    "https://fastgpu.co/gpu-pricing/cheapest-serverless-vllm-gpu-hosting-2027",
+    "https://fastgpu.co/gpu-pricing/dedicated-monthly-gpu-server-pricing-2027",
+    "https://fastgpu.co/gpu-pricing/deepseek-r1-v3-cloud-gpu-hosting-cost-2027",
+    "https://fastgpu.co/gpu-pricing/eu-sovereign-cloud-gpu-pricing-2027",
+    "https://fastgpu.co/gpu-pricing/fine-tuning-llama-qwen-cloud-gpu-cost-2027",
+    "https://fastgpu.co/gpu-pricing/l40s-vs-a100-80gb-cost-comparison-2027",
+    "https://fastgpu.co/gpu-pricing/runpod-pricing-2027",
+    "https://fastgpu.co/gpu-pricing/runpod-vs-vast-vs-vultr-h100-cost-2027",
+    "https://fastgpu.co/gpu-pricing/vast-ai-pricing-2027",
+    "https://fastgpu.co/gpu-pricing/vultr-cloud-gpu-pricing-2027",
+    "https://fastgpu.co/gpu-pricing?utm_source=github&utm_medium=readme&utm_campaign=q1-2027",
+    "https://fastgpu.co/gpu-pricing?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/gpu-pricing?utm_source=mcp-registry&utm_medium=listing&utm_campaign=q1-2027",
+    "https://fastgpu.co/gpus/a100-80gb?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/gpus/b200?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/gpus/h100-pcie?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/gpus/h100-sxm?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/gpus/h200?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark",
+    "https://fastgpu.co/gpus/l40s?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-gpu-benchmark"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "mcp.json": {
+      "config": {
+        "mcpServers": {
+          "fastgpu": {
+            "url": "https://fastgpu.co/api/mcp"
+          }
+        }
+      },
+      "description": "Live cloud GPU rental prices across 45+ clouds (H100, H200, B200, B300, A100, L40S, RTX 5090/4090), LLM VRAM workload matcher, fine-tuning estimator, and 30 Q1 2027 pricing & workload resources. Zero auth over Streamable HTTP.",
+      "homepage": "https://fastgpu.co/gpu-pricing",
+      "name": "FastGPU MCP Server",
+      "resources": [
+        "fastgpu://tools/llm-training-inference-cost-calculator",
+        "fastgpu://pricing/q1-2027-flagships",
+        "fastgpu://pricing/2027",
+        "fastgpu://pricing/2027/vultr-cloud-gpu-pricing-2027",
+        "fastgpu://pricing/2027/runpod-vs-vast-vs-vultr-h100-cost-2027",
+        "fastgpu://pricing/2027/cheapest-nvidia-b200-h200-cloud-gpus-2027",
+        "fastgpu://pricing/2027/best-rtx-5090-rtx-4090-cloud-rental-2027",
+        "fastgpu://pricing/2027/l40s-vs-a100-80gb-cost-comparison-2027",
+        "fastgpu://pricing/2027/cheapest-serverless-vllm-gpu-hosting-2027",
+        "fastgpu://pricing/2027/fine-tuning-llama-qwen-cloud-gpu-cost-2027",
+        "fastgpu://pricing/2027/deepseek-r1-v3-cloud-gpu-hosting-cost-2027",
+        "fastgpu://pricing/2027/dedicated-monthly-gpu-server-pricing-2027",
+        "fastgpu://pricing/2027/eu-sovereign-cloud-gpu-pricing-2027",
+        "fastgpu://pricing/2027/runpod-pricing-2027",
+        "fastgpu://pricing/2027/vast-ai-pricing-2027",
+        "fastgpu://pricing/2027/cheapest-gpu-for-huggingface-models-2027",
+        "fastgpu://pricing/2027/vultr-vs-runpod-vs-vast-free-credits-2027",
+        "fastgpu://workloads",
+        "fastgpu://workloads/fine-tune-70b-llm-on-h100",
+        "fastgpu://workloads/production-vllm-inference-cost",
+        "fastgpu://workloads/comfyui-flux-ai-video-gpu-pricing",
+        "fastgpu://workloads/runpod-alternative-pricing",
+        "fastgpu://workloads/vast-ai-reliability-vs-managed-gpu",
+        "fastgpu://workloads/lambda-labs-availability-alternatives",
+        "fastgpu://workloads/vultr-cloud-gpu-guide",
+        "fastgpu://workloads/8x-h200-multi-node-training",
+        "fastgpu://workloads/reserved-vs-spot-break-even",
+        "fastgpu://workloads/serverless-gpu-cold-start-cost",
+        "fastgpu://workloads/audio-whisper-batch-gpu-cost",
+        "fastgpu://workloads/local-4x4090-vs-cloud-rental-roi"
+      ],
+      "tools": [
+        "list_gpu_prices",
+        "match_workload",
+        "estimate_finetune_cost"
+      ],
+      "transport": "streamable-http",
+      "url": "https://fastgpu.co/api/mcp"
+    },
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Live cloud GPU prices (H100, H200, B200, A100, RTX 5090), LLM VRAM matcher & fine-tuning costs.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "sizes": [
+            "512x512"
+          ],
+          "src": "https://fastgpu.co/brand/icon-512.png"
+        }
+      ],
+      "name": "co.fastgpu/fastgpu",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://fastgpu.co/api/mcp"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/founden-bot/fastgpu-cloud-gpu-prices"
+      },
+      "title": "FastGPU",
+      "version": "1.2.0",
+      "websiteUrl": "https://fastgpu.co/gpu-pricing?utm_source=mcp-registry&utm_medium=listing&utm_campaign=q1-2027"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/founden-bot-fastgpu-cloud-gpu-prices.json",
+  "schema_version": 1,
+  "source_repository": "founden-bot/fastgpu-cloud-gpu-prices",
+  "source_url": "https://github.com/founden-bot/fastgpu-cloud-gpu-prices",
+  "status": "disabled_pending_review"
+}

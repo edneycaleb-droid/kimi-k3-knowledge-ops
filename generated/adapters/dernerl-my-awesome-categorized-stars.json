@@ -1,0 +1,81 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://codeberg.org/janikvonrotz/awesome-powershell",
+    "https://deepmind.google/technologies/gemini/",
+    "https://discord.gg/reatools",
+    "https://docs.ansible.com",
+    "https://github.com/AI-Unified-Process/marketplace",
+    "https://github.com/AlexsJones/llmfit",
+    "https://github.com/AndyMik90/Aperant",
+    "https://github.com/Azure/microsoft-365-certification-quick-evaluation",
+    "https://github.com/AzureAD/Deployment-Plans",
+    "https://github.com/BenjaminIheukumere/secrets_find0r",
+    "https://github.com/Cloudy261/kicktipp-mcp",
+    "https://github.com/ComposioHQ/awesome-claude-skills",
+    "https://github.com/CrowdStrike/falconpy",
+    "https://github.com/CrowdStrike/foundry-sample-mitre",
+    "https://github.com/CrowdStrike/foundry-sample-rapid-response",
+    "https://github.com/CrowdStrike/psfalcon",
+    "https://github.com/DanielChronlund/DCSecurityOperations",
+    "https://github.com/Deyda/Citrix",
+    "https://github.com/Deyda/Documentation",
+    "https://github.com/DietrichGebert/ponytail",
+    "https://github.com/EUCweb/BIS-F",
+    "https://github.com/Ellerbach/docfx-companion-tools",
+    "https://github.com/Fast-Editor/Lynkr",
+    "https://github.com/Fission-AI/OpenSpec",
+    "https://github.com/GLips/Figma-Context-MCP",
+    "https://github.com/Getty/briefing",
+    "https://github.com/HQarroum/awesome-iot",
+    "https://github.com/HotCakeX/Harden-Windows-Security",
+    "https://github.com/IainKay/ram-altman",
+    "https://github.com/Jing-yilin/linkedin-mcp-server",
+    "https://github.com/JuliusBrussee/caveman",
+    "https://github.com/JustVugg/colibri",
+    "https://github.com/Kai-Jungsthoefel/SOMA",
+    "https://github.com/KelvinTegelaar/RunAsUser",
+    "https://github.com/Keyvanhardani/german-ocr",
+    "https://github.com/Kilo-Org/kilocode",
+    "https://github.com/LGUG2Z/komorebi",
+    "https://github.com/LLM-Coding/Semantic-Anchors",
+    "https://github.com/LLM-Coding/Spec-Driven",
+    "https://github.com/LilithSemi/claude-for-hardware"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/dernerl-my-awesome-categorized-stars.json",
+  "schema_version": 1,
+  "source_repository": "dernerl/my-awesome-categorized-stars",
+  "source_url": "https://github.com/dernerl/my-awesome-categorized-stars",
+  "status": "disabled_pending_review"
+}

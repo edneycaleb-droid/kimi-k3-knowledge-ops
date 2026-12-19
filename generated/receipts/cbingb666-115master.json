@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/cbingb666/115master",
+  "canonical_repository": "cbingb666/115master",
+  "canonical_url": "https://github.com/cbingb666/115master",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:41:47.540911Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "8beaf023b6322a725c6fed3b4a07d6df2bfe0281b7b43ae70479ef248e911540",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "0e477b66127155e26e17f8a2f6b5f41f1bf55f8a01919b89063c1239881897db",
+    "LICENSE": "fb88b3930872d99de4e002950c2bc7f2eb3eb6b3d01b0f4a0be13e9bd8908819",
+    "README.md": "de968f63bfe09730a2d39be0daa804e37dc841032b1c1d3e2f0cced590ccfa2a",
+    "package.json": "dec2ef896d7450a6691900f686e05332c67b85ebb1ae2e631786578ef9435364"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

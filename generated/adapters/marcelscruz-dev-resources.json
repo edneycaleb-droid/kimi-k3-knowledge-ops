@@ -1,0 +1,34 @@
+{
+  "categories": [
+    "uncategorized"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://github.com/marcelscruz/dev-resources#readme",
+    "https://github.com/marcelscruz/dev-resources.git",
+    "https://github.com/marcelscruz/dev-resources/issues"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/marcelscruz-dev-resources.json",
+  "schema_version": 1,
+  "source_repository": "marcelscruz/dev-resources",
+  "source_url": "https://github.com/marcelscruz/dev-resources",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/dodo-labs-ai/apive",
+  "canonical_repository": "dodo-labs-ai/apive",
+  "canonical_url": "https://github.com/dodo-labs-ai/apive",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:41:35.064631Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "af57687edb488d47b3ab9a07cf66678ad0cac88affb56c9bce66940161c36502",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "03337ac466169be245b22492d45c6e5af5e73e9e9dd55dfb131dcd20c3930a35",
+    "Dockerfile": "39c273eb403ef69d1ca7bb251feebaa23aacc97a47c696941af95a3f7f623ffb",
+    "LICENSE": "97c6f9c3489e270400b5eaa4c25515cb0365608b4b3b974a1d76b23a15fe6975",
+    "README.md": "ffb0a9c37567967089d39091c63c741f55a154fbf12907fc5f8597372c620a70",
+    "pyproject.toml": "8aebd81292cc9583e66346062a5f2cb8d2106297384a2a8d70750737328a1e6a",
+    "server.json": "0efaf015cd298dd6b8b4680eec62f7ac6600e4f3bc20d71aada4562d17111ce9"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

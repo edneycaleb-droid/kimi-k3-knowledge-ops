@@ -1,0 +1,84 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "openai-compatible",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://aider.chat",
+    "https://bub.build",
+    "https://chatcut.io",
+    "https://design.minimax.io",
+    "https://example.com/keys",
+    "https://example.com/search?q=$",
+    "https://finchwork.app/",
+    "https://github.com/Aelios-project/Aelios",
+    "https://github.com/ClickPM",
+    "https://github.com/HKUDS/nanobot",
+    "https://github.com/Lingwcy/eta",
+    "https://github.com/Magiczerowxy",
+    "https://github.com/MichaelKinsy/PiG",
+    "https://github.com/MokitaStark/reeve-releases",
+    "https://github.com/MuLiuSaMa/MeowCode",
+    "https://github.com/QuantumNous/new-api",
+    "https://github.com/Simon-He95/best-agent-releases",
+    "https://github.com/SivanCola/deepzora",
+    "https://github.com/YangHonghang",
+    "https://github.com/akiiwa-games/AgentCompass",
+    "https://github.com/alibaba/open-code-review",
+    "https://github.com/esengine/DeepSeek-Reasonix/tree/main-v2",
+    "https://github.com/helloChenLei",
+    "https://github.com/huangguang1999",
+    "https://github.com/joewongjc/type4me",
+    "https://github.com/magpie-community/plugins/issues/614",
+    "https://github.com/microsoft/FreeHand",
+    "https://github.com/mikidaren/Magpie-Rhino",
+    "https://github.com/oceanbase/powercontext",
+    "https://github.com/pmndre/pine",
+    "https://github.com/qingnian108",
+    "https://github.com/risense-ai/respire-magpie",
+    "https://github.com/rushsinging/aemeath",
+    "https://github.com/walidboulanouar/freefall",
+    "https://github.com/webkubor",
+    "https://github.com/yetone/magpie/blob/main/docs/subsystems/provider-plugins.md#a-plugins-daily-check-in",
+    "https://github.com/yetone/magpie/blob/v0.1.1273/docs/subsystems/gateway-request-hooks.md",
+    "https://github.com/zy1233/pi-python",
+    "https://junie.jetbrains.com/",
+    "https://kilo.ai"
+  ],
+  "environment_variable_names": [
+    "NMEM_API_KEY",
+    "NMEM_API_URL",
+    "NPM_TOKEN",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/magpie-community-plugins.json",
+  "schema_version": 1,
+  "source_repository": "magpie-community/plugins",
+  "source_url": "https://github.com/magpie-community/plugins",
+  "status": "disabled_pending_review"
+}

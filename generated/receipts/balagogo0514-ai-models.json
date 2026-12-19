@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/Balagogo0514/AI-models",
+  "canonical_repository": "Balagogo0514/AI-models",
+  "canonical_url": "https://github.com/Balagogo0514/AI-models",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:51.328761Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "d1b06c4a309c16c2e9004cf432a921fa377f175577586095eafbb9713926a2c8",
+  "sampled_file_digests": {
+    "README.md": "6340151f0284f8d2ea63b59497dffbbdb5d437038d19abb71b50dfcf0ce143b2"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

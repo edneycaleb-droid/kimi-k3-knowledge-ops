@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/iJetLi/dsh-providers-hub",
+  "canonical_repository": "iJetLi/dsh-providers-hub",
+  "canonical_url": "https://github.com/iJetLi/dsh-providers-hub",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:09.262067Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "5d1348047f362c6aa6abac8157285fd2510cfa399f7613f5963ea40d5839860c",
+  "sampled_file_digests": {
+    "LICENSE": "0f62f49c7c75f82fe6d88eebfbdd1b647a89e42ab765ee470d0496af40ec0b25",
+    "README.md": "6bef0d3f37e40368a93c8699dfbdf4f203ce0908cd1a7c6f225375327e847edc",
+    "package.json": "90efe140ea11ca810252dc2992ff68d0b6ba6e53c9e3663e7fae373525505c84"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

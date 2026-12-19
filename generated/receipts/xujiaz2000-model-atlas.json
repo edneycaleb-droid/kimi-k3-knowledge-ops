@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/xujiaz2000/model-atlas",
+  "canonical_repository": "xujiaz2000/model-atlas",
+  "canonical_url": "https://github.com/xujiaz2000/model-atlas",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:57.201957Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "8e2cb33c1db86833ec6580185d523d3ad0930ca072d347d0a9ef65fbc983e23f",
+  "sampled_file_digests": {
+    "README.md": "88203a5071c70d071de1650d392628dfe11e96f99c4380be9a750328cf6ccccd"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

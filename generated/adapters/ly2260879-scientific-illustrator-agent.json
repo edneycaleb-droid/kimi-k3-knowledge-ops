@@ -1,0 +1,45 @@
+{
+  "categories": [
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.star-history.com/svg?repos=LY2260879/scientific-illustrator-agent&type=Date",
+    "https://github.com/LY2260879/scientific-illustrator-agent",
+    "https://github.com/LY2260879/scientific-illustrator-agent/actions/workflows/windows-offline.yml",
+    "https://github.com/LY2260879/scientific-illustrator-agent/actions/workflows/windows-offline.yml/badge.svg",
+    "https://github.com/LY2260879/scientific-illustrator-agent/archive/refs/heads/main.zip",
+    "https://github.com/LY2260879/scientific-illustrator-agent/releases/latest",
+    "https://github.com/LY2260879/scientific-illustrator-agent/releases/tag/v0.5.0",
+    "https://github.com/user-attachments/assets/ee5a36a9-d238-44db-8cca-ce4f40893d63",
+    "https://img.shields.io/github/v/release/LY2260879/scientific-illustrator-agent?label=Release&color=256573",
+    "https://www.star-history.com/#LY2260879/scientific-illustrator-agent&Date"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/ly2260879-scientific-illustrator-agent.json",
+  "schema_version": 1,
+  "source_repository": "LY2260879/scientific-illustrator-agent",
+  "source_url": "https://github.com/LY2260879/scientific-illustrator-agent",
+  "status": "disabled_pending_review"
+}
