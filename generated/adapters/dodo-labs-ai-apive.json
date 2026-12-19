@@ -1,0 +1,135 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://apive.dev",
+    "https://cursor.com/deeplink/mcp-install-dark.svg",
+    "https://cursor.com/install-mcp?name=apive&config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyJhcGl2ZS1tY3AiXX0%3D",
+    "https://docs.astral.sh/uv/",
+    "https://docs.astral.sh/uv/concepts/",
+    "https://docs.astral.sh/uv/getting-started/installation/",
+    "https://docs.docker.com/get-docker/",
+    "https://github.com/astral-sh/uv",
+    "https://github.com/dodo-labs-ai/apive",
+    "https://github.com/dodo-labs-ai/apive.git",
+    "https://github.com/dodo-labs-ai/apive/actions/workflows/ci.yml",
+    "https://github.com/dodo-labs-ai/apive/actions/workflows/ci.yml/badge.svg",
+    "https://github.com/dodo-labs-ai/apive/blob/main/CONTRIBUTING.md",
+    "https://github.com/dodo-labs-ai/apive/blob/main/LICENSE",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/README.md",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/architecture.md",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/architecture.md#adding-a-source",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/comparison.md",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/migrating-from-memforge.md",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/quickstart.md",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/quickstart.md#4-add-a-source",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/quickstart.md#cursor-and-claude-code-without-the-plugin",
+    "https://github.com/dodo-labs-ai/apive/blob/main/docs/upgrading-to-0.4.md",
+    "https://github.com/dodo-labs-ai/apive/discussions/12",
+    "https://github.com/dodo-labs-ai/apive/discussions/13",
+    "https://github.com/dodo-labs-ai/apive/issues",
+    "https://img.shields.io/badge/license-Apache--2.0-blue",
+    "https://img.shields.io/pypi/v/apive",
+    "https://pypi.org",
+    "https://pypi.org/project/apive/",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/claude.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/confluence.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/folder.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/github-dark.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/github-light.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/globe.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/jira.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/notion-dark.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/notion-light.svg",
+    "https://raw.githubusercontent.com/dodo-labs-ai/apive/main/.github/assets/icons/obsidian.svg"
+  ],
+  "environment_variable_names": [
+    "APIVE_ADMIN_API_PORT",
+    "APIVE_API_TOKEN",
+    "APIVE_API_URL",
+    "PIP_INDEX_URL",
+    "PYPI_INDEX_URL",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Search your team's docs, tickets and chat from coding agents, with sources.",
+      "name": "io.github.dodo-labs-ai/apive",
+      "packages": [
+        {
+          "environmentVariables": [
+            {
+              "default": "http://127.0.0.1:8765",
+              "description": "Origin of the Apive service, without an API path.",
+              "isRequired": false,
+              "name": "APIVE_API_URL"
+            },
+            {
+              "description": "Bearer token, when the service requires one.",
+              "isRequired": false,
+              "isSecret": true,
+              "name": "APIVE_API_TOKEN"
+            },
+            {
+              "choices": [
+                "oss",
+                "cloud"
+              ],
+              "description": "oss or cloud; unset asks the service.",
+              "isRequired": false,
+              "name": "APIVE_EDITION"
+            }
+          ],
+          "identifier": "apive-mcp",
+          "registryBaseUrl": "https://pypi.org",
+          "registryType": "pypi",
+          "runtimeHint": "uvx",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.4.0"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/dodo-labs-ai/apive"
+      },
+      "title": "Apive",
+      "version": "0.4.0",
+      "websiteUrl": "https://apive.dev"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/dodo-labs-ai-apive.json",
+  "schema_version": 1,
+  "source_repository": "dodo-labs-ai/apive",
+  "source_url": "https://github.com/dodo-labs-ai/apive",
+  "status": "disabled_pending_review"
+}

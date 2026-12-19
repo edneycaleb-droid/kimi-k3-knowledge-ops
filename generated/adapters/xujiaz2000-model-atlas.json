@@ -1,0 +1,63 @@
+{
+  "categories": [
+    "uncategorized"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "kimi-k3"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api-docs.deepseek.com/zh-cn/updates/",
+    "https://cxy-katrina.github.io/model-atlas/",
+    "https://github.com/QwenLM/Qwen4",
+    "https://github.com/vllm-project/vllm/blob/5f7b3c4f6110c5c0153b35e9f37316767eb62861/vllm/models/deepseek_v41/nvidia/model.py#L1080-L1119",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/DeepSeek_V41_Tech_Report.pdf",
+    "https://huggingface.co/stepfun-ai/Step-5-Preview/tree/364b3b03fed2477aa0953fe855a2c4c8c48ee3cc",
+    "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202610/t20261026_4918451.html",
+    "https://mimo.mi.com/docs/zh-CN/news/latest/v2-6",
+    "https://minimax.cn/blog/minimax-m31f",
+    "https://www.bjnews.com.cn/detail/1787785473129513.html",
+    "https://www.ithome.com/0/989/689.htm",
+    "https://www.ithome.com/1/030/809.htm",
+    "https://www.stepfun.com/news/step-5",
+    "https://xujiaz2000.github.io/model-atlas/",
+    "https://xujiaz2000.github.io/model-atlas/#model=deepseek-v4-flash",
+    "https://xujiaz2000.github.io/model-atlas/#model=deepseek-v4-pro",
+    "https://xujiaz2000.github.io/model-atlas/#model=deepseek-v4.1-flash",
+    "https://xujiaz2000.github.io/model-atlas/#model=deepseek-v4.1-flash&view=ced",
+    "https://xujiaz2000.github.io/model-atlas/#model=deepseek-v4.1-flash&view=csa2&layer=25",
+    "https://xujiaz2000.github.io/model-atlas/#model=glm-5.3",
+    "https://xujiaz2000.github.io/model-atlas/#model=glm-5.3-flash",
+    "https://xujiaz2000.github.io/model-atlas/#model=glm-5.4",
+    "https://xujiaz2000.github.io/model-atlas/#model=kimi-k3.1-pro",
+    "https://xujiaz2000.github.io/model-atlas/#model=mimo-v2.6-flash",
+    "https://xujiaz2000.github.io/model-atlas/#model=mimo-v2.6-pro",
+    "https://xujiaz2000.github.io/model-atlas/#model=minimax-m3.1-flash",
+    "https://xujiaz2000.github.io/model-atlas/#model=qwen3.8-flash-next",
+    "https://xujiaz2000.github.io/model-atlas/#model=qwen4-35b-a3b",
+    "https://xujiaz2000.github.io/model-atlas/#model=step-5"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/xujiaz2000-model-atlas.json",
+  "schema_version": 1,
+  "source_repository": "xujiaz2000/model-atlas",
+  "source_url": "https://github.com/xujiaz2000/model-atlas",
+  "status": "disabled_pending_review"
+}

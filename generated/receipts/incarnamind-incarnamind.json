@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/IncarnaMind/IncarnaMind",
+  "canonical_repository": "IncarnaMind/IncarnaMind",
+  "canonical_url": "https://github.com/IncarnaMind/IncarnaMind",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:41:53.403790Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "2030c7beb6287545c2cbb9b843f17a8020e4a98a2b431fe12ca42465f7f4af4f",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "17574e0891bb0c348049df89a823dda8071d6c8a26e4f05025280eadb68ce25e",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "2a2a11bd46e46e6b1fb94c0757067fa54f78e470e03d244390eb0c3b0715fd90",
+    "package.json": "99d9fec73c7cc613bfd76272f82b6ae7764b7bb9c41178ed07d9cceaa113bf87"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

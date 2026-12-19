@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/xiaoyuCR7/general-novel-skill",
+  "canonical_repository": "xiaoyuCR7/general-novel-skill",
+  "canonical_url": "https://github.com/xiaoyuCR7/general-novel-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:42:29.113464Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "fd33aca64e4e0e3889fc3e2a6339d341307933cde6f8bc13bb6fb1d57bdf888b",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "cb6aa9711ba54e570d9bdc9e50f95003ff0a4cb7518e121df7065099c1003f6d",
+    "LICENSE": "024ab2505d2cc87e86055bf775c7aa0759619ac00a6c3953e12ff41bb39adbcd",
+    "README.md": "082e3efec0eafada128f1c9298bcd8af804b3f8096684e412c6c604fcba91268"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

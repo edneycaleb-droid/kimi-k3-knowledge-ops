@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/remcostoeten/dora",
+  "canonical_repository": "remcostoeten/dora",
+  "canonical_url": "https://github.com/remcostoeten/dora",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:41:59.155646Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "e41ba5bee55023c98f692c70703980ac0d05b4fe66eda014802a4ec9314bd2ff",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "feaefbf5bafad76b262617515b2feb643b4ad32d53fb3f76a116dfe503ee6aa4",
+    "LICENSE": "bca3f331deeeca1aa07d121c346ed087ff5ff743393c1ecc5ffcf06eadf9f591",
+    "README.md": "5307945435859ef6a29371564c908c42f7c8408fa20bef80685c7452911157e3",
+    "package.json": "5586ba558e2c9e61c90eb2a522c7eb9c53e1e32cd1b3e4bce5d12154bec03a22"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

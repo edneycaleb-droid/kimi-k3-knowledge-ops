@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/marcusquinn/marcusquinn",
+  "canonical_repository": "marcusquinn/marcusquinn",
+  "canonical_url": "https://github.com/marcusquinn/marcusquinn",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:58.657648Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "f012333f0e735c0e1aeb484351fa01a0848b72b7bd093a89aaf3fb48ae3f0f05",
+  "sampled_file_digests": {
+    "README.md": "fe535659833203c5f21f25d1c8760a0488ba9736189a369731b948eac04e25b2"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

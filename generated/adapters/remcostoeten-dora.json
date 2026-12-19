@@ -1,0 +1,75 @@
+{
+  "categories": [
+    "mcp_server",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://bun.sh",
+    "https://doradb.app/app",
+    "https://doradb.app/docs",
+    "https://doradb.app/downloads",
+    "https://github.com/remcostoeten/dora-packages",
+    "https://github.com/remcostoeten/dora/releases/latest",
+    "https://remcostoeten.com",
+    "https://remcostoeten.github.io/dora",
+    "https://remcostoeten.github.io/dora/KEY.gpg",
+    "https://remcostoeten.github.io/dora/flatpak/io.github.remcostoeten.dora.flatpakref",
+    "https://remcostoeten.github.io/dora/rpm/dora.repo",
+    "https://rustup.rs",
+    "https://shieldcn.dev/badge/account-Cloudflare-black.svg?font=jetbrains-mono&logo=cloudflare",
+    "https://shieldcn.dev/badge/account-Neon-black.svg?font=jetbrains-mono&logo=neon",
+    "https://shieldcn.dev/badge/account-PlanetScale-black.svg?font=jetbrains-mono&logo=planetscale",
+    "https://shieldcn.dev/badge/account-Supabase-black.svg?font=jetbrains-mono&logo=supabase",
+    "https://shieldcn.dev/badge/account-Turso-black.svg?font=jetbrains-mono&logo=turso",
+    "https://shieldcn.dev/badge/account-Vercel-black.svg?font=jetbrains-mono&logo=vercel",
+    "https://shieldcn.dev/badge/account-Xata-black.svg?font=jetbrains-mono",
+    "https://shieldcn.dev/badge/core-Rust-black.svg?font=jetbrains-mono&logo=rust",
+    "https://shieldcn.dev/badge/db-CockroachDB-black.svg?font=jetbrains-mono&logo=cockroachlabs",
+    "https://shieldcn.dev/badge/db-D1-black.svg?font=jetbrains-mono&logo=cloudflare",
+    "https://shieldcn.dev/badge/db-DuckDB-black.svg?font=jetbrains-mono&logo=duckdb",
+    "https://shieldcn.dev/badge/db-MariaDB-black.svg?font=jetbrains-mono&logo=mariadb",
+    "https://shieldcn.dev/badge/db-MySQL-black.svg?font=jetbrains-mono&logo=mysql",
+    "https://shieldcn.dev/badge/db-PostgreSQL-black.svg?font=jetbrains-mono&logo=postgresql",
+    "https://shieldcn.dev/badge/db-SQL%20Server-black.svg?font=jetbrains-mono&logo=microsoftsqlserver",
+    "https://shieldcn.dev/badge/db-SQLite-black.svg?font=jetbrains-mono&logo=sqlite",
+    "https://shieldcn.dev/badge/db-libSQL-black.svg?font=jetbrains-mono&logo=turso",
+    "https://shieldcn.dev/badge/engines-11-black.svg?font=jetbrains-mono",
+    "https://shieldcn.dev/badge/license-GPLv3-black.svg?font=jetbrains-mono",
+    "https://shieldcn.dev/badge/shell-Tauri-black.svg?font=jetbrains-mono&logo=tauri",
+    "https://shieldcn.dev/github/remcostoeten/dora/ci.svg?font=jetbrains-mono",
+    "https://shieldcn.dev/github/remcostoeten/dora/release.svg?font=jetbrains-mono",
+    "https://tauri.app/start/prerequisites/",
+    "https://www.gnu.org/licenses/"
+  ],
+  "environment_variable_names": [
+    "KEY"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/remcostoeten-dora.json",
+  "schema_version": 1,
+  "source_repository": "remcostoeten/dora",
+  "source_url": "https://github.com/remcostoeten/dora",
+  "status": "disabled_pending_review"
+}

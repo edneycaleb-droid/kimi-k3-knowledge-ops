@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/veildawn/veil-macos",
+  "canonical_repository": "veildawn/veil-macos",
+  "canonical_url": "https://github.com/veildawn/veil-macos",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:22.141764Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "588aef28dd29b210fb6b8da0544ff71ac5ebf6df911305f4ee2943234f8fb47a",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "674560f950cb1febf0144a16469f85d66d04746b3610f84c83c17fce3f120f54",
+    "LICENSE": "31b1660378fc1de6a6c6f1bcd3139cd2f62c197d0a154b70e5496da299553f26",
+    "README.md": "f5d71d4ed1078cd764f681f93a90155a6f13d4dfb731a577682de404eb273392"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

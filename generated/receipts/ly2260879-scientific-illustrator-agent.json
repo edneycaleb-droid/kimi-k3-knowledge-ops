@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/LY2260879/scientific-illustrator-agent",
+  "canonical_repository": "LY2260879/scientific-illustrator-agent",
+  "canonical_url": "https://github.com/LY2260879/scientific-illustrator-agent",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:42:17.501116Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b89252b057ff91d7a356a27a7a3f2795a16f76e9b9c3f319bdecbb7c375eff22",
+  "sampled_file_digests": {
+    "README.md": "ee4c4fdd3699c97d56fcf57b1242c7ae4e3c138dec43cfd6016a913e125f3478",
+    "pyproject.toml": "e6ed1eb78fc29fe7026c17c86c4731eee664e949d0f5c47005863951c5110c41",
+    "requirements.txt": "dc38363e5f0a84100d2b900119ac8915f4414fd2dd0ac29be66ec86a8472214c"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}
