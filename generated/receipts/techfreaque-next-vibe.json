@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/techfreaque/next-vibe",
+  "canonical_repository": "techfreaque/next-vibe",
+  "canonical_url": "https://github.com/techfreaque/next-vibe",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:41:43.259540Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "e37f354dd0dbfe5aca343adf34b0645fc854b5ef12b959312e03aa19a00b36b5",
+  "sampled_file_digests": {
+    "Dockerfile": "612f541156c9158e5b14eb543048bb68e840c0dd452070e5230689773bacdc50",
+    "README.md": "c6f724593f007aacdcc4d75491e24f3cc3464b0aa9c33e5e9e7bd922c3cd167c",
+    "package.json": "338c65208ff0a39676cbe86b93dede1830da004276415b95e0a386fc8189410f"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/epheterson/applemusic-mcp",
+  "canonical_repository": "epheterson/applemusic-mcp",
+  "canonical_url": "https://github.com/epheterson/applemusic-mcp",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:41:17.452103Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b4571c4dd8b76254711d35aaca02dccf63360e8ae9a63a238491ecfc4fd7cb04",
+  "sampled_file_digests": {
+    ".github/workflows/test.yml": "95150676baace859017ad3133504198d8181b2011760579fdfcaf75eb48d84ea",
+    "LICENSE": "06e91714f02920edcf3a89ece02f249631f118657c43bc9fe59059aeafa706fe",
+    "README.md": "53384b3d3e6833e43678093c600c9afb001137b050351549d5d8653243a22979",
+    "pyproject.toml": "3d8f9c1f485dbbb2cbd5942bb0b44f37fe9a9db31e7baafa0802d9a42a990924",
+    "server.json": "723f795c2ee2e97ae20136fc5f934a85ecd2ad4a8628ca332ce173bc56a93b18"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

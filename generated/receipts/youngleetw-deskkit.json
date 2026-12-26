@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/youngleetw/deskkit",
+  "canonical_repository": "youngleetw/deskkit",
+  "canonical_url": "https://github.com/youngleetw/deskkit",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:59.790447Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "016e48107169b29e6118474a71366ae78d5b6192db858a61cd7a80d4c9e82e39",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "08f29560b141aa0ab999535830fd1d427d0216b9c5bba057cbeb51d90891fe0e",
+    "LICENSE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+    "README.md": "4bdcda2698cfb6758e5b893573074c942ae195fe847e910af48bb02e07469b8b"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

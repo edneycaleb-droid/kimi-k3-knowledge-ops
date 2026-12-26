@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/voygr-tech/placecall",
+  "canonical_repository": "voygr-tech/placecall",
+  "canonical_url": "https://github.com/voygr-tech/placecall",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:41:05.042317Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "1c417097264a404d77c7cfbcfd96f086e31ba9229af0cbbf80041a95efdc0680",
+  "sampled_file_digests": {
+    ".github/workflows/test.yml": "3ea2ad9f68ef64ccd3dbd637318d979f7b086a20e2825919bbbb8c6b50b5c6de",
+    "LICENSE": "9cc836f29703ffec0b43e5b668041a841cf29f025c36ebdb5eeca911d580472b",
+    "README.md": "846c35efcfa1cd0d583ce7edbb37cdbc57899666d7ba8e87b660df99bddb3763",
+    "server.json": "57d5d2238c3ef81141922f259c431d62d647054a856b7c4eefeb8da75fb6c24b"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

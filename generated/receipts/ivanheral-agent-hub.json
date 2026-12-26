@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/ivanheral/agent-hub",
+  "canonical_repository": "ivanheral/agent-hub",
+  "canonical_url": "https://github.com/ivanheral/agent-hub",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:40:51.807801Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "d34856bc40c9da07372b161db74df486b47d8d8aafce55f265ad3811f698c558",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "969aa38d15dabb57bd0ccde4d75190617f888438de28a9a09e5bf2d519b63b49",
+    "README.md": "46e6be598f90a5b9305432029005598c31a165014fa655f6bd6a698dea14fd4e"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}

@@ -1,0 +1,56 @@
+{
+  "categories": [
+    "agent",
+    "plugin",
+    "skill",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://agentskills.io",
+    "https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md",
+    "https://github.com/lufox-digital/.github/blob/main/ROADMAP.md",
+    "https://github.com/lufox-digital/.github/blob/main/SECURITY.md#dependencies-software-composition-analysis",
+    "https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings",
+    "https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management",
+    "https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast",
+    "https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md",
+    "https://github.com/lufox-digital/claude-code-marketplace",
+    "https://github.com/lufox-digital/composer-agent-skill-plugin",
+    "https://github.com/lufox-digital/github-project-skill",
+    "https://github.com/lufox-digital/github-project-skill.git",
+    "https://github.com/lufox-digital/github-project-skill/issues",
+    "https://github.com/lufox-digital/github-project-skill/releases/latest",
+    "https://github.com/lufox-digital/node-agent-skill-coordinator",
+    "https://skills.sh",
+    "https://www.lufox.de/"
+  ],
+  "environment_variable_names": [
+    "GH_TOKEN",
+    "GITHUB_TOKEN",
+    "IMPORTANT",
+    "PR_URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/lufox-digital-github-project-skill.json",
+  "schema_version": 1,
+  "source_repository": "lufox-digital/github-project-skill",
+  "source_url": "https://github.com/lufox-digital/github-project-skill",
+  "status": "disabled_pending_review"
+}

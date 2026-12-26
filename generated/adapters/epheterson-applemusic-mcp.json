@@ -1,0 +1,92 @@
+{
+  "categories": [
+    "mcp_server",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.star-history.com/svg?repos=epheterson/applemusic-mcp&type=Date",
+    "https://claude.com/claude-code",
+    "https://developer.apple.com/documentation/applemusicapi",
+    "https://github.com/epheterson",
+    "https://github.com/epheterson/applemusic-mcp",
+    "https://github.com/epheterson/applemusic-mcp/blob/main/docs/configuration.md",
+    "https://github.com/epheterson/applemusic-mcp/blob/main/docs/sign-in.md",
+    "https://github.com/epheterson/applemusic-mcp/blob/main/docs/usage.md",
+    "https://github.com/epheterson/applemusic-mcp/issues",
+    "https://github.com/epheterson/applemusic-mcp/releases",
+    "https://github.com/jaminben/secure-applemusic-mcp-for-osx",
+    "https://github.com/jlowin/fastmcp",
+    "https://img.shields.io/badge/MCP-server-purple.svg",
+    "https://img.shields.io/badge/license-MIT-green.svg",
+    "https://img.shields.io/badge/macOS-15%20%7C%2026-blue.svg",
+    "https://img.shields.io/badge/python-3.10%2B-blue.svg",
+    "https://img.shields.io/github/v/release/epheterson/applemusic-mcp.svg?label=release",
+    "https://modelcontextprotocol.io/",
+    "https://modelcontextprotocol.io/clients",
+    "https://music.apple.com",
+    "https://music.apple.com/replay",
+    "https://pepy.tech/project/applemusic-mcp",
+    "https://star-history.com/#epheterson/applemusic-mcp&Date",
+    "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "https://static.pepy.tech/badge/applemusic-mcp",
+    "https://www.google.com/chrome/",
+    "https://www.macscripter.net/t/add-current-track-from-apple-music-to-playlist/72058",
+    "https://www.python.org/downloads/"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Apple Music MCP server: playlists, library, catalog, playback and Up Next, on Mac/Windows/Linux.",
+      "name": "io.github.epheterson/applemusic-mcp",
+      "packages": [
+        {
+          "identifier": "applemusic-mcp",
+          "packageArguments": [
+            {
+              "type": "positional",
+              "value": "serve"
+            }
+          ],
+          "registryType": "pypi",
+          "runtimeHint": "uvx",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.25.0"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/epheterson/applemusic-mcp"
+      },
+      "version": "0.25.0"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/epheterson-applemusic-mcp.json",
+  "schema_version": 1,
+  "source_repository": "epheterson/applemusic-mcp",
+  "source_url": "https://github.com/epheterson/applemusic-mcp",
+  "status": "disabled_pending_review"
+}

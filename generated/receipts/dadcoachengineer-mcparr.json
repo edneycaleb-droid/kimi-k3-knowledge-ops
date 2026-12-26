@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/dadcoachengineer/mcparr",
+  "canonical_repository": "dadcoachengineer/mcparr",
+  "canonical_url": "https://github.com/dadcoachengineer/mcparr",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:41:11.324258Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "69905ae0ccc32e1140a9c3cef90b4a8899a12492056cf28d03880a3d19d82557",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "cea40bf1e499c778b9bbdefb5b703f46c1ec0df058582a1196a4436eedfced5c",
+    "Dockerfile": "0c8baf08ef3d58b60e07b748200df65975e64382263bd8230f037ba27f2fa269",
+    "LICENSE": "5e58b57dd451624bb08d7c594833c2dac6f757a798288bb7ee1deb5842a9a6c6",
+    "README.md": "8a194cd1dc1fd9307209c79a6ee16ac38659fdeb36c9e329a6f16b87c52097a5",
+    "pyproject.toml": "b57ecfc8751aeb580575d2ab451f68c5f26bbe8940f28cb8ee3b0e388772f580"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

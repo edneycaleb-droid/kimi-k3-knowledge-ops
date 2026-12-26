@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/weather-mcp/weather-mcp",
+  "canonical_repository": "weather-mcp/weather-mcp",
+  "canonical_url": "https://github.com/weather-mcp/weather-mcp",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:41:49.426024Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "577cf00fc12963243cdebc83eea4e677ed74b5123e61178e37bd95f184ace947",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "fb755b3b4f03979131e021713ec81e0a3245f299b7635c91e27c96cf9a12fde8",
+    "Dockerfile": "fe00f67824f1971ec433d807be8c0546aed9d623fc93b905744370124a41af4f",
+    "LICENSE": "9f60261cea5351e0afa2ca32a53e3ae24b049601a4961d2e810a82584b80f804",
+    "README.md": "7d3aeee92617ea64d92e86873963567df33448a0a9ab59a3c9d6492cfe8fc1ab",
+    "package.json": "45eca42881e5f5eccdb155794e9568d4b4e79c14e7263b3deae5ac923a73cd00",
+    "server.json": "488feec6860bab40391f1332f82f3a6669789b1527a6d0cd57f8ef6544ce5364"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

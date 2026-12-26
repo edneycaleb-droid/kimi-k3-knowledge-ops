@@ -1,0 +1,47 @@
+{
+  "categories": [
+    "agent",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://img.shields.io/badge/%E2%9A%A1%20Novidades%20da%20Axia-Linguagem%2C%20IR%20SSA%20%26%20ZL0%20%E2%86%92-6CB8C6?style=for-the-badge&labelColor=141413",
+    "https://img.shields.io/badge/%E4%B8%AD%E6%96%87%20",
+    "https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88-262624?style=for-the-badge&labelColor=141413",
+    "https://img.shields.io/badge/%F0%9F%8C%8A%20Novidades%20do%20Mako-Mako%20Studio%20%26%20G3.5%20%E2%86%92-D97757?style=for-the-badge&labelColor=141413",
+    "https://img.shields.io/badge/EXP--074..081-8%2F8%20PASS-22c55e?style=flat-square&labelColor=141413",
+    "https://img.shields.io/badge/English-switch-262624?style=for-the-badge&labelColor=141413",
+    "https://img.shields.io/badge/Hyper--Forge-EXP--061..065-22c55e?style=flat-square&labelColor=141413",
+    "https://img.shields.io/badge/Kernels-0--MUL%20%C2%B7%200--DIV-6CB8C6?style=flat-square&labelColor=141413",
+    "https://img.shields.io/badge/Portugu%C3%AAs%20",
+    "https://img.shields.io/badge/RAM%20G3.5-1.511%20MiB%20UMA-6CB8C6?style=flat-square&labelColor=141413",
+    "https://img.shields.io/badge/Release-v0.7.5-D97757?style=flat-square&labelColor=141413",
+    "https://img.shields.io/badge/Tests-446%20Passed%20%C2%B7%20111%20Files-22c55e?style=flat-square&labelColor=141413"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/samuklvm-axia.json",
+  "schema_version": 1,
+  "source_repository": "Samuklvm/Axia",
+  "source_url": "https://github.com/Samuklvm/Axia",
+  "status": "disabled_pending_review"
+}

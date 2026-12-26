@@ -1,0 +1,73 @@
+{
+  "categories": [
+    "api",
+    "plugin",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.visitorbadge.io/api/visitors?path=n30dyn4m1c&label=VISITORS&labelColor=%230D0221&countColor=%2300FFCC&style=for-the-badge",
+    "https://github.com/n30dyn4m1c",
+    "https://github.com/n30dyn4m1c/360-photo-app",
+    "https://github.com/n30dyn4m1c/crt-turtlesoup-ea",
+    "https://github.com/n30dyn4m1c/dsh-client-ui-deepseek-peak",
+    "https://github.com/n30dyn4m1c/gold-pro-scalper",
+    "https://github.com/n30dyn4m1c/ichimoku-h4-m1-align",
+    "https://github.com/n30dyn4m1c/mt5-deploy-agent",
+    "https://github.com/n30dyn4m1c/n30dyn4m1c",
+    "https://github.com/n30dyn4m1c/n30dyn4m1c/actions/workflows/medium.yml",
+    "https://github.com/n30dyn4m1c/n30dyn4m1c/actions/workflows/now.yml",
+    "https://github.com/n30dyn4m1c/n30dyn4m1c/actions/workflows/snake.yml",
+    "https://github.com/n30dyn4m1c/n30dyn4m1c/commits",
+    "https://github.com/n30dyn4m1c/opencode-deepseek-effort-escalation",
+    "https://github.com/n30dyn4m1c/pacific-family-tree",
+    "https://github.com/n30dyn4m1c/pacificdatavizchallenge26",
+    "https://github.com/n30dyn4m1c/png-calls-to-resign",
+    "https://github.com/n30dyn4m1c/rugbygoalkick",
+    "https://github.com/n30dyn4m1c?tab=repositories",
+    "https://img.shields.io/badge/@n30dyn4m1c-0D0221?style=for-the-badge&logo=x&logoColor=00FFCC",
+    "https://img.shields.io/badge/@neomalesa-0D0221?style=for-the-badge&logo=medium&logoColor=FF00CC",
+    "https://img.shields.io/badge/AI-00FFCC?style=flat-square",
+    "https://img.shields.io/badge/Android-0D0221?style=for-the-badge&logo=android&logoColor=FF00CC",
+    "https://img.shields.io/badge/BTCUSD-%2449%2C445%20%E2%96%BC%200.07%25-FF00CC?style=flat-square&amp;labelColor=0D0221",
+    "https://img.shields.io/badge/MQL5-0D0221?style=for-the-badge&labelColor=FF00CC",
+    "https://img.shields.io/badge/MetaTrader%205-0D0221?style=for-the-badge&labelColor=0D0221",
+    "https://img.shields.io/badge/Pine%20Script-0D0221?style=for-the-badge&labelColor=00FFCC",
+    "https://img.shields.io/badge/Port%20Moresby%20%C2%B7%20PNG-0D0221?style=flat-square&logo=googlemaps&logoColor=00FFCC",
+    "https://img.shields.io/badge/Telegram%20bots-0D0221?style=for-the-badge&logo=telegram&logoColor=00FFCC",
+    "https://img.shields.io/badge/TradingView-0D0221?style=for-the-badge&logo=tradingview&logoColor=00FFCC",
+    "https://img.shields.io/badge/XAUUSD-%243%2C636.80%20%E2%96%BC%200.05%25-FF00CC?style=flat-square&amp;labelColor=0D0221",
+    "https://img.shields.io/badge/algorithmic%20trading-FF00CC?style=flat-square",
+    "https://img.shields.io/badge/neomalesa.com-0D0221?style=for-the-badge&logo=googlechrome&logoColor=00FFCC",
+    "https://img.shields.io/badge/systems-00FFCC?style=flat-square",
+    "https://img.shields.io/github/actions/workflow/status/n30dyn4m1c/n30dyn4m1c/medium.yml?style=for-the-badge&label=medium&labelColor=0D0221&logo=githubactions&logoColor=00FFCC",
+    "https://img.shields.io/github/actions/workflow/status/n30dyn4m1c/n30dyn4m1c/now.yml?style=for-the-badge&label=now&labelColor=0D0221&logo=githubactions&logoColor=00FFCC",
+    "https://img.shields.io/github/actions/workflow/status/n30dyn4m1c/n30dyn4m1c/snake.yml?style=for-the-badge&label=snake&labelColor=0D0221&logo=githubactions&logoColor=00FFCC",
+    "https://img.shields.io/github/commit-activity/m/n30dyn4m1c/n30dyn4m1c?style=for-the-badge&label=commits%2Fmo&labelColor=0D0221&color=FF00CC&logo=git&logoColor=FF00CC",
+    "https://img.shields.io/github/followers/n30dyn4m1c?style=for-the-badge&logo=github&logoColor=00FFCC&label=followers&labelColor=0D0221&color=0D0221",
+    "https://img.shields.io/github/last-commit/n30dyn4m1c/n30dyn4m1c?style=for-the-badge&label=last%20commit&labelColor=0D0221&color=FF00CC&logo=git&logoColor=FF00CC"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/n30dyn4m1c-n30dyn4m1c.json",
+  "schema_version": 1,
+  "source_repository": "n30dyn4m1c/n30dyn4m1c",
+  "source_url": "https://github.com/n30dyn4m1c/n30dyn4m1c",
+  "status": "disabled_pending_review"
+}

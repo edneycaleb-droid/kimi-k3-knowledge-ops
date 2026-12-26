@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/avante-corp/avante.nvim",
+  "canonical_repository": "avante-corp/avante.nvim",
+  "canonical_url": "https://github.com/avante-corp/avante.nvim",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:52.837259Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "084feb1e94d6b00014ed04f8413cb19f29ec67ea036bcf29a879c352d5b57690",
+  "sampled_file_digests": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "0d48d771f4b455e575e6e2f1b3a6c37decae540d0dbb4fb6800825116fbb972e"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

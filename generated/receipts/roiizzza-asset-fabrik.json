@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/Roiizzza/asset-fabrik",
+  "canonical_repository": "Roiizzza/asset-fabrik",
+  "canonical_url": "https://github.com/Roiizzza/asset-fabrik",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:26.969366Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "0b1e437ebf7f414b52ee5253a48f5ab48da605fbbaa683932dae97770dea7592",
+  "sampled_file_digests": {
+    "LICENSE": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+    "README.md": "030e373c00a528719bfba0d83ed84bfaffa6b9f63cd2092f6e12c3920cb859cf",
+    "requirements.txt": "ca3e4f4d3d78bc67e3a4272ea36f8a691b1fbc7791650a42dc90fe6da55345cc"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

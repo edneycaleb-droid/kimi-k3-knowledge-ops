@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/nikolai-vysotskyi/trace-mcp",
+  "canonical_repository": "nikolai-vysotskyi/trace-mcp",
+  "canonical_url": "https://github.com/nikolai-vysotskyi/trace-mcp",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:40:45.578439Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "4b8804ed4a152e3970aafcb5ce293c6a10eb6a76882864cebee1af15787553b6",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "301779eec605aff6105ba95a9e620089d3bba86e1a4db455b81f786d0d3e4b23",
+    "LICENSE": "b1fe50b5449d529d5c1fa0693f0f5c56bb03fb1c981a404c42b24382823be2ea",
+    "README.md": "e21a5efb576f6a8aff88fc047ab568496d5d97c72b77294a2ec6462912560269",
+    "mcp.json": "c449ad74c301eac8779b2638b4e5427d0a1402e9ad292eeedcf7f4cc01e58940",
+    "package.json": "e5b779863aea5d77216ee1776ca797bc09213764730ba96d931b2185408ea381",
+    "server.json": "31c687eae7cd7ced79092c7f9976c2943d9610d77d17cd5e08e8b3fbaab14716"
+  },
+  "source_query": "\"model context protocol\" kimi in:name,description,readme"
+}
