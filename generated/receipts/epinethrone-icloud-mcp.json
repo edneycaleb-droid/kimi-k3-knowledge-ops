@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/epinethrone/icloud-mcp",
+  "canonical_repository": "epinethrone/icloud-mcp",
+  "canonical_url": "https://github.com/epinethrone/icloud-mcp",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:40:58.645123Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "627ad5103bf46143d106c91f64f246d272dffd2f20c8f41ed322b97b991232bd",
+  "sampled_file_digests": {
+    "Dockerfile": "f62771f312f4c0a76cc117be286c50f505c09d67b257e5341b5681b47e93a0e9",
+    "LICENSE": "4b9bf815acea8ef2e6f8c1c5a690cfcbcaeafe6a04e4c331f0f2559b3e2d4b52",
+    "README.md": "8e255260c45524a9d4b0976bee58fc6a4adb3528100a00cf294902182fe9cf35",
+    "docker-compose.yml": "0285892b7145acd727294dd1307d70af3387abecc761c6604f4c8680d647ce79",
+    "pyproject.toml": "a2a2777e73d542eeeb54e00541ff9ef07d75f6b9890fb649d769af197b33ec48",
+    "server.json": "8595bd0f5c6737f61fb937c22e3c472d6e33e8ce1ed5715af787fd386d2e9929"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

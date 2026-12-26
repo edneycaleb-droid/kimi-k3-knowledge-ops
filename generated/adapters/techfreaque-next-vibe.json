@@ -1,0 +1,47 @@
+{
+  "categories": [
+    "mcp_server",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://bun.sh/",
+    "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "https://github.com/techfreaque/next-vibe#readme",
+    "https://github.com/techfreaque/next-vibe.git",
+    "https://github.com/techfreaque/next-vibe/issues",
+    "https://unbottled.ai",
+    "https://unbottled.ai/en-GLOBAL/story/self-host"
+  ],
+  "environment_variable_names": [
+    "HOSTNAME",
+    "PORT"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/techfreaque-next-vibe.json",
+  "schema_version": 1,
+  "source_repository": "techfreaque/next-vibe",
+  "source_url": "https://github.com/techfreaque/next-vibe",
+  "status": "disabled_pending_review"
+}

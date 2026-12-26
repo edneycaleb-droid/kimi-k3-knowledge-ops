@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/Samuklvm/Axia",
+  "canonical_repository": "Samuklvm/Axia",
+  "canonical_url": "https://github.com/Samuklvm/Axia",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:33.350382Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b52d05895803e1d7cb102f69a70fe97b2dc3d0a2e07c4918a9453d649956c69c",
+  "sampled_file_digests": {
+    "README.md": "8d93b8d8e23c4f01aabaa0b9c068e8281e98fa315c766ffeff28c648c3ff74e6",
+    "pyproject.toml": "cac0eda64bfbde0ae5ea60ff5db7ddea5a282aeb0199bd218008b4de4ebf0ab6",
+    "requirements.txt": "377b996c06fd199f52a1883bb49927a775feefad40374423d91f71da75932ce3"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

@@ -1,0 +1,186 @@
+{
+  "categories": [
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://127.0.0.1:8001",
+    "https://account.apple.com",
+    "https://caldav.icloud.com",
+    "https://contacts.icloud.com",
+    "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+    "https://docs.astral.sh/uv/",
+    "https://epinethrone.github.io/icloud-mcp/",
+    "https://github.com/Alir3z4/html2text",
+    "https://github.com/MrGo2/icloud-mcp",
+    "https://github.com/anthropics/claude-ai-mcp/issues/152",
+    "https://github.com/collective/icalendar",
+    "https://github.com/dateutil/dateutil",
+    "https://github.com/encode/httpx",
+    "https://github.com/encode/uvicorn",
+    "https://github.com/epinethrone/icloud-mcp",
+    "https://github.com/epinethrone/icloud-mcp.git",
+    "https://github.com/epinethrone/icloud-mcp/actions/workflows/tests.yml",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/.env.example",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/LICENSE",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/SECURITY.md",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/THIRD_PARTY_NOTICES.md",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/docs/PERFORMANCE.md",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/docs/agent-notes.example.md",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/mac-helper/README.md",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/mac-helper/README.md#icloud-drive",
+    "https://github.com/epinethrone/icloud-mcp/blob/main/menubar/README.md",
+    "https://github.com/epinethrone/icloud-mcp/issues",
+    "https://github.com/epinethrone/icloud-mcp/releases/latest",
+    "https://github.com/epinethrone/icloud-mcp/security/policy",
+    "https://github.com/mjs/imapclient",
+    "https://github.com/modelcontextprotocol/python-sdk",
+    "https://github.com/python-caldav/caldav",
+    "https://glama.ai/mcp/servers/epinethrone/icloud-mcp",
+    "https://glama.ai/mcp/servers/epinethrone/icloud-mcp/badges/score.svg",
+    "https://img.shields.io/badge/MCP_Registry-listed-6e56cf?style=flat-square",
+    "https://img.shields.io/badge/license-MIT-86868b?style=flat-square",
+    "https://img.shields.io/github/actions/workflow/status/epinethrone/icloud-mcp/tests.yml?style=flat-square&label=tests",
+    "https://img.shields.io/pypi/v/icloud-mcp-server?style=flat-square&label=PyPI&color=0071e3",
+    "https://pypi.org",
+    "https://pypi.org/project/icloud-mcp-server/"
+  ],
+  "environment_variable_names": [
+    "ACCESS_TOKEN_TTL",
+    "ADMIN_PORT",
+    "BRIDGE_HOST",
+    "BRIDGE_PORT",
+    "BRIDGE_TOKEN",
+    "CALDAV_URL",
+    "CARDDAV_URL",
+    "ICLOUD_KEYCHAIN",
+    "ICLOUD_KEYCHAIN_SERVICE",
+    "IMAP_HOST",
+    "IMPORTANT",
+    "MCP_EXTRA_ALLOWED_HOSTS",
+    "MCP_HOST",
+    "MCP_PORT",
+    "MCP_PUBLIC_URL",
+    "OAUTH_ALLOWED_REDIRECT_HOSTS",
+    "PORT",
+    "REFRESH_TOKEN_GRACE_SECONDS",
+    "REFRESH_TOKEN_TTL",
+    "SMTP_HOST",
+    "TUNNEL_TOKEN",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "iCloud Mail, Calendar, Contacts, Reminders, Notes, Drive, Maps, Messages, Health and Photos.",
+      "name": "io.github.epinethrone/icloud-mcp",
+      "packages": [
+        {
+          "environmentVariables": [
+            {
+              "description": "Your Apple Account email.",
+              "isRequired": true,
+              "name": "ICLOUD_USERNAME"
+            },
+            {
+              "description": "An app-specific password from account.apple.com (not your Apple password).",
+              "isRequired": true,
+              "isSecret": true,
+              "name": "ICLOUD_APP_PASSWORD"
+            },
+            {
+              "description": "Name shown on mail you send.",
+              "name": "ICLOUD_DISPLAY_NAME"
+            },
+            {
+              "default": "UTC",
+              "description": "IANA timezone for calendar times, e.g. Europe/Berlin.",
+              "name": "DEFAULT_TIMEZONE"
+            },
+            {
+              "choices": [
+                "true",
+                "false"
+              ],
+              "default": "true",
+              "description": "true: mail Claude sends is saved to Drafts for you to send. false: sent directly.",
+              "name": "SEND_REQUIRES_APPROVAL"
+            },
+            {
+              "description": "Path to a file with your own rules for agents, added to the instructions.",
+              "name": "AGENT_NOTES_FILE"
+            },
+            {
+              "description": "Your aliases, comma-separated, so invitations to them count as yours.",
+              "name": "OWNER_ADDRESSES"
+            },
+            {
+              "choices": [
+                "true",
+                "false"
+              ],
+              "default": "true",
+              "description": "Sign in to mail, calendar and contacts in the background at start.",
+              "name": "WARMUP_ON_START"
+            },
+            {
+              "default": "8",
+              "description": "Tool calls that can run at the same time.",
+              "name": "TOOL_WORKERS"
+            }
+          ],
+          "identifier": "icloud-mcp-server",
+          "packageArguments": [
+            {
+              "description": "Run over stdio for a desktop client on this computer.",
+              "type": "positional",
+              "value": "--local"
+            }
+          ],
+          "registryBaseUrl": "https://pypi.org",
+          "registryType": "pypi",
+          "runtimeHint": "uvx",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.14.1"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/epinethrone/icloud-mcp"
+      },
+      "title": "iCloud",
+      "version": "0.14.1",
+      "websiteUrl": "https://epinethrone.github.io/icloud-mcp/"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/epinethrone-icloud-mcp.json",
+  "schema_version": 1,
+  "source_repository": "epinethrone/icloud-mcp",
+  "source_url": "https://github.com/epinethrone/icloud-mcp",
+  "status": "disabled_pending_review"
+}

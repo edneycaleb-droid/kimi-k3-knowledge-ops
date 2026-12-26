@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/n30dyn4m1c/n30dyn4m1c",
+  "canonical_repository": "n30dyn4m1c/n30dyn4m1c",
+  "canonical_url": "https://github.com/n30dyn4m1c/n30dyn4m1c",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:39.573378Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "0aea08793c3f5f91090479d43bc2cf06127e5a830319535e6383c1f2b2fcdf5d",
+  "sampled_file_digests": {
+    "README.md": "7a0089c8769515dba4f686bebcfe9d742bb6da296c789c25242b14ffc6cfb233"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/hwl668/Scientific-learning-skills-",
+  "canonical_repository": "hwl668/Scientific-learning-skills-",
+  "canonical_url": "https://github.com/hwl668/Scientific-learning-skills-",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:42:02.449380Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "97951eb3ca7cec5ca9b310da466a29787a9f94496f53b3ca53bdf62702415fc9",
+  "sampled_file_digests": {
+    "LICENSE": "6d831876f07cba6dfad5cf13ed8a61f19bfea9e0cd6a3e81735b4937aec6e51a",
+    "README.md": "b66bee6b2d843e5f33a811d4961a7cdf7f7a66cf486d6c10d6d00bf46acda678",
+    "pyproject.toml": "576cb244e27aed071f1b5083adf2aefa70d8e3451ad52459d5cb4b325d84ddd5"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

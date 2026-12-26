@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/test1card/femis-skill",
+  "canonical_repository": "test1card/femis-skill",
+  "canonical_url": "https://github.com/test1card/femis-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:42:14.803802Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "f0bf8d129dccbb0f554ec1ac029c137a3f1233e68eb1e082ad52c88a03bcc1d8",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "198eba8e8e443485bc23f0de8a31e778de121d9d9c2d40744d5d13943de8b018",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "e189a45fe86cef6bf9fbce7f73959df30c6496f72a5f87d29c31cd2616da953a"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

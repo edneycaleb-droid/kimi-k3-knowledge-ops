@@ -1,0 +1,102 @@
+{
+  "categories": [
+    "api",
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.voygr.tech/calls",
+    "https://api.voygr.tech/checkout",
+    "https://api.voygr.tech/checkout?src=gh-repo",
+    "https://api.voygr.tech/claude/mcp",
+    "https://api.voygr.tech/docs",
+    "https://api.voygr.tech/docs/placecall/#countries",
+    "https://api.voygr.tech/llms-full.txt",
+    "https://api.voygr.tech/mcp",
+    "https://api.voygr.tech/mcp/",
+    "https://api.voygr.tech/recover",
+    "https://api.voygr.tech/users/me",
+    "https://apify.com/voygr/placecall",
+    "https://chatgpt.com/plugins?search=placecall",
+    "https://dev.to/voygr/how-to-make-an-ai-agent-call-a-business-a-real-call-start-to-finish-4c63",
+    "https://github.com/voygr-tech/placecall",
+    "https://github.com/voygr-tech/placecall/tree/main/skills/placecall",
+    "https://kiro.dev/images/add-to-kiro.svg",
+    "https://kiro.dev/launch/mcp/add?name=placecall&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.voygr.tech%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D",
+    "https://mcp.apify.com",
+    "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "https://voygr.tech/assets/images/apple-touch-icon.png",
+    "https://voygr.tech/blog/placecall-vs-bland-vapi-retell/",
+    "https://voygr.tech/placecall/",
+    "https://voygr.tech/privacy-policy/",
+    "https://youtu.be/5lnUqQuPp00"
+  ],
+  "environment_variable_names": [
+    "KEY",
+    "MCP_PLACECALL_API_KEY",
+    "PLACECALL_API_KEY",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "AI phone calls to businesses in the US, UK, Canada, Australia and 21 more countries: book or ask.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "sizes": [
+            "180x180"
+          ],
+          "src": "https://voygr.tech/assets/images/apple-touch-icon.png"
+        }
+      ],
+      "name": "io.github.voygr-tech/placecall",
+      "remotes": [
+        {
+          "headers": [
+            {
+              "description": "Optional PlaceCall API key (https://api.voygr.tech/checkout). Omit it to sign in with OAuth.",
+              "isSecret": true,
+              "name": "X-API-Key"
+            }
+          ],
+          "type": "streamable-http",
+          "url": "https://api.voygr.tech/mcp"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/voygr-tech/placecall"
+      },
+      "title": "VOYGR PlaceCall: Make AI Phone Calls",
+      "version": "1.0.4",
+      "websiteUrl": "https://voygr.tech/placecall/"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/voygr-tech-placecall.json",
+  "schema_version": 1,
+  "source_repository": "voygr-tech/placecall",
+  "source_url": "https://github.com/voygr-tech/placecall",
+  "status": "disabled_pending_review"
+}

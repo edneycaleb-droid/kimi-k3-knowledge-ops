@@ -1,0 +1,69 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://code.claude.com/docs/en/mcp",
+    "https://github.com/dadcoachengineer/mcparr",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/AGENTS.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/CHANGELOG.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/CODE_OF_CONDUCT.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/CONTRIBUTING.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/LICENSE",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/SECURITY.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/SUPPORT.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/THIRD_PARTY_NOTICES",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/docs/PRD.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/docs/PRD.md#6-hard-rules",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/docs/beta-testing.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/docs/install.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/docs/log-export.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/docs/services.md",
+    "https://github.com/dadcoachengineer/mcparr/blob/main/docs/web-interface.md",
+    "https://github.com/dadcoachengineer/mcparr/discussions",
+    "https://github.com/dadcoachengineer/mcparr/issues/new/choose",
+    "https://glama.ai/mcp/servers/dadcoachengineer/mcparr",
+    "https://glama.ai/mcp/servers/dadcoachengineer/mcparr/badges/score.svg",
+    "https://mcparr.com",
+    "https://mcparr.com/",
+    "https://modelcontextprotocol.io/quickstart/user",
+    "https://raw.githubusercontent.com/dadcoachengineer/mcparr/main/docs/media/demo.webp",
+    "https://raw.githubusercontent.com/dadcoachengineer/mcparr/main/site/assets/screenshots/activity-dark.png",
+    "https://raw.githubusercontent.com/dadcoachengineer/mcparr/main/site/assets/screenshots/home-dark.png",
+    "https://raw.githubusercontent.com/dadcoachengineer/mcparr/main/site/assets/screenshots/instances-dark.png",
+    "https://raw.githubusercontent.com/dadcoachengineer/mcparr/main/site/assets/screenshots/tools-dark.png",
+    "https://raw.githubusercontent.com/dadcoachengineer/mcparr/main/ui/public/favicon.svg",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dadcoachengineer/mcparr"
+  ],
+  "environment_variable_names": [
+    "SUPPORT"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/dadcoachengineer-mcparr.json",
+  "schema_version": 1,
+  "source_repository": "dadcoachengineer/mcparr",
+  "source_url": "https://github.com/dadcoachengineer/mcparr",
+  "status": "disabled_pending_review"
+}

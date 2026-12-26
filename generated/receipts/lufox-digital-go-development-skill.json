@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/lufox-digital/go-development-skill",
+  "canonical_repository": "lufox-digital/go-development-skill",
+  "canonical_url": "https://github.com/lufox-digital/go-development-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:42:21.043671Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "d9ed9216ade77f5b92baf370cd43f53638f1946272c99537e602f1cf876b0395",
+  "sampled_file_digests": {
+    "README.md": "1a07213e3c85e80d0de58c5a28a01e1f10122931ee20f8f4be1e5e658e274087"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

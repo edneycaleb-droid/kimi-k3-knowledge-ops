@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/chempane/chempane",
+  "canonical_repository": "chempane/chempane",
+  "canonical_url": "https://github.com/chempane/chempane",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:41:23.695184Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "16f897843ac5eac77f46c91a89e88272f89017bb210b7d0b129299d586ba44a4",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "69deaf700490762b3d0c892f5ab04707741c1b37df48ac7c4715ec3a2caba664",
+    "Dockerfile": "e50ccfacec05e8b337d99e55bfd505d2c027b985ab5c19c3c3d831d89853b31a",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "32ed195652918052c031ff2c7aa5cf2c5f179187423549e6fb3b1b55104a50ad",
+    "pyproject.toml": "9628a380fc220de6fc3cd570fad3cb1e2c768e2f03889ac202c8acbb9dd621f5",
+    "server.json": "97d3618dc3177b49dd5476a5b56cc170ab1454d88b12f82c6283b457639f1cf2"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

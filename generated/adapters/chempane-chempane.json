@@ -1,0 +1,101 @@
+{
+  "categories": [
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://alphafold.ebi.ac.uk/",
+    "https://claude.ai/customize/plugins/id/9a59cbe1-a9a4-40f3-a87c-cc3d7e697ac6%40anthropic-plugin-directory?via=directory",
+    "https://docs.astral.sh/uv/",
+    "https://github.com/chempane/chempane",
+    "https://github.com/chempane/chempane.git",
+    "https://github.com/chempane/chempane/actions/workflows/ci.yml",
+    "https://github.com/chempane/chempane/actions/workflows/ci.yml/badge.svg",
+    "https://github.com/chempane/chempane/blob/main/CHANGELOG.md",
+    "https://github.com/chempane/chempane/blob/main/CONTRIBUTING.md",
+    "https://github.com/chempane/chempane/blob/main/LICENSE",
+    "https://github.com/chempane/chempane/blob/main/THIRD_PARTY_LICENSES",
+    "https://github.com/chempane/chempane/blob/main/docs/anki.md",
+    "https://github.com/chempane/chempane/blob/main/docs/configuration.md",
+    "https://github.com/chempane/chempane/blob/main/docs/configuration.md#upgrading-from-chemdraw-mcp",
+    "https://github.com/chempane/chempane/blob/main/docs/data-and-lookup.md",
+    "https://github.com/chempane/chempane/blob/main/docs/development.md",
+    "https://github.com/chempane/chempane/blob/main/docs/drawing.md",
+    "https://github.com/chempane/chempane/blob/main/docs/faq.md",
+    "https://github.com/chempane/chempane/blob/main/docs/for-developers.md",
+    "https://github.com/chempane/chempane/blob/main/docs/getting-started.md",
+    "https://github.com/chempane/chempane/blob/main/docs/installation.md",
+    "https://github.com/chempane/chempane/blob/main/docs/lab-graphics.md",
+    "https://github.com/chempane/chempane/blob/main/docs/metal-complexes.md",
+    "https://github.com/chempane/chempane/blob/main/docs/peptides-and-proteins.md",
+    "https://github.com/chempane/chempane/blob/main/docs/privacy.md",
+    "https://github.com/chempane/chempane/blob/main/docs/reactions-and-mechanisms.md",
+    "https://github.com/chempane/chempane/blob/main/docs/remote-connector.md",
+    "https://github.com/chempane/chempane/blob/main/docs/tools.md",
+    "https://github.com/chempane/chempane/blob/main/docs/tools.md#quantitative-laboratory-methods",
+    "https://github.com/chempane/chempane/discussions",
+    "https://github.com/chempane/chempane/issues",
+    "https://github.com/chempane/chempane/issues/new?template=bug_report.yml",
+    "https://github.com/chempane/chempane/issues/new?template=feature_request.yml",
+    "https://github.com/chempane/chempane/releases",
+    "https://github.com/chempane/chempane/releases/latest",
+    "https://github.com/chempane/chempane/stargazers",
+    "https://github.com/chempane/chempane/tree/main/docs",
+    "https://github.com/dan2097/opsin",
+    "https://glama.ai/mcp/servers/chempane/chempane",
+    "https://glama.ai/mcp/servers/chempane/chempane/badges/score.svg"
+  ],
+  "environment_variable_names": [
+    "CHEMPANE_REMOTE_HOST",
+    "CHEMPANE_REMOTE_PORT"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Interactive chemistry panels for structures, 3D models, proteins, mechanisms, spectra and lab plots.",
+      "name": "io.github.chempane/chempane",
+      "packages": [
+        {
+          "identifier": "chempane",
+          "registryType": "pypi",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.15.0"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/chempane/chempane"
+      },
+      "title": "chempane",
+      "version": "0.15.0"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/chempane-chempane.json",
+  "schema_version": 1,
+  "source_repository": "chempane/chempane",
+  "source_url": "https://github.com/chempane/chempane",
+  "status": "disabled_pending_review"
+}
