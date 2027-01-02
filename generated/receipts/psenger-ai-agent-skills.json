@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/psenger/ai-agent-skills",
+  "canonical_repository": "psenger/ai-agent-skills",
+  "canonical_url": "https://github.com/psenger/ai-agent-skills",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:03:24.860160Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "3365b0b9e31d35dea89b9daf3959e094a8cd85e7175a48b3148fcb6ab43c6b88",
+  "sampled_file_digests": {
+    "LICENSE": "061fa98ad13a52fb24673614601f53e789aa18dd763e3235c6e100a265c03475",
+    "README.md": "701b4c8bb67e8b51b77591cb3d5c1f68db431db22700a11e9ebab0e8bbe994ac"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

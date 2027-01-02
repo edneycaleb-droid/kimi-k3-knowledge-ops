@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/launchapp-dev/awesome-ai-coding-tools",
+  "canonical_repository": "launchapp-dev/awesome-ai-coding-tools",
+  "canonical_url": "https://github.com/launchapp-dev/awesome-ai-coding-tools",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:47.175555Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "cdfc588aaa00ba9fbb67e16e84230272276c4d447380423a82a12628adb8959d",
+  "sampled_file_digests": {
+    "LICENSE": "2cb6742104ddde9e80982c0912ecbbf5c48eb6fe09f0d24aa55a513561e1ceee",
+    "README.md": "ae597ea17a31dc9b325373089f2ce9a2c05cfad3f91edfdb35dcf994a5990e56"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/mthines/reaper-mcp",
+  "canonical_repository": "mthines/reaper-mcp",
+  "canonical_url": "https://github.com/mthines/reaper-mcp",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:02:30.420114Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b5a7291c635dc017ca6181f8032bca28badcfaa1e77b7a4d487810aea90fdbdf",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "4c32a0a4d159afdad49337bbe780a133394472ecca2de34abf957c031517de2f",
+    "LICENSE": "133d949ca9d1118bfae0df67f6b639d060635cc182c9ee70a54bcc7d40629d69",
+    "README.md": "b9cb02f86f79e0b497db6b95a1b5945bbecd3f9d4171e02f33b2ea5c5aaec8d3",
+    "package.json": "f5a9a18820f87231fccd639743076afeebc580b158aa2549347170f80b7656c0",
+    "server.json": "6c247ad182da432c1059faf7cde1a8b587193d4fa79dd2e450f5b8e3155cb6ec"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

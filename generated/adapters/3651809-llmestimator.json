@@ -1,0 +1,44 @@
+{
+  "categories": [
+    "uncategorized"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://img.shields.io/badge/Live_App-www.llmestimator.com-2563eb?style=flat-square",
+    "https://img.shields.io/badge/Models_Tracked-460-10b981?style=flat-square",
+    "https://img.shields.io/badge/Open_API-Free_JSON-0ea5e9?style=flat-square",
+    "https://img.shields.io/badge/Pricing_Sync-Every_12h-f59e0b?style=flat-square",
+    "https://www.llmestimator.com/",
+    "https://www.llmestimator.com/?tab=all",
+    "https://www.llmestimator.com/?tab=api",
+    "https://www.llmestimator.com/?tab=releases",
+    "https://www.llmestimator.com/?tab=subscriptions",
+    "https://www.llmestimator.com/api/benchmarks",
+    "https://www.llmestimator.com/api/changelog",
+    "https://www.llmestimator.com/api/models",
+    "https://www.llmestimator.com/api/subscriptions"
+  ],
+  "environment_variable_names": [
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/3651809-llmestimator.json",
+  "schema_version": 1,
+  "source_repository": "3651809/llmestimator",
+  "source_url": "https://github.com/3651809/llmestimator",
+  "status": "disabled_pending_review"
+}

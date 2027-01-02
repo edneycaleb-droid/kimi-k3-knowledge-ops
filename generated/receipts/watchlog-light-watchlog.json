@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/watchlog-light/watchlog",
+  "canonical_repository": "watchlog-light/watchlog",
+  "canonical_url": "https://github.com/watchlog-light/watchlog",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:02:45.899121Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "1b6990156bd3f7e899e3c91bcab725414e2e202caac1d50685a4ef85652f2885",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "4a52ce0a1beac48fa26f2230ba35a4c7d34ee0f7032c1cd57e16320289eb7229",
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "README.md": "9c51b0de123b7bc3f0b2a226a6d9a3a701b67eaaa5bacb90f71e903557bb912f",
+    "package.json": "4f551692a9ca5c4d67a77efa3bf2bf9c2bbf28c9469df8344f08e0b583588c92"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

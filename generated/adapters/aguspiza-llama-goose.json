@@ -1,0 +1,37 @@
+{
+  "categories": [
+    "agent",
+    "memory",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://aardappel.github.io/goose/",
+    "https://github.com/ggml-org/llama.cpp"
+  ],
+  "environment_variable_names": [
+    "HF_TOKEN",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/aguspiza-llama-goose.json",
+  "schema_version": 1,
+  "source_repository": "aguspiza/llama-goose",
+  "source_url": "https://github.com/aguspiza/llama-goose",
+  "status": "disabled_pending_review"
+}

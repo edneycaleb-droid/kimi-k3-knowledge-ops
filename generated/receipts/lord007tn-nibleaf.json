@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/lord007tn/nibleaf",
+  "canonical_repository": "lord007tn/nibleaf",
+  "canonical_url": "https://github.com/lord007tn/nibleaf",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:02:38.218186Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "3d2a41bfddb0e0b19ff7113a9feb5e163d3eb77fee96141226553a199faf370a",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "f3dae5b881dfbf53a121fb6ee0dcf413b2b5abbf2642ce2398f1d58866203bd7",
+    "Dockerfile": "79764181a2d73be0553203c89ce5699b7bf58eb0faa37cc2d51be84fbeb24844",
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "README.md": "943a5e7bc9c1d95ab11ddb60d235431b22ea42aa8c8c76a05efe962d5ec353ac",
+    "docker-compose.yml": "fbb365069f60e71c7f7d4e63bc0726888bc0668f4355d7b0aba4a1983e5146a7",
+    "package.json": "e00a58592b964dafa18930ef03c196cb37c6442c7a50288a16b28847347dcb14"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

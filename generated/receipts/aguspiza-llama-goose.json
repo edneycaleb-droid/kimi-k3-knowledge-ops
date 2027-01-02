@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/aguspiza/llama-goose",
+  "canonical_repository": "aguspiza/llama-goose",
+  "canonical_url": "https://github.com/aguspiza/llama-goose",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:14.100404Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "a39f3f120a0f9908d58c132752c8576d33779b35f46d9e1c9d61f396e0de37af",
+  "sampled_file_digests": {
+    "LICENSE": "abd98821f38092c47f17d1e0250d0b70823efe20f7386fc9418c4e8d653e9031",
+    "README.md": "ed69feb64c2ca2c92b43db2eacd44a87d1e9d325e4591ec13b5e5c6474b8674a"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

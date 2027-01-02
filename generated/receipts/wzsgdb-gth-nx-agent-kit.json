@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/wzsgdb-gth/NX-Agent-Kit",
+  "canonical_repository": "wzsgdb-gth/NX-Agent-Kit",
+  "canonical_url": "https://github.com/wzsgdb-gth/NX-Agent-Kit",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:01:43.489848Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "9cdd02914bcc098e5e010fd45441fb480b6b69dd90369157b83bf446bbb30096",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "48f7875fcbba513b7ceefe5c66a9395d33d5bb1fb300cfc179a6163dadc6eef5",
+    "LICENSE": "75aa1981f47e0026a266381de96ce82c87711668744f3c69fc62e0216ac66f1d",
+    "README.md": "e6b46cff809e31b10be421d373404695564668e55ef37d5e6086d76924f07998"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

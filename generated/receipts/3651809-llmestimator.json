@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/3651809/llmestimator",
+  "canonical_repository": "3651809/llmestimator",
+  "canonical_url": "https://github.com/3651809/llmestimator",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:22.210969Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "030e55388ec7d49b71fbb0a542a395abf756bf458f9e37d0d4442f3a0fc0c454",
+  "sampled_file_digests": {
+    "LICENSE": "669f813ec8235aef51420f0ddbd93bdf2610a36e38146e17e10b5bfe168a7437",
+    "README.md": "ee9728a5d09b1e64d87174e3da36c132de0081c01ce5cde1e228caf519fd6d7d"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

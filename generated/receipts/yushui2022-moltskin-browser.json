@@ -1,0 +1,21 @@
+{
+  "api_url": "https://api.github.com/repos/yushui2022/Moltskin-Browser",
+  "canonical_repository": "yushui2022/Moltskin-Browser",
+  "canonical_url": "https://github.com/yushui2022/Moltskin-Browser",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:02:13.642126Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "1e6d6a1698d585c7a200db007fe9f59d7f45c54cf965ac01f7d82ebac4d72de2",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "7f838efe94ed69af9fc6dfb1ec3c62c7b56155ca901ec64dae4cf2ac5d9961be",
+    "Dockerfile": "df5023241ee9398ff77881696b73ad093804461b64b3e4aaa7feb1e79dfb4d6a",
+    "LICENSE": "f8124d3e2573e7fd9861fe818a9696e47bcd1aa811d298889c91b51fcb7d7060",
+    "README.md": "96dfbccbf739b57174f4d95b690b50edef30bdad3ffcb23e853bdde0a9626bb8",
+    "docker-compose.yml": "9b50501abc34afc99298703aba4af0ae1ba2063228a123f4cf184260ba4925cf",
+    "pyproject.toml": "f7673c6170553f6c52dfb5315304e0cb53802d18ac6e27aa5e64f0fc3bbb846f",
+    "requirements.txt": "01e50eccd582a3c389629b207f52eb3d95b7bcfc51dca1ec0bb888b685d8d20c"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

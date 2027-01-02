@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/voidmatcha/e2e-skills",
+  "canonical_repository": "voidmatcha/e2e-skills",
+  "canonical_url": "https://github.com/voidmatcha/e2e-skills",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:03:02.119505Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "59584e74bd6acdd4b0c6fdf4ed94f51f7f064fe2cc936e75c5de9b4997af0650",
+  "sampled_file_digests": {
+    "LICENSE": "4c9fb97c01f065d3113df961e895744276238f69361905181e383503cad57283",
+    "README.md": "99181d010d79dc396358123d4fbfea2d42eededa0a8ddc2fe901777c595dc18d"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

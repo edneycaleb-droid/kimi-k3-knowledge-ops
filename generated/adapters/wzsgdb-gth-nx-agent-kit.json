@@ -1,0 +1,52 @@
+{
+  "categories": [
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "stdio"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://cli.github.com/",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/blob/main/BASELINE.md",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/blob/main/LICENSE-PERSONAL.md",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/blob/main/docs/V2-DEVELOPMENT-PLAN.md",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/issues",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/issues/new?template=community-extension.md",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/download/v1-archive/NX-Agent-Kit-V1.zip",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/download/v2.1.0/NX-Agent-Kit-v2.1.0.zip",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/download/v2.1.0/SHA256SUMS.txt",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/tag/v2.0.0",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/tag/v2.0.0-beta.1",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/tag/v2.0.0-beta.4",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/tag/v2.0.0-beta.6",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/releases/tag/v2.1.0",
+    "https://github.com/wzsgdb-gth/NX-Agent-Kit/tree/legacy/v1"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/wzsgdb-gth-nx-agent-kit.json",
+  "schema_version": 1,
+  "source_repository": "wzsgdb-gth/NX-Agent-Kit",
+  "source_url": "https://github.com/wzsgdb-gth/NX-Agent-Kit",
+  "status": "disabled_pending_review"
+}

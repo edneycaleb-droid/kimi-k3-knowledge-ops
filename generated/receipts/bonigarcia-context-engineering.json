@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/bonigarcia/context-engineering",
+  "canonical_repository": "bonigarcia/context-engineering",
+  "canonical_url": "https://github.com/bonigarcia/context-engineering",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:02:06.013270Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "a4f9e080c4df6b4b3892d3ceff1104d7f88d03265802645ae2271543a29948c3",
+  "sampled_file_digests": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "fcd8603c4bdb4ba49147b776b0bd6d5aeabe62d91e2d191a4c4473aaec295cbf"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

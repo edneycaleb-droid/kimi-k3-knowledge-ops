@@ -1,0 +1,110 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://claude.com/claude-code",
+    "https://discord.gg/Eg8tznuXp4",
+    "https://download.pytorch.org/whl/cpu",
+    "https://github.com/$",
+    "https://github.com/mthines/reaper-mcp",
+    "https://github.com/mthines/reaper-mcp.git",
+    "https://github.com/mthines/reaper-mcp/issues/72",
+    "https://github.com/mthines/reaper-mcp/releases/latest/download/index.xml",
+    "https://img.shields.io/badge/Claude_Code-ready-a78bfa?style=for-the-badge",
+    "https://img.shields.io/badge/Memory-LoreKit-7c3aed?style=for-the-badge",
+    "https://img.shields.io/badge/REAPER-6%2B-22d3a6?style=for-the-badge",
+    "https://img.shields.io/badge/license-MIT-ff7a45?style=for-the-badge",
+    "https://img.shields.io/badge/macOS_",
+    "https://lorekit.io",
+    "https://modelcontextprotocol.io",
+    "https://nodejs.org/",
+    "https://pqokxlhvnosogizsjztg.supabase.co/functions/v1/mcp",
+    "https://reaper-mcp.vercel.app/demo",
+    "https://reaper-mcp.vercel.app/docs",
+    "https://reaper-mcp.vercel.app/docs/connect-lorekit",
+    "https://reaper-mcp.vercel.app/docs/local-lorekit",
+    "https://reaper-mcp.vercel.app/docs/set-up-your-ai-app",
+    "https://reaper-mcp.vercel.app/docs/teach-it-a-plugin",
+    "https://registry.npmjs.org",
+    "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "https://www.reaper.fm/",
+    "https://www.sws-extension.org/"
+  ],
+  "environment_variable_names": [
+    "DASH0_AUTH_TOKEN",
+    "DASH0_OTLP_URL",
+    "DISCORD_WEBHOOK_URL",
+    "GH_TOKEN",
+    "GITHUB_TOKEN",
+    "LOREKIT_MCP_URL",
+    "LOREKIT_TOKEN",
+    "NPM_TOKEN",
+    "OTEL_METRICS_EXPORTER",
+    "OTEL_TRACES_EXPORTER",
+    "PR_URL",
+    "RUN_URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Control a live REAPER session with AI: tracks, FX, routing, metering, MIDI, mixing and mastering.",
+      "name": "io.github.mthines/reaper-mcp",
+      "packages": [
+        {
+          "identifier": "@mthines/reaper-mcp",
+          "packageArguments": [
+            {
+              "type": "positional",
+              "value": "serve"
+            }
+          ],
+          "registryType": "npm",
+          "runtimeHint": "npx",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.99.1"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/mthines/reaper-mcp"
+      },
+      "title": "REAPER MCP",
+      "version": "0.99.1",
+      "websiteUrl": "https://reaper-mcp.vercel.app/docs"
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/mthines-reaper-mcp.json",
+  "schema_version": 1,
+  "source_repository": "mthines/reaper-mcp",
+  "source_url": "https://github.com/mthines/reaper-mcp",
+  "status": "disabled_pending_review"
+}

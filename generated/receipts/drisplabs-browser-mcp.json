@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/drisplabs/browser-mcp",
+  "canonical_repository": "drisplabs/browser-mcp",
+  "canonical_url": "https://github.com/drisplabs/browser-mcp",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:02:22.754862Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "3b29048c1797be10729b49df82ae6af3fc7aada0dc3473ca9d9a09830478bff0",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "848848c7bcad9485953935a7a781e5dfccf212568217da5896b83388973e7699",
+    ".mcp.json": "b1144d81ebdd6acce3ac9940555e3eed41e69ad324b2c3e2feb9954dbb2d8c4b",
+    "Dockerfile": "0e414c45ba9dcfd4bd24f66e072b52bdb4908228e5504f40f528a18b0e6fcd2a",
+    "LICENSE": "6cf3623934d8e173a492f81f205962c0bb71e8c54f1f62364e071513725e3b48",
+    "README.md": "2e31ac63714dfc88631046cbc102d4847e1b3ffe6125cb8d0371d8896df2cb85",
+    "package.json": "7fc28d12d7358d6ff5641027f18404ec946e6ba2ad46ad3c6fe096673cad1dfa"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}
