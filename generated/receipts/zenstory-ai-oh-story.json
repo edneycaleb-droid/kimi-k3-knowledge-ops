@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/zenstory-ai/oh-story",
+  "canonical_repository": "zenstory-ai/oh-story",
+  "canonical_url": "https://github.com/zenstory-ai/oh-story",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:03:32.378469Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "4dd601475e86a14db8492424e3647ac057e3d6ad3c93887cb67cb3020b7ed6dc",
+  "sampled_file_digests": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "README.md": "567ce05ed1d4a83a5042a30c16a885c1b37c47e0774f526098d127764e66d3d5",
+    "package.json": "18230163bd239e5c69436f05ce266d5bbd76954419959db3f458a4ec3bfe9ccc"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

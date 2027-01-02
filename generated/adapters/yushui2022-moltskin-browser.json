@@ -1,0 +1,81 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://discord.gg/KaRR3RXVB",
+    "https://github.com/yushui2022/Moltskin-Browser",
+    "https://github.com/yushui2022/Moltskin-Browser.git",
+    "https://github.com/yushui2022/Moltskin-Browser/blob/main/CHANGELOG.md",
+    "https://github.com/yushui2022/Moltskin-Browser/discussions",
+    "https://github.com/yushui2022/Moltskin-Browser/issues",
+    "https://github.com/yushui2022/Moltskin-Browser/releases",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-156.0.8078.129-macos-arm64.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-156.0.8078.129-windows-x64.zip",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-158.0.8127.88-macos-arm64.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-158.0.8127.88-windows-x64.zip",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-159.0.8154.113-linux-x64-v120.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-159.0.8154.113-macos-arm64-v120.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-159.0.8154.113-macos-x64-v120.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-159.0.8154.113-windows-x64-v120.zip",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-159.0.8154.59-linux-x64.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-159.0.8154.59-macos-arm64-v116.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/chromium-kernels/moltskin-kernel-159.0.8154.59-windows-x64-v116.zip",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.21/Moltskin-1.0.21-macOS-x86_64.dmg",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.21/Moltskin-1.0.21-macOS-x86_64.dmg.sha256",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.22/Moltskin-1.0.22-Linux-x64.deb",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.22/Moltskin-1.0.22-Linux-x64.tar.gz",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.22/SHA256SUMS-linux.txt",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.23/Moltskin-1.0.23-Setup-x64.exe",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.23/Moltskin-1.0.23-Windows-x64.zip",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.23/Moltskin-1.0.23-macOS-arm64.dmg",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.23/Moltskin-1.0.23-macOS-arm64.dmg.sha256",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/download/v1.0.23/SHA256SUMS.txt",
+    "https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.23",
+    "https://img.shields.io/badge/Chromium-159.0.8154.113-0f172a?style=flat-square",
+    "https://img.shields.io/badge/License-MIT-16a34a?style=flat-square",
+    "https://img.shields.io/badge/OS-macOS_arm64_%7C_Windows_x64_%7C_Linux_x86__64-475569?style=flat-square",
+    "https://img.shields.io/badge/Release-v1.0.23-2563eb?style=flat-square",
+    "https://img.shields.io/github/downloads/yushui2022/Moltskin-Browser/total?style=flat-square&amp;label=Downloads&amp;color=brightgreen",
+    "https://linux.do",
+    "https://moltskin.org",
+    "https://moltskin.org/en/",
+    "https://moltskin.org/en/tutorials/",
+    "https://moltskin.org/zh/",
+    "https://moltskin.org/zh/tutorials/"
+  ],
+  "environment_variable_names": [
+    "MOLTSKIN_HOST",
+    "MOLTSKIN_KEY_BACKEND"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/yushui2022-moltskin-browser.json",
+  "schema_version": 1,
+  "source_repository": "yushui2022/Moltskin-Browser",
+  "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+  "status": "disabled_pending_review"
+}

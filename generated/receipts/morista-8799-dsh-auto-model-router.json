@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/Morista-8799/dsh-auto-model-router",
+  "canonical_repository": "Morista-8799/dsh-auto-model-router",
+  "canonical_url": "https://github.com/Morista-8799/dsh-auto-model-router",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:05.698699Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b4c206cdd3f50f82056d0d5512ad83e657f01c3231dcdeb5d9ad1a4dcbee69f8",
+  "sampled_file_digests": {
+    "README.md": "a6883963e0eb14234f74f707597c4f601baf63319595d09c1568b71ecd1d6233",
+    "package.json": "1ad99c7d2483e9c729657c0c0e76603f6fbf1dae45cb736ae548ade12ebe591a"
+  },
+  "source_query": "\"Kimi K3\" in:name,description,readme"
+}

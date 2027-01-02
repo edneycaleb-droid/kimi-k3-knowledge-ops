@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/lovgeb/ZMeter",
+  "canonical_repository": "lovgeb/ZMeter",
+  "canonical_url": "https://github.com/lovgeb/ZMeter",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:01:02.771533Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "3a396d8a0697e1a998b8646ca362bf56deb37963887244a3af0ccfc0e6012040",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "eac21ae23bae2f4a72a5fe4f60a8c58ca824cf6afcd42e0f698ada6f1597cd00",
+    "README.md": "3c95a1c5421c6a9b89b50a428aa50b3f5811c736fe86d5e22625ba4236542e1b"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

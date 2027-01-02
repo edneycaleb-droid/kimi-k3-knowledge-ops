@@ -1,0 +1,73 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "plugin",
+    "skill"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://claude.com/product/claude-code",
+    "https://github.com/andrii-kryvoviaz/slink/pull/261",
+    "https://github.com/apache/airflow/pull/79841",
+    "https://github.com/apache/superset/pull/48853",
+    "https://github.com/coder/code-server/pull/7845",
+    "https://github.com/cypress-io/eslint-plugin-cypress/pull/400",
+    "https://github.com/dani-garcia/vaultwarden/pull/8140",
+    "https://github.com/marketplace/actions/e2e-skills-static-scan",
+    "https://github.com/mskelton/eslint-plugin-playwright/pull/470",
+    "https://github.com/openai/codex",
+    "https://github.com/rancher-sandbox/rancher-desktop/issues/10557#issuecomment-4879976727",
+    "https://github.com/storybookjs/storybook/pull/34141",
+    "https://github.com/strapi/strapi/pull/26630",
+    "https://github.com/vercel-labs/skills#supported-agents",
+    "https://github.com/voidmatcha",
+    "https://github.com/voidmatcha/e2e-skills",
+    "https://github.com/voidmatcha/e2e-skills/blob/v3.14.0/SETUP.md",
+    "https://gitnation.com/contents/green-isnt-proof-verifying-ai-generated-react-e2e-tests",
+    "https://img.shields.io/badge/%F0%9F%8E%89_listed_in-Kimi_testing_skills-8B5CF6?style=flat-square&labelColor=black",
+    "https://img.shields.io/badge/Agent_Skills-3-1FC07C?style=flat-square&labelColor=black",
+    "https://img.shields.io/badge/Claude_Code-compatible-D97757?style=flat-square&labelColor=black&logo=anthropic&logoColor=white",
+    "https://img.shields.io/badge/Codex-compatible-412991?style=flat-square&labelColor=black&logo=openai&logoColor=white",
+    "https://img.shields.io/badge/Playwright_%7C_Cypress-supported-2EAD33?style=flat-square&labelColor=black&logo=playwright&logoColor=white",
+    "https://img.shields.io/badge/installs_into-50%2B_agents-37B0E6?style=flat-square&labelColor=black",
+    "https://img.shields.io/badge/merged_PRs-26-1FC07C?style=flat-square&labelColor=black&logo=github",
+    "https://img.shields.io/badge/skills.sh_installs-1k%2B-1FC07C?style=flat-square&labelColor=black",
+    "https://img.shields.io/github/license/voidmatcha/e2e-skills?style=flat-square&labelColor=black&color=37B0E6",
+    "https://img.shields.io/npm/dm/%40voidmatcha%2Fe2e-skills-scanner?style=flat-square&label=npm&labelColor=black&color=CB3837&logo=npm",
+    "https://playwright.dev",
+    "https://voidmatcha.art/decks/green-isnt-proof-v311/slide01.jpg",
+    "https://voidmatcha.art/talks/react-day-berlin-2026-en",
+    "https://www.kimi.ai/resources/software-testing-skills",
+    "https://www.npmjs.com/package/@voidmatcha/e2e-skills-scanner",
+    "https://www.skills.sh/voidmatcha/e2e-skills"
+  ],
+  "environment_variable_names": [
+    "SCOPED_TOKEN",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/voidmatcha-e2e-skills.json",
+  "schema_version": 1,
+  "source_repository": "voidmatcha/e2e-skills",
+  "source_url": "https://github.com/voidmatcha/e2e-skills",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,73 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://app.example.com/login",
+    "https://app.example.com/products",
+    "https://app.example.com/search?q=invoice",
+    "https://dashboard.example.com/payments",
+    "https://dashboard.example.com/payments/pay_8x91",
+    "https://drisp.dev",
+    "https://drisp.dev/vs-playwright-mcp",
+    "https://example.com",
+    "https://github.com/acme/platform/issues/42",
+    "https://github.com/drisplabs/browser-mcp",
+    "https://github.com/drisplabs/browser-mcp.git",
+    "https://github.com/drisplabs/browser-mcp/issues",
+    "https://github.com/vercel-labs/skills",
+    "https://glama.ai/mcp/servers",
+    "https://linear.app/drisp/team/CORE/active",
+    "https://www.npmjs.com/package/@drisp/browser-mcp"
+  ],
+  "environment_variable_names": [
+    "CEF_BRIDGE_HOST",
+    "CEF_BRIDGE_PORT",
+    "CODECOV_TOKEN",
+    "DRISP_BROWSER_CDP_URL",
+    "HTTP_HOST",
+    "HTTP_PORT",
+    "TRANSPORT",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    ".mcp.json": {
+      "mcpServers": {
+        "drisp-browser-dev": {
+          "args": [
+            "dist/src/index.js"
+          ],
+          "command": "node",
+          "cwd": "."
+        }
+      }
+    }
+  },
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/drisplabs-browser-mcp.json",
+  "schema_version": 1,
+  "source_repository": "drisplabs/browser-mcp",
+  "source_url": "https://github.com/drisplabs/browser-mcp",
+  "status": "disabled_pending_review"
+}

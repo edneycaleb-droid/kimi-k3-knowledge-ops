@@ -1,0 +1,83 @@
+{
+  "categories": [
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://blog.watchlog.io/",
+    "https://cdn-aws.deb.debian.org",
+    "https://claude.ai/directory/connectors/watchlog",
+    "https://demo.watchlog.io/",
+    "https://fsf.org/",
+    "https://github.com/watchlog-light/watchlog",
+    "https://github.com/watchlog-light/watchlog/actions/workflows/ci.yml",
+    "https://github.com/watchlog-light/watchlog/actions/workflows/ci.yml/badge.svg?branch=main",
+    "https://github.com/watchlog-light/watchlog/discussions",
+    "https://github.com/watchlog-light/watchlog/issues/new?template=bug_report.yml",
+    "https://github.com/watchlog-light/watchlog/issues/new?template=feature_request.yml",
+    "https://github.com/watchlog-light/watchlog/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22",
+    "https://github.com/watchlog-light/watchlog/releases/latest",
+    "https://goproxy.io,direct",
+    "https://img.shields.io/badge/licence-AGPL--3.0-15803d",
+    "https://img.shields.io/github/stars/watchlog-light/watchlog?style=flat&color=15803d",
+    "https://img.shields.io/github/v/release/watchlog-light/watchlog?label=release&color=15803d",
+    "https://kind.sigs.k8s.io/dl/v0.33.0/kind-linux-amd64",
+    "https://lima-vm.io",
+    "https://raw.githubusercontent.com/watchlog-light/watchlog/v1.39.0/deploy/docker/.env.example",
+    "https://raw.githubusercontent.com/watchlog-light/watchlog/v1.39.0/deploy/docker/compose.yaml",
+    "https://watchlog.io/",
+    "https://watchlog.io/changelog/",
+    "https://watchlog.io/compare/datadog/",
+    "https://watchlog.io/compare/prometheus-grafana/",
+    "https://watchlog.io/compare/uptimerobot/",
+    "https://watchlog.io/docs/",
+    "https://watchlog.io/pricing/",
+    "https://www.gnu.org/licenses/",
+    "https://www.opensourcealternatives.to",
+    "https://www.opensourcealternatives.to/badge-osa.svg"
+  ],
+  "environment_variable_names": [
+    "DATABASE_URL",
+    "URL",
+    "WATCHLOG_DEMO_DOCKER_TOKEN",
+    "WATCHLOG_DEMO_KUBE_TOKEN",
+    "WATCHLOG_PG_PORT",
+    "WATCHLOG_PUBLIC_URL",
+    "WATCHLOG_REDIS_PORT",
+    "WATCHLOG_SECRET_KEY",
+    "WATCHLOG_TEST_MAILPIT_URL",
+    "WATCHLOG_TEST_SMTP_URL",
+    "WATCHLOG_TEST_VM_URL",
+    "WATCHLOG_VM_PORT",
+    "WATCHLOG_WEB_PORT"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "kimi-k3",
+  "provenance_receipt": "generated/receipts/watchlog-light-watchlog.json",
+  "schema_version": 1,
+  "source_repository": "watchlog-light/watchlog",
+  "source_url": "https://github.com/watchlog-light/watchlog",
+  "status": "disabled_pending_review"
+}

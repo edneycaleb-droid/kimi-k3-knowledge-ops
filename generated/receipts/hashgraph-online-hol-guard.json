@@ -1,0 +1,21 @@
+{
+  "api_url": "https://api.github.com/repos/hashgraph-online/hol-guard",
+  "canonical_repository": "hashgraph-online/hol-guard",
+  "canonical_url": "https://github.com/hashgraph-online/hol-guard",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:01:18.955161Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "896802240772bc83377e786dbc9acb24f6543a63c91bcbd36450a3dd33ae1465",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "852d800d8657a74657da1159b0cff1b0144bf8b7b73f9f91ea369ce541d997b7",
+    "Dockerfile": "d0a93be1af0948868d2556a7ca659345c1fd5f7d57d3d14f05564a696288cea1",
+    "LICENSE": "51b88fd3e9e24edcdce1dd145a4fca2dcd12911407f00b06dfa6ff600f9733c1",
+    "README.md": "e0435fc7dc4c03a8db15cb6639459d49e810fd51f6315e17433cbd475f766872",
+    "pyproject.toml": "e68a158ae35e508eaf1a11da27f055a23c480405bcedde9fc9740657b450b1f9",
+    "requirements.txt": "3e23f88cb56537687839c66356531118e38e67041ef1b0ecc6b60c5ae6f48c39",
+    "server.json": "36da42aff58b014e211122cb9a87e3e4d24aec565931cd7a47c421e5a4ae9951"
+  },
+  "source_query": "\"Kimi Code\" in:name,description,readme"
+}

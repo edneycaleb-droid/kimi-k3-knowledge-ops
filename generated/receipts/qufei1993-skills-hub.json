@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/qufei1993/skills-hub",
+  "canonical_repository": "qufei1993/skills-hub",
+  "canonical_url": "https://github.com/qufei1993/skills-hub",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:03:09.896952Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "8fe191c56e59a7fbab93fd8bfa067417f7d0fb4ba2c75a93f666d49619c2341b",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "37d5b5fe18143198e362ec4f8b603a14922dc2de21be7be09e11fac3a4dd538b",
+    "LICENSE": "36f3d88328565cfd61e18002835fec58bdcd69e7c5428d2feb89b4000992d61c",
+    "README.md": "223697ece75d31a0b2a96cacb2575ea5740fbd3517c40470a943a07e79a46ecd",
+    "package.json": "f8e6f406d498a24f6526950dbf06c79daadde5112b5cc46f17f9947bb05b2a66"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}
